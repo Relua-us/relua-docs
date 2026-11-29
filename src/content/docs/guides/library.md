@@ -45,7 +45,11 @@ File types:
 
 ## Search
 
-There's no sort control. Use **Search projects** on the **Projects** screen, or **Search videos and folders** inside a project.
+Use **Search projects** on the **Projects** screen, or **Search videos and folders** inside a project.
+
+## Sort videos
+
+Inside a project, the **Name** / **Last opened** control beside the search field sorts the videos by name or by when you last opened them on this computer. Relua remembers the choice. Folders stay where they are.
 
 ## Rename a video
 

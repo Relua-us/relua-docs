@@ -30,6 +30,8 @@ Blue (the default), Red, Yellow, Green, and White. They open beside the tool you
 - **Redo drawing**: <kbd>⌘</kbd><kbd>Shift</kbd><kbd>Z</kbd> on Mac, <kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Z</kbd> on Windows.
 - **Show / hide drawings**: <kbd>Shift</kbd><kbd>H</kbd>.
 
+Undo works while the comment box has focus, as long as nothing is typed in it. Once there is text, it undoes the text.
+
 There is no eraser. Use Undo to remove a stroke. During a Live recording, **Clear drawings** wipes the ink on screen.
 
 ## Drawing starts a comment
