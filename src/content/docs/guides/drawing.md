@@ -16,7 +16,7 @@ You can draw in **Review** mode only. See [Watch and move through a video](/guid
 | **Pen** | <kbd>P</kbd> | Freehand lines. |
 | **Arrow** | <kbd>A</kbd> | Straight arrows. |
 | **Ellipse** | <kbd>E</kbd> | Circles and ovals. |
-| **Laser pointer** | <kbd>B</kbd> | A trail that fades in under a second. It is not part of a Moment, but a Live recording captures it. |
+| **Laser pointer** | <kbd>B</kbd> | A red trail that stays on screen a little over a second. It is not part of a Moment, but a Live recording captures it. |
 
 Choosing the selected tool again, or pressing <kbd>Esc</kbd>, puts the drawing tool down.
 

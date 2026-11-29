@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-Relua is free and needs no account. Only [share links](/share/links/) need one.
+Relua is free and needs no account. Only [share links](/share/links/) and [Relua sync](/share/relua-sync/) need one.
 
 ## What you need
 
@@ -47,9 +47,11 @@ No administrator password is needed.
 ## First launch
 
 1. **Username:** type your name. It shows on your comments. Change it later in **Settings** › **Profile**.
-2. **Create a folder:** choose **Create**, name the folder, choose **Browse** to pick where it goes, and choose **Create**. This is your Relua folder, where your projects live. If you already have one, choose **Open** and pick it.
+2. **Your Relua folder:** this is the folder that holds your projects and comments. Choose one:
+   - **Create a Relua folder:** choose **Create**, type a **Name**, choose **Browse** to pick where it goes, and choose **Create**.
+   - **Open a Relua folder:** if you already have one, choose **Open** and pick it.
 
-To use Relua on more than one computer, put the folder in a cloud drive. See [Use Relua on two computers](/share/sync/).
+To use Relua on more than one computer, put the folder in a cloud drive. See [Sync with a cloud drive](/share/sync/).
 
 Next: [Your first review](/start/first-review/).
 

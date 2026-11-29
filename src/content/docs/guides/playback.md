@@ -5,6 +5,10 @@ sidebar:
   order: 2
 ---
 
+## The playback bar
+
+In a wide window the bar is one row: Play and the clock, then the timeline, then Watch/Review, speed, zoom, volume, and full screen. In a narrower window it takes two rows.
+
 ## Watch and Review
 
 Switch with the toggle in the controls or <kbd>R</kbd>.

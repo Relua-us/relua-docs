@@ -23,7 +23,7 @@ Pressing Play from a paused frame with ink on it clears the ink.
 
 ## Record your voice
 
-Under **Live** in the tool rail is a microphone toggle, **Voice off for Live** or **Voice on for Live**. When it is on, the recording also captures your voice. Relua remembers your choice.
+Under **Live** in the tool rail is a microphone toggle, **Voice off for Live** or **Voice on for Live**. When it is on, the recording also captures your voice, and the microphone stays lit in the tool rail while it does. Relua remembers your choice.
 
 Anyone who replays the comment hears you in step with the replay, with the video's own sound turned down.
 

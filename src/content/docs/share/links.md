@@ -7,12 +7,12 @@ sidebar:
 
 A share link carries the videos with their drawings, comments, voice notes, and Live recordings. Anyone with the link can watch in a browser, or import it into Relua to reply. A link stops working after 72 hours, or sooner if you choose.
 
-Share links need a [Relua Share plan](https://relua.us/pricing): $5 a month or $48 a year. Opening a link is free and needs no account. Everything else in Relua stays free.
+Share links need a paid plan: **Relua Share** ($5 a month or $48 a year) or **Relua Share Plus** ($10 a month or $96 a year). See [Plans](/share/relua-sync/#plans). Opening a link is free and needs no account. Everything else in Relua stays free.
 
 ## Set up
 
 1. Go to [relua.us/account](https://relua.us/account), type your email, and enter the code we send you.
-2. Choose monthly or yearly and pay through Stripe.
+2. Choose a plan, monthly or yearly, and pay through Stripe.
 3. In Relua, open **Settings › Account**, type the same email, and enter the code.
 
 ## Create a link
@@ -29,7 +29,7 @@ The email comes from Relua with your name on it, and replies go to your account'
 ## Open a link
 
 - **In a browser:** open the link. The video plays with its comments, drawings, voice notes, and Live recordings. Browsers cannot play every format. If the video does not play, import the link into Relua.
-- **In Relua:** choose the link button beside **Import** (**Import from link**) and paste the link. It imports like an [exported file](/share/export-import/), so you can reply and send your comments back as a file, or as a link of your own with a plan.
+- **In Relua:** choose the link button beside **Import project** or **Import video** (**Import from link**), paste the link, and choose **Import**. A link to one video goes into the open project. From the **Projects** screen, Relua asks **Import into** and lists your projects and **New project**. It imports like an [exported file](/share/export-import/), so you can reply and send your comments back as a file, or as a link of your own with a plan.
 
 ## See who opened it
 
@@ -50,9 +50,10 @@ We can see your account email and plan, how big each share is, when it was made 
 ## Limits
 
 - A link works for at most 72 hours. Then its files are deleted.
-- One share can be up to 10 GB. Your active links can total 25 GB.
+- One share can be up to 10 GB.
+- Your active links count toward your plan's storage: 25 GB with Relua Share, 100 GB with Relua Share Plus. [Synced projects](/share/relua-sync/) you own use the same storage.
 - Up to 50 people on one share.
 
 ## Cancel
 
-Choose **Manage plan** in **Settings › Account** or on [relua.us/account](https://relua.us/account). Your plan runs to the end of the period you paid for. For a full refund, email [support@relua.us](mailto:support@relua.us) within 14 days of a payment.
+Choose **Manage plan** in **Settings › Account** or on [relua.us/account](https://relua.us/account). Your plan runs to the end of the period you paid for. For a full refund, email [support@relua.us](mailto:support@relua.us) within 14 days of a payment. If you sync projects, see [When a plan ends](/share/relua-sync/#when-a-plan-ends).

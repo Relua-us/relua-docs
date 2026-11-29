@@ -8,7 +8,7 @@ sidebar:
 - **Scrub fast:** <kbd>L</kbd> forward, <kbd>J</kbd> backward, each press doubles speed up to 4×. <kbd>K</kbd> stops.
 - **Exact frame:** step with <kbd>←</kbd> <kbd>→</kbd>, then draw. The first stroke pauses and pins the comment there.
 - **Put a tool down:** choose it again, or press <kbd>V</kbd> or <kbd>Esc</kbd>.
-- **Point without ink:** **Laser pointer** (<kbd>B</kbd>) fades in under a second. A Live recording captures it.
+- **Point without ink:** **Laser pointer** (<kbd>B</kbd>) leaves a red trail that stays a little over a second. A Live recording captures it.
 - **Clean frame:** <kbd>Shift</kbd><kbd>H</kbd> hides and shows drawings.
 - **Move comment cards:** drag or resize them. Relua remembers.
 - **No interruptions:** <kbd>R</kbd> switches to Watch, without comments, stops, or tools. <kbd>R</kbd> returns to Review.
@@ -18,5 +18,7 @@ sidebar:
 - **Open a project:** <kbd>⌘</kbd><kbd>1</kbd> to <kbd>⌘</kbd><kbd>9</kbd> on Mac, <kbd>Ctrl</kbd><kbd>1</kbd> to <kbd>Ctrl</kbd><kbd>9</kbd> on Windows.
 - **Walk someone through a play:** <kbd>M</kbd> starts a [Live recording](/guides/live/). Turn on its microphone toggle to talk it through.
 - **Send videos once:** export **With videos** first, then **Comments only**. See [Share a review](/share/export-import/).
+- **Project or video file:** the file's name ends in `(Relua project).zip` or `(Relua video).zip`. Import a project on the **Projects** screen, and a video inside a project.
+- **Your computers, or other people:** a [cloud drive](/share/sync/) keeps your own computers in step for free. [Relua sync](/share/relua-sync/) is for working on a project with other people.
 - **Export before you delete:** deleted videos and projects lose their comments for good, with no Trash.
 - **Change a shortcut:** **Settings** › **Shortcuts**. See [Keyboard shortcuts](/reference/shortcuts/).

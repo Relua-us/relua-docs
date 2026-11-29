@@ -12,15 +12,18 @@ Projects hold videos. Folders group videos inside a project.
 **Projects** is the home screen.
 
 - **New project:** <kbd>⌘</kbd><kbd>N</kbd> on Mac, <kbd>Ctrl</kbd><kbd>N</kbd> on Windows. Names can be up to 100 characters.
-- A project's **…** menu has **Rename**, **Export**, and **Delete**.
+- A project's **…** menu has **Rename**, **Export**, **Sync**, and **Delete**. **Sync** shares the project through [Relua sync](/share/relua-sync/).
+- **Import project** brings in an exported project. **Import from link**, the link button beside it, opens a share link or joins a synced project. See [Share a review](/share/export-import/).
 - Open one of your first nine projects with <kbd>⌘</kbd><kbd>1</kbd> to <kbd>⌘</kbd><kbd>9</kbd> on Mac, <kbd>Ctrl</kbd><kbd>1</kbd> to <kbd>Ctrl</kbd><kbd>9</kbd> on Windows.
-- The folder button switches to another [Relua folder](/share/sync/#more-than-one-folder).
+- The folder button (**Folders**) switches to another [Relua folder](/share/sync/#more-than-one-folder).
 
 ## Folders
 
 Inside a project, choose **New folder**. Folders are one level deep.
 
 A folder's **…** menu has **Rename** and **Remove folder**. Removing a folder keeps its videos. They return to the top level of the project.
+
+Inside a project, **Import video** brings in an exported video. See [Share a review](/share/export-import/).
 
 ## Add a video
 
@@ -29,7 +32,7 @@ A folder's **…** menu has **Rename** and **Remove folder**. Removing a folder 
 3. Pick one file, or several.
 4. Relua asks **Copy the video into your Relua folder?** Choose **Copy** or **Leave it where it is**. For several videos it asks once, with **Copy** or **Leave them where they are**. See [Where the videos are](/share/sync/#where-the-videos-are).
 
-One video opens for review. Several show together in the project, and the status line counts them as they go in, such as "Adding videos… 2 of 5". If a file cannot be added, the others still are, and a message names it.
+While a file is copied, the bottom right says "Adding video…". One video opens for review. Several show together in the project, and the status line counts them as they go in, such as "Adding videos… 2 of 5". If a file cannot be added, the others still are, and a message names it.
 
 - Drag and drop isn't supported.
 - Adding the same file to a project twice reuses the video already there.
@@ -43,6 +46,10 @@ File types:
 ## Search
 
 There's no sort control. Use **Search projects** on the **Projects** screen, or **Search videos and folders** inside a project.
+
+## Rename a video
+
+Open the video's **…** menu and choose **Rename**, type the new name, and choose **Save**. The new name reaches every computer that uses the Relua folder. Only the name in Relua changes. The video's file keeps its own name.
 
 ## Move a video
 

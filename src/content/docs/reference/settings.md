@@ -15,7 +15,18 @@ Click the gear, or press <kbd>⌘</kbd><kbd>,</kbd> on Mac, <kbd>Ctrl</kbd><kbd>
 
 ## Account
 
-Sign in with your email and the code we send you to use [share links](/share/links/). Your links, and who opened them, are listed here. Relua works without an account.
+Sign in to use [share links](/share/links/) and [Relua sync](/share/relua-sync/). Relua works without an account.
+
+1. Type your **Email** and choose **Send code**.
+2. Type the **Code** from the email and choose **Sign in**.
+
+To join a synced project, sign in with the email address you were invited at.
+
+Once you are signed in:
+
+- **Subscribe** opens [relua.us/account](https://relua.us/account) to buy a plan. With a plan, **Manage plan** opens it to change or cancel.
+- Your links that still work are listed, with who opened them. **Copy link** copies one and **Revoke** stops it now.
+- **Sign out** signs this computer out.
 
 ## Appearance
 
