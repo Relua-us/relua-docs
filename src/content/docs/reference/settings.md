@@ -24,7 +24,8 @@ To join a synced project, sign in with the email address you were invited at.
 
 Once you are signed in:
 
-- **Subscribe** opens [relua.us/account](https://relua.us/account) to buy a plan. With a plan, **Manage plan** opens it to change or cancel.
+- Without a plan, each plan is listed with a monthly and a yearly choice that opens checkout. See [Plans](/share/relua-sync/#plans).
+- With a plan, you see its name (Relua Share or Relua Share Plus) and the storage used. **Manage plan** opens [relua.us/account](https://relua.us/account) to change or cancel it. With Relua Share, **Upgrade** moves you to Relua Share Plus.
 - Your links that still work are listed, with who opened them. **Copy link** copies one and **Revoke** stops it now.
 - **Sign out** signs this computer out.
 

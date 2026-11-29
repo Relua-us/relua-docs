@@ -93,6 +93,7 @@ The project's sync status says why:
 - **Offline** or **Signed out:** your changes stay on this computer and sync once you are back online or signed in under **Settings › Account**.
 - **Plan ended:** the owner's plan ended, so the project is read-only. It is deleted from Relua's servers 30 days later. Your copy stays. See [When a plan ends](/share/relua-sync/#when-a-plan-ends).
 - **Storage full:** the owner can free space or move to a larger plan at [relua.us/account](https://relua.us/account).
+- **Could not sync**, or another message: check that you are online and try again later. If it keeps happening, write to support@relua.us.
 
 If you were removed, or the owner stopped syncing, you keep what you already downloaded.
 

@@ -28,32 +28,39 @@ Buy or change a plan at [relua.us/account](https://relua.us/account). For a full
 ## Turn it on
 
 1. Sign in under **Settings › Account** with the account that has the plan.
-2. On the **Projects** screen, open the project's **…** menu and choose **Sync**.
+2. Open the project's **…** menu on the **Projects** screen, or choose **Sync** in the project's heading.
 3. Choose **Sync this project**.
+
+Without a plan, the dialog offers **See plans** instead.
+
+Once it is on, the dialog and the project show its state: Synced, Syncing…, Offline, Plan ended, Storage full, Signed out, or Could not sync. For the owner, the dialog also shows the storage used, such as "3.2 GB of 25 GB".
 
 The project must be in a Relua folder, as every library is from Relua 0.2.0 on. Relua keeps the project's videos in its folder so they are carried. A video you left where it was is copied in, which takes disk space.
 
 ## Invite people
 
-1. Open the project's **…** menu and choose **Sync**.
+1. Open the project's **Sync** dialog.
 2. Type the person's email address and choose **Invite**. Relua emails them the project's link.
 
-Each person needs both an invitation to their account's email address and the link. To send the link yourself, choose **Copy link**.
+Anyone joining needs both an invitation and this link: the invitation goes to their account's email address. To send the link yourself, choose **Copy link**.
 
-The list shows each person as **Invited** until they join, then **Joined**. At your plan's limit, Relua says so. Relua Share Plus allows more people.
+The list shows each person as Invited until they join, then Joined. At your plan's limit, Relua says so. Relua Share Plus allows more people.
 
 ## Join a project
 
 1. Under **Settings › Account**, sign in with the email address you were invited at.
-2. On the **Projects** screen, choose **Import from link** (the link button) and paste the link.
+2. On the **Projects** screen, choose **Import from link** (the link button), paste the link, and choose **Import**.
+3. Relua shows the project and who shared it. Choose **Join**.
 
 The project appears in your library and fills in as its files download.
 
+A project you were invited to but have not joined on this device is listed under **Shared with you** on the **Projects** screen, with "Paste its link to join". Select it to open **Import from link**.
+
 ## Use it on another device
 
-1. On the first computer, open the project's **…** menu, choose **Sync**, then **Copy link**.
+1. On the first computer, open the project's **Sync** dialog and choose **Copy link**.
 2. On the other device, sign in under **Settings › Account** with the same account.
-3. Choose **Import from link** on the **Projects** screen and paste the link.
+3. Choose **Import from link** on the **Projects** screen, paste the link, choose **Import**, then **Join**.
 
 Your own devices do not count toward the people on the project.
 
@@ -68,9 +75,9 @@ Your name, appearance, shortcuts, and unposted comments stay on each device.
 
 ## Remove a person, leave, or stop
 
-- **Remove a person:** the owner removes them in the project's **Sync** dialog. They keep what they already downloaded but get nothing new.
-- **Leave project:** a member stops syncing the project. Their copy stays on their device.
-- **Stop syncing:** the owner takes the project off Relua's servers. Everyone keeps their own copy.
+- **Remove:** in the **Sync** dialog, the owner chooses **Remove** beside a person. Someone you remove keeps what they already downloaded but gets nothing new.
+- **Leave project:** a member chooses **Leave project** in the **Sync** dialog, then confirms. They stop getting changes. The project stays on their device.
+- **Stop syncing:** the owner chooses **Stop syncing**, then confirms. Relua deletes its copy and the people you invited stop getting changes. Everyone keeps their own copy.
 
 ## When a plan ends
 
