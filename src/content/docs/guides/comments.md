@@ -38,13 +38,15 @@ Select **Reply** on a card, write in **Add a reply…**, and post the same way.
 3. The note shows in the box as a small player. Listen to it, record again to replace it, or remove it.
 4. Post as usual.
 
-Posted comments and replies show the same player, and anyone with the project can play it. One voice note plays at a time, and playing one does not move the video.
+Posted comments and replies show the same player, and anyone with the project can play it. When Review stops on a comment, its voice note plays by itself. One voice note plays at a time, and playing one does not move the video.
 
 The first time you record, your computer asks to let Relua use the microphone. See [Troubleshooting](/help/troubleshooting/#relua-cannot-use-the-microphone) if you said no.
 
 ## Dictation
 
 Select **Dictate** (the microphone) in the box to speak the text instead of typing it. It uses your computer's own dictation, with the language and settings you chose there: Dictation on a Mac, voice typing on Windows. On a Mac, turn Dictation on first in **System Settings** › **Keyboard**.
+
+Select **Dictate** again to stop. Dictation also stops when the comment is posted, discarded, or closed. On Windows the voice typing panel closes.
 
 ## The comment card
 

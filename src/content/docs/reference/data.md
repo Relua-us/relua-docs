@@ -7,7 +7,7 @@ sidebar:
 
 Relua keeps your work in two places:
 
-- Your **Relua folder**, which you choose. It holds your projects and comments as plain files. See [Use Relua on two computers](/share/sync/).
+- Your **Relua folder**, which you choose. It holds your projects and comments as plain files. See [Sync with a cloud drive](/share/sync/).
 - The **data folder**, covered here. It holds the working library on this computer.
 
 ## Find the data folder
@@ -44,7 +44,14 @@ In this version, deleting a video or a project leaves its copy in `media`. Addin
 
 Relua works offline. It contacts GitHub to check for an update when it opens and every 12 hours, and to download one when you ask. Nothing about your library is sent. There is no telemetry, analytics, or ads.
 
-A Relua folder inside a cloud drive is carried by that cloud drive, not by Relua. That includes voice recordings, which never leave your computer any other way.
+A Relua folder inside a cloud drive is carried by that cloud drive, not by Relua.
+
+Relua contacts relua.us only if you sign in to an account, use a [share link](/share/links/), or use [Relua sync](/share/relua-sync/).
+
+- **Share links:** creating a link uploads the videos and comments you chose. Importing a link downloads them.
+- **Relua sync:** a synced project's videos, comments, drawings, Live recordings, and voice notes go up to Relua's servers and down to the other devices and people on it.
+
+Both are encrypted on your computer with AES-256, with a key that we do not keep. We only handle the key if you have Relua email a link or an invitation, and only to send that email.
 
 ## Keep it safe
 

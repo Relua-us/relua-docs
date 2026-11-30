@@ -25,6 +25,15 @@ The first time you record, your computer asks to let Relua use the microphone. I
 - **Mac:** **System Settings** › **Privacy & Security** › **Microphone**
 - **Windows:** **Settings** › **Privacy & security** › **Microphone**
 
+## Relua refuses a file when importing
+
+A project file goes in with **Import project** on the **Projects** screen, and a single-video file with **Import video** inside a project. Relua says which:
+
+- "“Name” is a whole project. Go to Projects and choose Import project."
+- "That file is a single video. Open a project and choose Import video."
+
+The exported file's name says which it is: `Name (Relua project).zip` or `Name (Relua video).zip`.
+
 ## "Missing video files" when importing
 
 The file is **Comments only** and its video is not in your library. Add the video with **Add video** and import again, or ask for an export **With videos**.
@@ -67,11 +76,26 @@ Another computer uses a newer Relua. [Update Relua](/reference/updates/) on this
 
 ## A video says "Locate the video file"
 
-The project lists a video whose file is not on this computer. Select it and pick your copy of the same file. See [Use Relua on two computers](/share/sync/).
+The project lists a video whose file is not on this computer. Select it and pick your copy of the same file. See [Sync with a cloud drive](/share/sync/).
 
 ## "This managed video failed its integrity check"
 
 Relua's copy is damaged. Add the original again with **Add video**.
+
+## A synced project link will not open
+
+You need both the link and an invitation to your account's email address. Check that you are signed in under **Settings › Account** with the address you were invited at. If you were invited at another address, ask the owner to invite this one. See [Sync with Relua](/share/relua-sync/#join-a-project).
+
+## A synced project stopped changing
+
+The project's sync status says why:
+
+- **Offline** or **Signed out:** your changes stay on this computer and sync once you are back online or signed in under **Settings › Account**.
+- **Plan ended:** the owner's plan ended, so the project is read-only. It is deleted from Relua's servers 30 days later. Your copy stays. See [When a plan ends](/share/relua-sync/#when-a-plan-ends).
+- **Storage full:** the owner can free space or move to a larger plan at [relua.us/account](https://relua.us/account).
+- **Could not sync**, or another message: check that you are online and try again later. If it keeps happening, write to support@relua.us.
+
+If you were removed, or the owner stopped syncing, you keep what you already downloaded.
 
 ## A comment was deleted by mistake
 

@@ -16,7 +16,7 @@ You can draw in **Review** mode only. See [Watch and move through a video](/guid
 | **Pen** | <kbd>P</kbd> | Freehand lines. |
 | **Arrow** | <kbd>A</kbd> | Straight arrows. |
 | **Ellipse** | <kbd>E</kbd> | Circles and ovals. |
-| **Laser pointer** | <kbd>B</kbd> | A trail that fades in under a second. It is not part of a Moment, but a Live recording captures it. |
+| **Laser pointer** | <kbd>B</kbd> | A red trail that stays on screen a little over a second. It is not part of a Moment, but a Live recording captures it. |
 
 Choosing the selected tool again, or pressing <kbd>Esc</kbd>, puts the drawing tool down.
 
@@ -29,6 +29,8 @@ Blue (the default), Red, Yellow, Green, and White. They open beside the tool you
 - **Undo drawing**: <kbd>⌘</kbd><kbd>Z</kbd> on Mac, <kbd>Ctrl</kbd><kbd>Z</kbd> on Windows.
 - **Redo drawing**: <kbd>⌘</kbd><kbd>Shift</kbd><kbd>Z</kbd> on Mac, <kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Z</kbd> on Windows.
 - **Show / hide drawings**: <kbd>Shift</kbd><kbd>H</kbd>.
+
+Undo works while the comment box has focus, as long as nothing is typed in it. Once there is text, it undoes the text.
 
 There is no eraser. Use Undo to remove a stroke. During a Live recording, **Clear drawings** wipes the ink on screen.
 

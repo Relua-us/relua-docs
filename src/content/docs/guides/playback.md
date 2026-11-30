@@ -5,6 +5,10 @@ sidebar:
   order: 2
 ---
 
+## The playback bar
+
+In a wide window the bar is one row: the skip buttons around Play, and the clock, then the timeline, then Watch/Review, speed, zoom, volume, and full screen. In a narrower window it takes two rows.
+
 ## Watch and Review
 
 Switch with the toggle in the controls or <kbd>R</kbd>.
@@ -15,6 +19,10 @@ Switch with the toggle in the controls or <kbd>R</kbd>.
 ## Play and pause
 
 Play/Pause button or <kbd>Space</kbd>. The clock shows the current time and the length.
+
+## Skip back and forward
+
+The **−30**, **−10**, **+10**, and **+30** buttons around Play skip back or forward 10 or 30 seconds. A narrow bar shows fewer of them. <kbd>Shift</kbd><kbd>←</kbd> and <kbd>Shift</kbd><kbd>→</kbd> skip five seconds.
 
 ## Speed and shuttle
 
@@ -47,7 +55,7 @@ The **Volume** speaker button opens a slider. While it's open, <kbd>↑</kbd> an
 
 ## The timeline
 
-A filmstrip of thumbnails. Click or drag to jump. Drag its edge to resize, double-click the edge to reset. Review adds comment and replay markers.
+A filmstrip of thumbnails. Click or drag to jump. Drag its edge to resize, double-click the edge to reset. Review adds a marker for each comment. See [Review mode](/guides/review/#the-timeline).
 
 ## Switch videos
 
