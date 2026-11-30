@@ -80,7 +80,7 @@ Deleting a folder in a synced project removes it for everyone the project is syn
 
 The project fills in as its files download.
 
-Projects shared with your account whose link this device does not have yet are listed under **Open from sync**, with "Paste its link to open it".
+Projects shared with your account whose link this device does not have yet are listed under **Open from sync**, with "Paste its link to open it". If you have lost the link of one you own, **Delete** there removes it from Relua for you and everyone you invited, so it no longer counts toward your plan; **Leave** takes you out of one you were invited to.
 
 Pasting a synced project's link into **Import folder** or **Import video** also takes you to **Open from sync**.
 
