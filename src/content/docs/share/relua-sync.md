@@ -23,7 +23,7 @@ Syncing a project needs a paid plan. Joining one needs an account, but no plan.
 
 Both plans include [share links](/share/links/). Storage is one allowance for your share links and the projects you sync. What other people add to your project counts against your storage. For bigger teams, write to [support@relua.us](mailto:support@relua.us).
 
-Buy or change a plan at [relua.us/account](https://relua.us/account). For a full refund, email [support@relua.us](mailto:support@relua.us) within 14 days of a payment.
+Buy, change, or cancel a plan at [relua.us/account](https://relua.us/account). The app shows your plan but does not sell one, and the iPad and iPhone app has no link to it, so open that address in a browser. For a full refund, email [support@relua.us](mailto:support@relua.us) within 14 days of a payment.
 
 ## Turn it on
 
@@ -31,7 +31,7 @@ Buy or change a plan at [relua.us/account](https://relua.us/account). For a full
 2. Open the project's **…** menu on the **Projects** screen, or choose **Sync** in the project's heading.
 3. Choose **Sync this project**.
 
-Without a plan, the dialog offers **See plans** instead.
+Without a plan, the dialog says so. On a computer, **See plans** opens [relua.us/account](https://relua.us/account).
 
 Once it is on, the dialog and the project show its state: Synced, Syncing…, Offline, Plan ended, Storage full, Signed out, or Could not sync. For the owner, the dialog also shows the storage used, such as "3.2 GB of 25 GB".
 
@@ -40,11 +40,28 @@ The project must be in a Relua folder, as every library is from Relua 0.2.0 on. 
 ## Invite people
 
 1. Open the project's **Sync** dialog.
-2. Type the person's email address and choose **Invite**. Relua emails them the project's link.
+2. Type the person's email address.
+3. Choose **Can view and reply** or **Can edit**.
+4. Choose **Invite**. Relua emails them the project's link.
 
 Anyone joining needs both an invitation and this link: the invitation goes to their account's email address. To send the link yourself, choose **Copy link**.
 
 The list shows each person as Invited until they join, then Joined. At your plan's limit, Relua says so. Relua Share Plus allows more people.
+
+## What each person can do
+
+| | Can view and reply | Can edit |
+| --- | --- | --- |
+| Watch, comment, reply, draw, and record voice notes | Yes | Yes |
+| Trash and restore their own comments | Yes | Yes |
+| Trash and restore other people's comments | No | Yes |
+| Add, rename, move, or delete videos | No | Yes |
+| Rename the project, and change its folders | No | Yes |
+| Invite or remove people, and stop syncing | No | No, only the owner |
+
+A new person can view and reply until you choose otherwise. To change it later, pick the other choice under their address in the **Sync** dialog. It takes effect the next time their app syncs.
+
+Someone who can view and reply is not offered the other actions, and Relua's servers refuse a video they try to add, replace, or delete.
 
 ## Join a project
 
@@ -81,7 +98,9 @@ Your name, appearance, shortcuts, and unposted comments stay on each device.
 
 ## When a plan ends
 
-The owner's synced projects become read-only. Changes no longer reach anyone. 30 days later the projects are deleted from Relua's servers. The copies on people's devices stay.
+If you cancel, your plan runs to the end of the period you paid for. If a renewal payment fails, your plan keeps working while the payment is retried, and **Settings › Account** says the payment did not go through.
+
+When the plan does end, the owner's synced projects become read-only. Changes no longer reach anyone, and the **Sync** dialog says on which day the project is deleted from Relua's servers, 30 days later. The copies on people's devices stay, so nothing you have is lost. Subscribe again within the 30 days and the projects sync as before.
 
 ## How it stays private
 
@@ -89,6 +108,6 @@ Relua encrypts each project on your device with AES-256 before it uploads. The k
 
 An emailed invitation is the exception. To send it, Relua's servers and email provider handle the person's address, your name, the project's title, and the link with its key. We keep only the time it was sent.
 
-We can see the owner's and members' email addresses, how big each synced project is, how many files it has, and when it changed.
+We can see the owner's and members' email addresses and what each person may do, how big each synced project is, how many files it has, when it changed, and what kind each file is: the project's own file, a video's notes, a voice recording, or a video.
 
 Anyone who has the link and an invitation can open the project, so send the link the way you would send the videos themselves.
