@@ -64,7 +64,7 @@ Posted comments cannot be edited. Delete and post again.
 
 **Delete comment** moves a comment to the Trash. A **Trash** button appears in the header when the open video has deleted comments. Entries show "Deleted by" and a name. **Restore** brings one back.
 
-The Trash holds comments only, not videos or projects. There is no Empty Trash.
+The Trash holds comments only, not videos or folders. There is no Empty Trash.
 
 ## Unposted comments
 

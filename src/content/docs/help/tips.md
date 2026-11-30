@@ -16,11 +16,12 @@ sidebar:
 - **See who commented:** each timeline marker shows its author's initials. Point at one for the first line.
 - **Jump between comments:** <kbd>↑</kbd> <kbd>↓</kbd>, or <kbd>Page Up</kbd> <kbd>Page Down</kbd> in full-screen Review.
 - **Zoom:** up to 400% from the zoom menu, or <kbd>=</kbd> <kbd>-</kbd>, then drag. <kbd>0</kbd> fits.
-- **Switch videos:** click the video's name in the breadcrumb, or <kbd>⌥</kbd><kbd>↑</kbd> <kbd>⌥</kbd><kbd>↓</kbd> on Mac, <kbd>Alt</kbd><kbd>↑</kbd> <kbd>Alt</kbd><kbd>↓</kbd> on Windows.
-- **Open a project:** <kbd>⌘</kbd><kbd>1</kbd> to <kbd>⌘</kbd><kbd>9</kbd> on Mac, <kbd>Ctrl</kbd><kbd>1</kbd> to <kbd>Ctrl</kbd><kbd>9</kbd> on Windows.
+- **Switch videos:** click the video's name in the title bar, or <kbd>⌥</kbd><kbd>↑</kbd> <kbd>⌥</kbd><kbd>↓</kbd> on Mac, <kbd>Alt</kbd><kbd>↑</kbd> <kbd>Alt</kbd><kbd>↓</kbd> on Windows.
+- **Open a folder:** <kbd>⌘</kbd><kbd>1</kbd> to <kbd>⌘</kbd><kbd>9</kbd> on Mac, <kbd>Ctrl</kbd><kbd>1</kbd> to <kbd>Ctrl</kbd><kbd>9</kbd> on Windows.
 - **Walk someone through a play:** <kbd>M</kbd> starts a [Live recording](/guides/live/). Turn on its microphone toggle to talk it through.
 - **Send videos once:** export **With videos** first, then **Comments only**. See [Share a review](/share/export-import/).
-- **Project or video file:** the file's name ends in `(Relua project).zip` or `(Relua video).zip`. Import a project on the **Projects** screen, and a video inside a project.
-- **Your computers, or other people:** a [cloud drive](/share/sync/) keeps your own computers in step for free. [Relua sync](/share/relua-sync/) is for working on a project with other people.
-- **Export before you delete:** deleted videos and projects lose their comments for good, with no Trash.
+- **Folder or video file:** the file's name ends in `(Relua folder).zip` or `(Relua video).zip`. Import a folder where the project's folders are listed, and a video inside a folder.
+- **Switch projects:** choose the project's name in the title bar.
+- **Your computers, or other people:** a project in a [cloud drive](/share/sync/) keeps your own computers in step for free. [Relua sync](/share/relua-sync/) is for working on a project with other people. Decide when you make the project: a project cannot start syncing later.
+- **Export before you delete:** deleted videos and folders lose their comments for good, with no Trash.
 - **Change a shortcut:** **Settings** › **Shortcuts**. See [Keyboard shortcuts](/reference/shortcuts/).
