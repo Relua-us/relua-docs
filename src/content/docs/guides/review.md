@@ -17,7 +17,7 @@ Playback pauses at each comment and shows its drawing and replies. Press Play or
 
 ## The timeline
 
-Each comment has its own small round marker with its author's initials. A Live recording's marker shows the purple play symbol, with spans for the parts of the video it used. Markers for nearby frames sit side by side in time order, each joined to its exact frame by a thin line. Point at a marker to see the author and the first line. Click it to go to the comment.
+Each comment has its own small round marker with its author's initials. A Live recording's marker is purple, and the parts of the video it used are purple on the bar. Markers for nearby frames sit side by side in time order, each joined to its exact frame by a thin line. Point at a marker to see the author and the first line. Click it to go to the comment.
 
 ## Play straight through
 
