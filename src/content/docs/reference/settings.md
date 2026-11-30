@@ -25,7 +25,7 @@ To join a synced project, sign in with the email address you were invited at.
 Once you are signed in:
 
 - Without a plan, Relua says that sync and share links need one. See [Plans](/share/relua-sync/#plans).
-- With a plan, you see its name (Relua Share or Relua Share Plus) and the storage used.
+- With a plan, you see its name (Relua+ or Relua+ Pro) and the storage used.
 - On a computer, **Manage on relua.us** opens [relua.us/account](https://relua.us/account), where you buy, change, or cancel a plan. The iPad and iPhone app has no such button; open that address in a browser.
 - Your links that still work are listed, with who opened them. **Copy link** copies one and **Revoke** stops it now.
 - **Sign out** signs this computer out.

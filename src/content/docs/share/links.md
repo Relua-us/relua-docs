@@ -7,7 +7,7 @@ sidebar:
 
 A share link carries the videos with their drawings, comments, voice notes, and Live recordings. Anyone with the link can watch in a browser, or import it into Relua to reply. A link stops working after 72 hours, or sooner if you choose.
 
-Share links need a paid plan: **Relua Share** ($5 a month or $48 a year) or **Relua Share Plus** ($10 a month or $96 a year). See [Plans](/share/relua-sync/#plans). Opening a link is free and needs no account. Everything else in Relua stays free.
+Share links need a paid plan: **Relua+** ($5 a month or $48 a year) or **Relua+ Pro** ($10 a month or $96 a year). See [Plans](/share/relua-sync/#plans). Opening a link is free and needs no account. Everything else in Relua stays free.
 
 ## Set up
 
@@ -51,7 +51,7 @@ We can see your account email and plan, how big each share is, when it was made 
 
 - A link works for at most 72 hours. Then its files are deleted.
 - One share can be up to 10 GB.
-- Your active links count toward your plan's storage: 25 GB with Relua Share, 100 GB with Relua Share Plus. [Synced projects](/share/relua-sync/) you own use the same storage.
+- Your active links count toward your plan's storage: 25 GB with Relua+, 100 GB with Relua+ Pro. [Synced projects](/share/relua-sync/) you own use the same storage.
 - Up to 50 people on one share.
 
 ## Cancel

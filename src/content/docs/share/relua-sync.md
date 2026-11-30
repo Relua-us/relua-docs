@@ -18,8 +18,8 @@ Syncing a project needs a paid plan. Joining one needs an account, but no plan.
 
 | Plan | Price | Storage | People per synced project |
 | --- | --- | --- | --- |
-| **Relua Share** | $5 a month or $48 a year | 25 GB | Up to 3, besides you |
-| **Relua Share Plus** | $10 a month or $96 a year | 100 GB | Up to 10, besides you |
+| **Relua+** | $5 a month or $48 a year | 25 GB | Up to 3, besides you |
+| **Relua+ Pro** | $10 a month or $96 a year | 100 GB | Up to 10, besides you |
 
 Both plans include [share links](/share/links/). Storage is one allowance for your share links and the projects you sync. What other people add to your project counts against your storage. For bigger teams, write to [support@relua.us](mailto:support@relua.us).
 
@@ -46,7 +46,7 @@ The project must be in a Relua folder, as every library is from Relua 0.2.0 on. 
 
 Anyone joining needs both an invitation and this link: the invitation goes to their account's email address. To send the link yourself, choose **Copy link**.
 
-The list shows each person as Invited until they join, then Joined. At your plan's limit, Relua says so. Relua Share Plus allows more people.
+The list shows each person as Invited until they join, then Joined. At your plan's limit, Relua says so. Relua+ Pro allows more people.
 
 ## What each person can do
 
