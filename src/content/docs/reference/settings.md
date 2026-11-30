@@ -17,8 +17,11 @@ Click the gear, or press <kbd>⌘</kbd><kbd>,</kbd> on Mac, <kbd>Ctrl</kbd><kbd>
 
 Sign in to use [share links](/share/links/) and [Relua sync](/share/relua-sync/). Relua works without an account.
 
-1. Type your **Email** and choose **Send code**.
-2. Type the **Code** from the email and choose **Sign in**.
+1. Choose **Sign in on relua.us**. Your browser opens, and Relua shows a code.
+2. In the browser, sign in with your email and the code we send you.
+3. Check that the page shows the same code as Relua, and choose **Sign in**.
+
+Relua signs in by itself a few seconds later. You never type a password or an email address into the app.
 
 On an iPad or iPhone, signing in opens relua.us inside the app. It closes once the code is confirmed.
 
@@ -43,12 +46,14 @@ Once you are signed in:
 
 - **Pen always draws** (on by default): a pen draws as soon as it touches the video.
 - **Draw with finger** (off by default): a finger always draws. Off, it draws only after you pick a drawing tool.
+- **Start comments the way I left the last one** (on by default): if your last comment was dictated, the next one starts dictating; if it was a voice note, the next one starts recording. Off, every comment starts with the text box.
 
 See [Pen, stylus, and touch](/guides/pen-and-touch/).
 
 ## Stylus (Mac)
 
 - **Stylus always draws** (on by default): an Apple Pencil through Sidecar, or a graphics tablet, draws as soon as it touches the video.
+- **Start comments the way I left the last one** (on by default): if your last comment was dictated, the next one starts dictating; if it was a voice note, the next one starts recording. Off, every comment starts with the text box.
 
 ## Shortcuts
 

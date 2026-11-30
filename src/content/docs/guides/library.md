@@ -70,7 +70,7 @@ Inside a folder, the **Name** / **Last opened** control beside the search field 
 
 ## Rename a video
 
-Open the video's **…** menu and choose **Rename**, type the new name, and choose **Save**. The new name reaches every computer that uses the project. Only the name in Relua changes. The video's file keeps its own name.
+Open the video's **…** menu and choose **Rename**, type the new name, and choose **Save**. On the review screen, right-click a video in the video menu to rename it (press and hold on iPad and iPhone). The new name reaches every computer that uses the project. Only the name in Relua changes. The video's file keeps its own name.
 
 ## Move a video
 

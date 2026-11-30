@@ -13,7 +13,7 @@ Share links need a paid plan: **Relua+** ($5 a month or $48 a year) or **Relua+ 
 
 1. Go to [relua.us/account](https://relua.us/account), type your email, and enter the code we send you.
 2. Choose a plan, monthly or yearly, and pay through Stripe.
-3. In Relua, open **Settings › Account**, type the same email, and enter the code.
+3. In Relua, open **Settings › Account** and choose **Sign in on relua.us**. See [Account](/reference/settings/#account).
 
 ## Create a link
 
