@@ -33,7 +33,7 @@ A recording stops on its own at five minutes.
 
 ## Replay one
 
-Select the purple replay symbol on the comment card or the timeline. The video, playhead, and clock follow the reviewer. The card shows elapsed time and a progress bar.
+Select the purple replay symbol on the comment card, or the comment's purple marker on the timeline. The video, playhead, and clock follow the reviewer. The card shows elapsed time and a progress bar.
 
 Play and Pause pause and resume the replay. At the end, Play continues the video from the last frame.
 

@@ -11,6 +11,7 @@ export default defineConfig({
       logo: { src: './src/assets/relua-mark.svg', alt: '' },
       favicon: '/favicon.svg',
       customCss: ['./src/styles/relua.css'],
+      components: { SiteTitle: './src/components/SiteTitle.astro' },
       lastUpdated: true,
       credits: false,
       editLink: { baseUrl: 'https://github.com/Relua-us/relua-docs/edit/main/' },
