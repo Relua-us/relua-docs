@@ -47,11 +47,12 @@ No administrator password is needed.
 ## First launch
 
 1. **Username:** type your name. It shows on your comments. Change it later in **Settings** › **Profile**.
-2. **Your Relua folder:** this is the folder that holds your projects and comments. Choose one:
-   - **Create a Relua folder:** choose **Create**, type a **Name**, choose **Browse** to pick where it goes, and choose **Create**.
-   - **Open a Relua folder:** if you already have one, choose **Open** and pick it.
+2. **Projects:** a project is the folder on your computer that holds your folders, videos, and comments. Choose one:
+   - **New project:** type a **Name**. The **Location** starts as the folder `Relua` in your home folder. Choose **Change** to pick another place. Choose **Create**.
+   - **Open from sync:** if someone shared a synced project with you, sign in and paste its link. See [Sync with Relua](/share/relua-sync/#open-a-project-shared-with-you).
+   - **Open existing:** if you already have a project, or a Relua folder from an earlier version, pick it.
 
-To use Relua on more than one computer, put the folder in a cloud drive. See [Sync with a cloud drive](/share/sync/).
+To use Relua on more than one computer, put the project in a cloud drive. See [Sync with a cloud drive](/share/sync/).
 
 Next: [Your first review](/start/first-review/).
 
@@ -60,4 +61,4 @@ Next: [Your first review](/start/first-review/).
 - **Mac:** drag Relua from Applications to the Trash. The [data folder](/reference/data/) stays.
 - **Windows:** open **Settings** › **Apps** › **Installed apps** and remove **Relua**. It asks **Also delete Relua's settings, drafts, and library copies of your videos from this computer?** **No**, the default, keeps them. **Yes** empties the [data folder](/reference/data/).
 
-Your Relua folder and its projects always stay. To remove them too, delete your Relua folder, and the data folder if it is still there.
+Your projects always stay. To remove them too, delete each project's folder, and the data folder if it is still there.

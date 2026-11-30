@@ -1,11 +1,11 @@
 ---
 title: Share with a link
-description: Send a project or a video as a private link that opens in a browser or in Relua.
+description: Send a folder or a video as a private link that opens in a browser or in Relua.
 sidebar:
   order: 2
 ---
 
-A share link carries the videos with their drawings, comments, voice notes, and Live recordings. Anyone with the link can watch in a browser, or import it into Relua to reply. A link stops working after 72 hours, or sooner if you choose.
+A share link sends a folder or a video. It carries the videos with their drawings, comments, voice notes, and Live recordings. Anyone with the link can watch in a browser, or import it into Relua to reply. A link stops working after 72 hours, or sooner if you choose.
 
 Share links need a paid plan: **Relua+** ($5 a month or $48 a year) or **Relua+ Pro** ($10 a month or $96 a year). See [Plans](/share/relua-sync/#plans). Opening a link is free and needs no account. Everything else in Relua stays free.
 
@@ -17,8 +17,8 @@ Share links need a paid plan: **Relua+** ($5 a month or $48 a year) or **Relua+ 
 
 ## Create a link
 
-1. Choose **Export** in the project, or from a video's **…** menu.
-2. Tick the videos, then choose **Share link**.
+1. Choose **Export** in the folder, or from a video's **…** menu.
+2. Tick the videos, then choose **Share link**. It only appears when you are signed in with a Relua+ or Relua+ Pro plan.
 3. Pick how long the link works: 12, 24, 48, or 72 hours.
 4. To see who opens it, type their emails or names under **People**. Each person gets their own link.
 5. Choose **Create link**. Relua encrypts the videos and comments and uploads them.
@@ -29,7 +29,7 @@ The email comes from Relua with your name on it, and replies go to your account'
 ## Open a link
 
 - **In a browser:** open the link. The video plays with its comments, drawings, voice notes, and Live recordings. Browsers cannot play every format. If the video does not play, import the link into Relua.
-- **In Relua:** choose the link button beside **Import project** or **Import video** (**Import from link**), paste the link, and choose **Import**. A link to one video goes into the open project. From the **Projects** screen, Relua asks **Import into** and lists your projects and **New project**. It imports like an [exported file](/share/export-import/), so you can reply and send your comments back as a file, or as a link of your own with a plan.
+- **In Relua:** choose **Import folder** where the project's folders are listed, or **Import video** inside a folder, and paste the link. A link to one video goes into the open folder. From the project's folders, Relua asks **Import into** and lists your folders and **New folder**. It imports like an [exported file](/share/export-import/), so you can reply and send your comments back as a file, or as a link of your own with a plan.
 
 ## See who opened it
 
@@ -56,4 +56,6 @@ We can see your account email and plan, how big each share is, when it was made 
 
 ## Cancel
 
-Choose **Manage plan** on [relua.us/account](https://relua.us/account). On a computer, **Manage on relua.us** in **Settings › Account** takes you there. Your plan runs to the end of the period you paid for. For a full refund, email [support@relua.us](mailto:support@relua.us) within 14 days of a payment. If you sync projects, see [When a plan ends](/share/relua-sync/#when-a-plan-ends).
+Choose **Manage plan** on [relua.us/account](https://relua.us/account). **Manage on relua.us** in **Settings › Account** takes you there. Your plan runs to the end of the period you paid for. For a full refund, email [support@relua.us](mailto:support@relua.us) within 14 days of a payment. If you sync projects, see [When a plan ends](/share/relua-sync/#when-a-plan-ends).
+
+To close your account for good, choose **Delete account** on the same page and type DELETE. It deletes the account, its share links, and the synced projects it owns, and ends the plan at once.

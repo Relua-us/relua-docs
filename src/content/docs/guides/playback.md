@@ -59,6 +59,6 @@ A filmstrip of thumbnails. Click or drag to jump. Drag its edge to resize, doubl
 
 ## Switch videos
 
-Click the video's name in the breadcrumb, or press <kbd>⌥</kbd><kbd>↑</kbd> or <kbd>⌥</kbd><kbd>↓</kbd> on Mac, <kbd>Alt</kbd><kbd>↑</kbd> or <kbd>Alt</kbd><kbd>↓</kbd> on Windows. See [Projects, folders, and videos](/guides/library/).
+Click the video's name in the title bar, or press <kbd>⌥</kbd><kbd>↑</kbd> or <kbd>⌥</kbd><kbd>↓</kbd> on Mac, <kbd>Alt</kbd><kbd>↑</kbd> or <kbd>Alt</kbd><kbd>↓</kbd> on Windows. See [Projects, folders, and videos](/guides/library/).
 
 For every shortcut, see [Keyboard shortcuts](/reference/shortcuts/).

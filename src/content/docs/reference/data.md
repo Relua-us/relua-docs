@@ -7,7 +7,7 @@ sidebar:
 
 Relua keeps your work in two places:
 
-- Your **Relua folder**, which you choose. It holds your projects and comments as plain files. See [Sync with a cloud drive](/share/sync/).
+- Your **projects**, which you choose. Each is a folder on your computer that holds your folders and comments as plain files. See [Sync with a cloud drive](/share/sync/).
 - The **data folder**, covered here. It holds the working library on this computer.
 
 ## Find the data folder
@@ -26,7 +26,7 @@ The data folder cannot be moved. Uninstalling Relua leaves it on a Mac. On Windo
 
 | Item | What it holds |
 | --- | --- |
-| `relua.sqlite3` and the files beside it | Projects, folders, comments, drawings, Live recordings, the Trash, your name, settings, and shortcuts |
+| `relua.sqlite3` and the files beside it | Folders, comments, drawings, Live recordings, the Trash, your name, settings, and shortcuts |
 | `media` | Relua's own copy of each video you added, and voice recordings |
 | `thumbnails` | The pictures on the timeline |
 | `updates` | Downloaded updates, until they are installed |
@@ -38,18 +38,18 @@ Do not rename, edit, or delete anything here while Relua is open, and do not edi
 
 Adding a video copies it into `media` at original quality, so the data folder takes about as much room as your videos.
 
-In this version, deleting a video or a project leaves its copy in `media`. Adding the same video again reuses it.
+In this version, deleting a video or a folder leaves its copy in `media`. Adding the same video again reuses it.
 
 ## What goes over the network
 
 Relua works offline. It contacts GitHub to check for an update when it opens and every 12 hours, and to download one when you ask. Nothing about your library is sent. There is no telemetry, analytics, or ads.
 
-A Relua folder inside a cloud drive is carried by that cloud drive, not by Relua.
+A project inside a cloud drive is carried by that cloud drive, not by Relua.
 
 Relua contacts relua.us only if you sign in to an account, use a [share link](/share/links/), or use [Relua sync](/share/relua-sync/).
 
 - **Share links:** creating a link uploads the videos and comments you chose. Importing a link downloads them.
-- **Relua sync:** a synced project's videos, comments, drawings, Live recordings, and voice notes go up to Relua's servers and down to the other devices and people on it.
+- **Relua sync:** a synced project's folders, videos, comments, drawings, Live recordings, and voice notes go up to Relua's servers and down to the other devices and people on it.
 
 Both are encrypted on your computer with AES-256, with a key that we do not keep. We only handle the key if you have Relua email a link or an invitation, and only to send that email.
 
