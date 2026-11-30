@@ -7,7 +7,7 @@ sidebar:
 
 ## The playback bar
 
-In a wide window the bar is one row: the skip buttons around Play, and the clock, then the timeline, then Watch/Review, speed, zoom, volume, and full screen. In a narrower window it takes two rows.
+The bar has two rows: the controls, and the timeline under them.
 
 ## Watch and Review
 
@@ -22,11 +22,11 @@ Play/Pause button or <kbd>Space</kbd>. The clock shows the current time and the 
 
 ## Skip back and forward
 
-The **−30**, **−10**, **+10**, and **+30** buttons around Play skip back or forward 10 or 30 seconds. A narrow bar shows fewer of them. <kbd>Shift</kbd><kbd>←</kbd> and <kbd>Shift</kbd><kbd>→</kbd> skip five seconds.
+The **−30**, **−10**, **+10**, and **+30** buttons around Play skip back or forward 10 or 30 seconds. A playing video keeps playing. A narrow bar shows fewer of them. <kbd>Shift</kbd><kbd>←</kbd> and <kbd>Shift</kbd><kbd>→</kbd> skip five seconds.
 
 ## Speed and shuttle
 
-The speed button (**1×** by default): 0.25×, 0.5×, 0.75×, 1×, 2×, 4×.
+The speed button (**1×** by default): 0.25×, 0.5×, 0.75×, 1×, 1.25×, 1.5×, 1.75×, 2×, 4×.
 
 <kbd>L</kbd> plays forward, <kbd>J</kbd> backward. Each extra press doubles the speed, up to 4×. <kbd>K</kbd> stops.
 

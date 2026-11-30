@@ -48,6 +48,8 @@ Select **Dictate** (the microphone) in the box to speak the text instead of typi
 
 Select **Dictate** again to stop. Dictation also stops when the comment is posted, discarded, or closed. On Windows the voice typing panel closes.
 
+Relua starts your next comment the way you left the last one, so after a dictated comment the next one starts dictating, and after a voice note the next one starts recording. Turn that off with **Start comments the way I left the last one** in [Settings](/reference/settings/).
+
 ## The comment card
 
 A card shows the comment's number, author, and time in the video.
