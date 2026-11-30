@@ -1,0 +1,45 @@
+---
+// The logo goes to relua.us; the title beside it goes to the docs' own first page.
+import { logos } from 'virtual:starlight/user-images';
+const { siteTitle, siteTitleHref } = Astro.locals.starlightRoute;
+---
+
+<div class="site-title sl-flex">
+	{logos.dark && (
+		<a class="site-logo" href="https://relua.us/" aria-label="Relua website">
+			<img alt="" src={logos.dark.src} width={logos.dark.width} height={logos.dark.height} />
+		</a>
+	)}
+	<a class="site-name" href={siteTitleHref} translate="no">{siteTitle}</a>
+</div>
+
+<style>
+	@layer starlight.core {
+		.site-title {
+			align-items: center;
+			gap: var(--sl-nav-gap);
+			font-size: var(--sl-text-h4);
+			font-weight: 600;
+			white-space: nowrap;
+			min-width: 0;
+		}
+		a {
+			color: inherit;
+			text-decoration: none;
+		}
+		.site-logo {
+			display: flex;
+			flex: none;
+		}
+		.site-name {
+			overflow: hidden;
+		}
+		img {
+			height: calc(var(--sl-nav-height) - 2 * var(--sl-nav-pad-y));
+			width: auto;
+			max-width: 100%;
+			object-fit: contain;
+			object-position: 0 50%;
+		}
+	}
+</style>
