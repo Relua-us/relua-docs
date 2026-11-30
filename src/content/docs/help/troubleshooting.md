@@ -27,12 +27,9 @@ The first time you record, your computer asks to let Relua use the microphone. I
 
 ## Relua refuses a file when importing
 
-A project file goes in with **Import project** on the **Projects** screen, and a single-video file with **Import video** inside a project. Relua says which:
+A folder file goes in with **Import folder** where the project's folders are listed, and a single-video file with **Import video** inside a folder. Relua's message says which.
 
-- "“Name” is a whole project. Go to Projects and choose Import project."
-- "That file is a single video. Open a project and choose Import video."
-
-The exported file's name says which it is: `Name (Relua project).zip` or `Name (Relua video).zip`.
+The exported file's name says which it is: `Name (Relua folder).zip` or `Name (Relua video).zip`. Files from earlier versions named `Name (Relua project).zip` are folder files.
 
 ## "Missing video files" when importing
 
@@ -66,17 +63,17 @@ Choose **Retry**.
 If it keeps happening, do not delete anything in the [data folder](/reference/data/). Write to support@relua.us instead.
 :::
 
-## "Your Relua folder cannot be found"
+## "This project’s folder cannot be found"
 
-The cloud drive that holds your Relua folder is signed out, still starting, or offline. Keep working. Your changes stay on this computer and are written to the folder when it is back.
+You see "This project’s folder cannot be found. Changes stay on this device until it is back." The cloud drive that holds the project is signed out, still starting, or offline. Keep working. Your changes are written to the project when it is back.
 
-## "A newer Relua saved part of your Relua folder"
+## "A newer Relua saved part of this project"
 
-Another computer uses a newer Relua. [Update Relua](/reference/updates/) on this one.
+You see "A newer Relua saved part of this project. Update Relua to see it." Another computer uses a newer Relua. [Update Relua](/reference/updates/) on this one.
 
 ## A video says "Locate the video file"
 
-The project lists a video whose file is not on this computer. Select it and pick your copy of the same file. See [Sync with a cloud drive](/share/sync/).
+The folder lists a video whose file is not on this computer. Select it and pick your copy of the same file. See [Sync with a cloud drive](/share/sync/).
 
 ## "This managed video failed its integrity check"
 
@@ -84,7 +81,15 @@ Relua's copy is damaged. Add the original again with **Add video**.
 
 ## A synced project link will not open
 
-You need both the link and an invitation to your account's email address. Check that you are signed in under **Settings › Account** with the address you were invited at. If you were invited at another address, ask the owner to invite this one. See [Sync with Relua](/share/relua-sync/#join-a-project).
+Open the link with **Open from sync**, under the project's name in the title bar. You need both the link and an invitation to your account's email address. Check that you are signed in under **Settings › Account** with the address you were invited at. If you were invited at another address, ask the owner to invite this one. See [Sync with Relua](/share/relua-sync/#open-a-project-shared-with-you).
+
+## "You already sync as many projects as your plan allows"
+
+Relua+ syncs up to 2 projects, Relua+ Pro up to 5. Stop syncing one you own, or change your plan at [relua.us/account](https://relua.us/account). See [Plans](/share/relua-sync/#plans).
+
+## A project cannot be switched to synced
+
+A project syncs only if you tick **Sync with Relua** when you make it. Make a new synced project and import the folders into it. See [Make a synced project](/share/relua-sync/#make-a-synced-project).
 
 ## A synced project stopped changing
 
@@ -99,7 +104,7 @@ If you were removed, or the owner stopped syncing, you keep what you already dow
 
 ## A comment was deleted by mistake
 
-With the video open, choose **Trash** in the header, then **Restore** on the comment. **Trash** shows only when the video has deleted comments. Deleted videos and projects cannot be restored.
+With the video open, choose **Trash** in the header, then **Restore** on the comment. **Trash** shows only when the video has deleted comments. Deleted videos and folders cannot be restored.
 
 ## A comment cannot be edited
 

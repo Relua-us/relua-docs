@@ -51,14 +51,14 @@ Review only. Press <kbd>R</kbd> to switch from Watch.
 | --- | --- | --- |
 | Open settings | <kbd>⌘</kbd><kbd>,</kbd> | <kbd>Ctrl</kbd><kbd>,</kbd> |
 | Add video | <kbd>⌘</kbd><kbd>O</kbd> | <kbd>Ctrl</kbd><kbd>O</kbd> |
-| New project | <kbd>⌘</kbd><kbd>N</kbd> | <kbd>Ctrl</kbd><kbd>N</kbd> |
+| New folder | <kbd>⌘</kbd><kbd>N</kbd> | <kbd>Ctrl</kbd><kbd>N</kbd> |
 | Previous video | <kbd>⌥</kbd><kbd>↑</kbd> | <kbd>Alt</kbd><kbd>↑</kbd> |
 | Next video | <kbd>⌥</kbd><kbd>↓</kbd> | <kbd>Alt</kbd><kbd>↓</kbd> |
-| Previous project | <kbd>⌘</kbd><kbd>⌥</kbd><kbd>↑</kbd> | <kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>↑</kbd> |
-| Next project | <kbd>⌘</kbd><kbd>⌥</kbd><kbd>↓</kbd> | <kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>↓</kbd> |
+| Previous folder | <kbd>⌘</kbd><kbd>⌥</kbd><kbd>↑</kbd> | <kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>↑</kbd> |
+| Next folder | <kbd>⌘</kbd><kbd>⌥</kbd><kbd>↓</kbd> | <kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>↓</kbd> |
 | Delete video | <kbd>⌘</kbd><kbd>Delete</kbd> | <kbd>Ctrl</kbd><kbd>Backspace</kbd> |
-| Delete project | <kbd>⌘</kbd><kbd>Shift</kbd><kbd>Delete</kbd> | <kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Backspace</kbd> |
-| Open project 1–9 | <kbd>⌘</kbd><kbd>1</kbd>…<kbd>9</kbd> | <kbd>Ctrl</kbd><kbd>1</kbd>…<kbd>9</kbd> |
+| Delete folder | <kbd>⌘</kbd><kbd>Shift</kbd><kbd>Delete</kbd> | <kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Backspace</kbd> |
+| Open folder 1–9 | <kbd>⌘</kbd><kbd>1</kbd>…<kbd>9</kbd> | <kbd>Ctrl</kbd><kbd>1</kbd>…<kbd>9</kbd> |
 
 ## Other keys
 
