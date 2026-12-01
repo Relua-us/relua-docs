@@ -46,7 +46,9 @@ The first time you record, your computer asks to let Relua use the microphone. S
 
 Select **Dictate** (the microphone) in the box to speak the text instead of typing it. It uses your computer's own dictation, with the language and settings you chose there: Dictation on a Mac, voice typing on Windows. On a Mac, turn Dictation on first in **System Settings** › **Keyboard**.
 
-Select **Dictate** again to stop. Dictation also stops when the comment is posted, discarded, or closed. On Windows the voice typing panel closes.
+**Dictate** is blue while you dictate. Select it again to stop: what you said stays, and you can go on typing. Dictation also stops when the comment is posted, discarded, or closed, or when you click outside it. On Windows the voice typing panel closes.
+
+If you stop from your computer's own dictation controls, **Dictate** stays blue until you select it or click outside the comment.
 
 Relua starts your next comment the way you left the last one, so after a dictated comment the next one starts dictating, and after a voice note the next one starts recording. Turn that off with **Start comments the way I left the last one** in [Settings](/reference/settings/).
 

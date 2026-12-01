@@ -7,7 +7,7 @@ sidebar:
 
 ## When Relua checks
 
-At startup and every 12 hours while open, from GitHub. Apart from [share links](/share/links/) and [Relua sync](/share/relua-sync/), it is the only time Relua uses the network. A dot on the Settings gear means an update is available.
+At startup and every 12 hours while open, from GitHub. Apart from [share links](/share/links/), [Relua sync](/share/relua-sync/), and [feedback](/help/feedback/) you send, it is the only time Relua uses the network. A dot on the Settings gear means an update is available.
 
 ## Install an update
 

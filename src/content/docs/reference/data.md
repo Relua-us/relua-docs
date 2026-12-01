@@ -46,10 +46,11 @@ Relua works offline. It contacts GitHub to check for an update when it opens and
 
 A project inside a cloud drive is carried by that cloud drive, not by Relua.
 
-Relua contacts relua.us only if you sign in to an account, use a [share link](/share/links/), or use [Relua sync](/share/relua-sync/).
+Relua contacts relua.us only if you sign in to an account, use a [share link](/share/links/), use [Relua sync](/share/relua-sync/), or send [feedback](/help/feedback/).
 
 - **Share links:** creating a link uploads the videos and comments you chose. Importing a link downloads them.
 - **Relua sync:** a synced project's folders, videos, comments, drawings, Live recordings, and voice notes go up to Relua's servers and down to the other devices and people on it.
+- **Feedback:** pressing **Send** in the feedback form sends what the form shows, and nothing else. Nothing is sent before that.
 
 Both are encrypted on your computer with AES-256, with a key that we do not keep. We only handle the key if you have Relua email a link or an invitation, and only to send that email.
 
