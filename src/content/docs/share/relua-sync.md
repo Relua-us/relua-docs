@@ -1,18 +1,18 @@
 ---
 title: Sync with Relua
-description: Keep a project in step across your devices and with the people you invite, end-to-end encrypted.
+description: Keep a project in step across your devices and with the people you invite, encrypted on your device first.
 sidebar:
   order: 3
 ---
 
-Relua sync keeps a whole project on Relua's servers, with every folder and video in it, so your own devices and the people you invite stay in step. Everything is encrypted on your device first. Relua cannot read synced projects.
+Relua sync keeps a whole project on Relua's servers, with every folder and video in it, so your own devices and the people you invite stay in step. Everything is encrypted on your device first, and you choose whether a synced project is Private, with a password that keeps even Relua out, or Standard.
 
 Syncing a project needs a paid plan. Opening one that is shared with you needs an account, but no plan.
 
 ## Cloud drive or Relua sync?
 
 - **A cloud drive** is free. Put a project in iCloud Drive, Google Drive, or OneDrive, and it carries the project between your own computers. See [Sync with a cloud drive](/share/sync/).
-- **Relua sync** is for working on a project with other people. It needs no cloud drive, and Relua cannot read what it stores.
+- **Relua sync** is for working on a project with other people. It needs no cloud drive.
 
 ## Plans
 
@@ -35,11 +35,29 @@ A project syncs from the day you make it. This can’t be changed after the proj
 2. Choose the project's name in the title bar, then **Manage projects**, then **New project**.
 3. Type a **Name**, pick a **Location**, and type **Your name** in that project.
 4. Where Relua asks where the project is kept, choose **Synced with Relua**. It shows how many of your plan's synced projects are used, such as "0 of 2 synced projects". **On this device** uploads nothing.
-5. Choose **Create**.
+5. Choose **Private** or **Standard** (see below). For Private, type a **Password** of at least 8 characters, twice.
+6. Choose **Create**.
 
 Relua asks where the project is kept only when you are signed in with a plan. If you already sync as many projects as your plan allows, Relua says so.
 
-A synced project shows its state beside the project's name in the title bar: Synced, Syncing…, Offline, Plan ended, Storage full, Signed out, or Could not sync. Choose it to open the project's people dialog. The same dialog is under the project's name menu as **People and sync**. For the owner, the dialog also shows the storage used, such as "3.2 GB of 25 GB".
+## Private or Standard
+
+You choose when you make the project, and it stays that way.
+
+| | Private | Standard |
+| --- | --- | --- |
+| To open it on a device | Type the project's password, once | Nothing |
+| Can Relua read it | No | Yes |
+| If the password is forgotten | Set a new one from a device that has the project | No password |
+
+- **Private:** tell the password to the people you invite, in person or in a message. Relua never has it, so Relua cannot send it or look it up. A long phrase is safer than a short word.
+- **Standard:** Relua keeps the project's key and hands it to each device, yours and the people's you invite.
+
+To change a Private project's password, open the project's people (the sync state beside its name), choose **Change password**, and type the new one twice. People who already opened the project keep it. Anyone opening it from then on needs the new password. This works on any device that already has the project, so it is also the way out of a forgotten password.
+
+A project synced with Relua 0.2.1 or earlier is Private with no password yet. Its owner chooses **Set password** in the project's people before anyone new can open it.
+
+A synced project shows its state beside the project's name in the title bar: Synced, Syncing…, Offline, Plan ended, Storage full, Signed out, or Could not sync. Choose it to open the project's people dialog. A right-click on the project's name offers the same dialog as **People and sync**. For the owner, the dialog also shows the storage used, such as "3.2 GB of 25 GB".
 
 In a synced project, every video's file is copied into the project so it is carried, and Relua does not ask whether to copy a video in. That takes disk space.
 
@@ -47,7 +65,7 @@ Everyone who uses the project needs Relua 0.2.2 or later. An older Relua cannot 
 
 ## Invite people
 
-1. Choose the sync state beside the project's name, or **People and sync** in the project's name menu.
+1. Choose the sync state beside the project's name in the title bar.
 2. Type the person's email address.
 3. Choose **View and reply** or **Edit**.
 4. Choose **Invite**. Relua emails them.
@@ -75,21 +93,20 @@ Deleting a folder in a synced project removes it for everyone the project is syn
 
 1. Install Relua, or [update it](/reference/updates/) to 0.2.2 or later.
 2. Under **Settings › Account**, sign in with the email address the invitation was sent to. A free account is enough.
-3. Open the **Projects** screen: choose the project's name in the title bar, then **Manage projects**. When an invitation is waiting, the screen shows it, such as "1 invitation", with **View**, and so does the project's name menu.
-4. Choose **Shared with you**. The project is listed as "From name@example.com". Its name shows once it has opened.
+3. Open the **Projects** screen: choose the project's name in the title bar, then **Manage projects**. When an invitation is waiting, the screen shows it, such as "1 invitation", with **View**.
+4. Choose **Shared with you**. The project is listed as "From name@example.com", with **Private** or **Standard**. Its name shows once it has opened.
 5. Pick where it is kept under **Location**, and choose **Accept**. **Decline** turns the invitation down.
+6. For a Private project, type the password the owner told you, and choose **Open**.
 
-Relua gets the project's key from a device that already has the project, and the project opens by itself. Nobody copies or pastes anything. Once it is open, Relua asks **Your name in** *project name* once, offering the name you used last. The project fills in as its files download.
-
-If the row says **Waiting for a device that has this project**, see [below](#waiting-for-a-device-that-has-this-project).
+The project opens at once. Relua then asks **Your name in** *project name* once, offering the name you used last. The project fills in as its files download.
 
 ## Use it on another device
 
 1. On the other device, sign in under **Settings › Account** with the same account.
 2. Choose the project's name in the title bar, then **Manage projects**, then **Shared with you**.
-3. The project is listed as **Your synced project**. Pick a **Location** and choose **Open**.
+3. The project is listed as **Your synced project**. Pick a **Location** and choose **Open**. For a Private project, type its password.
 
-It opens once the first device has had Relua open. Your own devices do not count toward the people on the project.
+Your own devices do not count toward the people on the project.
 
 ## Leave or delete from Shared with you
 
@@ -100,15 +117,6 @@ In **Shared with you**:
 
 Both ask once.
 
-## Waiting for a device that has this project
-
-The key comes from a device that already has the project, and none of them has Relua open right now.
-
-1. On a computer that already has the project, usually the owner's, open Relua, signed in, and leave it open for a minute.
-2. Make sure everyone uses Relua 0.2.2 or later. An older Relua cannot hand over the key.
-
-The project then opens by itself.
-
 ## What stays in step
 
 - Every folder in the project, and renames
@@ -118,11 +126,11 @@ The project then opens by itself.
 
 Your name, appearance, shortcuts, and unposted comments stay on each device.
 
-## Remove a person, leave, or stop
+## Remove a person, leave, or stop syncing
 
 - **Remove:** under **People**, the owner chooses **Remove** beside a person, then confirms. Someone you remove keeps what they already downloaded but gets nothing new.
 - **Leave project:** someone invited chooses **Leave project** in **People and sync**, then confirms. They stop getting changes. The project stays on their device.
-- **Stop syncing:** the owner chooses **Stop syncing**, then confirms. Relua deletes its copy and the people you invited stop getting changes. The project stays on your device as an ordinary project, and everyone keeps their own copy.
+- **Stop syncing:** the owner right-clicks the project's name in the title bar, chooses **Stop syncing…**, then confirms. Relua deletes its copy and the people you invited stop getting changes. The project stays on your device as an ordinary project, and everyone keeps their own copy.
 
 ## When a plan ends
 
@@ -132,8 +140,11 @@ When the plan does end, the owner's synced projects become read-only. Changes no
 
 ## How it stays private
 
-Relua encrypts each project on your device with AES-256 before it uploads. The key is handed over from a device that already has the project, and Relua's servers never hold it, so they store data they cannot read: videos, comments, voice notes, the names of the project and its folders, and file names.
+Relua encrypts each project on your device with AES-256 before it uploads: videos, comments, voice notes, the names of the project and its folders, and file names.
 
-An emailed invitation is the exception. To send it, Relua's servers and email provider handle the person's address, your name, and the project's title. We keep only the time it was sent.
+- **Private:** your app locks the project's key with your password, and Relua's servers store only the locked key. They never get the password, so they cannot read the project. A short or easily guessed password protects less.
+- **Standard:** your app gives Relua's servers the key, sealed so only they can open it, and they pass it to each device of yours and of the people you invite. Relua is able to read a Standard project.
+
+To email an invitation, Relua's servers and email provider handle the person's address, your name, and the project's title. We keep only the time it was sent.
 
 We can see the owner's and members' email addresses and what each person may do, how big each synced project is, how many files it has, when it changed, and what kind each file is: a folder's own file, a video's notes, a voice recording, or a video.

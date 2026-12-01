@@ -83,13 +83,17 @@ Relua's copy is damaged. Add the original again with **Add video**.
 
 Invitations are under **Manage projects › Shared with you**. Check that you are signed in under **Settings › Account** with the address the invitation was sent to. If you were invited at another address, ask the owner to invite this one. See [Sync with Relua](/share/relua-sync/#join-a-project-shared-with-you).
 
-## "Waiting for a device that has this project"
+## "That password does not open this project"
 
-The project's key comes from a device that already has the project. Open Relua on a computer that has it, usually the owner's, signed in, and leave it open for a minute. The project then opens by itself. Everyone needs Relua 0.2.2 or later: an older Relua cannot hand over or receive the key.
+A Private project opens with the password its owner chose. Check it with them: capitals and spaces count. If the owner changed it, you need the new one. If nobody remembers it, the owner sets a new one on a device that already has the project: the sync state beside the project's name, then **Change password**.
+
+## "This project's owner has not set a password for it yet"
+
+The project was synced with Relua 0.2.1 or earlier. Its owner opens it in Relua 0.2.2 or later, chooses the sync state beside its name, then **Set password**, and tells you the password.
 
 ## "You already sync as many projects as your plan allows"
 
-Relua+ syncs up to 2 projects, Relua+ Pro up to 5. Stop syncing one you own, or change your plan at [relua.us/account](https://relua.us/account). See [Plans](/share/relua-sync/#plans).
+Relua+ syncs up to 2 projects, Relua+ Pro up to 5. Stop syncing one you own (right-click the project's name in the title bar, then **Stop syncing…**), or change your plan at [relua.us/account](https://relua.us/account). See [Plans](/share/relua-sync/#plans).
 
 ## A project cannot be switched to synced
 
