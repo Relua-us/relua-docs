@@ -32,7 +32,7 @@ Buy, change, or cancel a plan at [relua.us/account](https://relua.us/account). T
 A project syncs from the day you make it. A project that is not synced cannot be switched to synced later. Make a new synced project instead, and export the folders you want from the old project and import them into it.
 
 1. Sign in under **Settings › Account** with the account that has the plan.
-2. Choose the project's name in the title bar, then **New project**.
+2. Choose the project's name in the title bar, then **Manage projects**, then **New project**.
 3. Type a **Name** and pick a **Location**.
 4. Tick **Sync with Relua**. It shows how many of your plan's synced projects are used, such as "1 of 2 synced projects".
 5. Choose **Create**.
@@ -74,7 +74,7 @@ Deleting a folder in a synced project removes it for everyone the project is syn
 ## Open a project shared with you
 
 1. Under **Settings › Account**, sign in with the email address you were invited at.
-2. Choose the project's name in the title bar, then **Open from sync**. On the **Projects** screen, choose **Open from sync**.
+2. Choose the project's name in the title bar, then **Manage projects**, then **Open from sync**.
 3. Paste the link. Relua shows the project's name and who shares it.
 4. Pick a **Location** and choose **Open**. On a Mac or a Windows PC it starts as the folder `Relua` in your home folder.
 
@@ -88,7 +88,7 @@ Pasting a synced project's link into **Import folder** or **Import video** also 
 
 1. On the first device, open the project's sync dialog and choose **Copy link**.
 2. On the other device, sign in under **Settings › Account** with the same account.
-3. Choose the project's name in the title bar, then **Open from sync**, paste the link, pick a **Location**, and choose **Open**.
+3. Choose the project's name in the title bar, then **Manage projects**, then **Open from sync**. Paste the link, pick a **Location**, and choose **Open**.
 
 Your own devices do not count toward the people on the project.
 
