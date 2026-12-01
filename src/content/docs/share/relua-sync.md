@@ -34,11 +34,11 @@ A project syncs from the day you make it. This can’t be changed after the proj
 1. Sign in under **Settings › Account** with the account that has the plan.
 2. Choose the project's name in the title bar, then **Manage projects**, then **New project**.
 3. Type a **Name**, pick a **Location**, and type **Your name** in that project.
-4. Where Relua asks where the project is kept, choose **Synced with Relua**. It shows how many of your plan's synced projects are used, such as "0 of 2 synced projects". **On this device** uploads nothing.
-5. Choose **Private** or **Standard** (see below). For Private, type a passphrase of 8 or more characters in the field under it. Keep it somewhere safe: Relua does not show it again.
+4. Under **Synced with Relua**, choose **Private** or **Standard** (see below). That line shows how many of your plan's synced projects are used, such as "0 of 2 synced projects". **On this device** uploads nothing.
+5. For Private, type a passphrase of 8 or more characters in the field beside it. Keep it somewhere safe: Relua does not show it again.
 6. Choose **Create**.
 
-Relua asks where the project is kept only when you are signed in with a plan. If you already sync as many projects as your plan allows, Relua says so.
+Relua asks where the project is kept only when you are signed in with a plan. If you already sync as many projects as your plan allows, **Private** and **Standard** cannot be chosen.
 
 ## Private or Standard
 
