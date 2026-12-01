@@ -83,13 +83,13 @@ Relua's copy is damaged. Add the original again with **Add video**.
 
 Invitations are under **Manage projects › Shared with you**. Check that you are signed in under **Settings › Account** with the address the invitation was sent to. If you were invited at another address, ask the owner to invite this one. See [Sync with Relua](/share/relua-sync/#join-a-project-shared-with-you).
 
-## "That password does not open this project"
+## "That passphrase does not open this project"
 
-A Private project opens with the password its owner chose. Check it with them: capitals and spaces count. If the owner changed it, you need the new one. If nobody remembers it, the owner sets a new one on a device that already has the project: the sync state beside the project's name, then **Change password**.
+A Private project opens with the passphrase its owner chose. Check it with them: capitals and spaces count. Relua does not keep the passphrase, so it cannot look it up or reset it. If nobody remembers it, the devices that already have the project keep syncing, and the owner makes a new synced project for anyone else. See [Private or Standard](/share/relua-sync/#private-or-standard).
 
-## "This project's owner has not set a password for it yet"
+## A project synced with Relua 0.2.1 or earlier
 
-The project was synced with Relua 0.2.1 or earlier. Its owner opens it in Relua 0.2.2 or later, chooses the sync state beside its name, then **Set password**, and tells you the password.
+It is Private with no passphrase yet. Its owner opens it in Relua 0.2.2 or later, chooses the sync state beside its name, then **Set passphrase**, once, and tells the passphrase to the people on the project. Until then nobody new can be invited, and someone invited earlier does not see it under **Shared with you**.
 
 ## "You already sync as many projects as your plan allows"
 
