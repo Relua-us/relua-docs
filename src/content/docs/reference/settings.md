@@ -11,7 +11,7 @@ Click the gear, or press <kbd>⌘</kbd><kbd>,</kbd> on Mac, <kbd>Ctrl</kbd><kbd>
 
 ## Profile
 
-- **Full name**: shown on your comments. Starts as the name you typed in the **Username** dialog.
+- **Your name in this project**: shown on your comments in the open project. Each project keeps its own name for you.
 
 ## Account
 
@@ -21,11 +21,13 @@ Sign in to use [share links](/share/links/) and [Relua sync](/share/relua-sync/)
 2. In the browser, sign in with your email and the code we send you.
 3. Check that the page shows the same code as Relua, and choose **Sign in**.
 
+If you leave or reload the page after asking for a code, it comes back to entering that code, and the code already emailed still works. **Send a new code** is available two minutes after the last one. Asking sooner sends nothing new.
+
 Relua signs in by itself a few seconds later. You never type a password or an email address into the app.
 
 On an iPad or iPhone, signing in opens relua.us inside the app. It closes once the code is confirmed.
 
-To open a synced project shared with you, sign in with the email address you were invited at.
+To join a synced project shared with you, sign in with the email address the invitation was sent to. A free account is enough. See [Sync with Relua](/share/relua-sync/#join-a-project-shared-with-you).
 
 Once you are signed in:
 

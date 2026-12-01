@@ -52,7 +52,7 @@ Relua contacts relua.us only if you sign in to an account, use a [share link](/s
 - **Relua sync:** a synced project's folders, videos, comments, drawings, Live recordings, and voice notes go up to Relua's servers and down to the other devices and people on it.
 - **Feedback:** pressing **Send** in the feedback form sends your report with your Relua version and system, and nothing else. Nothing is sent before that.
 
-Both are encrypted on your computer with AES-256, with a key that we do not keep. We only handle the key if you have Relua email a link or an invitation, and only to send that email.
+Both are encrypted on your computer with AES-256, with a key that we do not keep. We only handle a share link's key if you have Relua email the link, and only to send that email. A synced project's key never reaches our servers.
 
 ## Keep it safe
 

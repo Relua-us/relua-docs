@@ -30,8 +30,6 @@ Files exported by earlier versions, named `Name (Relua project).zip`, import as 
 
 A file of the other kind is refused, with a message saying where it goes: a folder file goes in with **Import folder**, a single video with **Import video** inside a folder.
 
-Pasting a synced project's link takes you to **Open from sync**. See [Sync with Relua](/share/relua-sync/#open-a-project-shared-with-you).
-
 ## Going back and forth
 
 Importing never overwrites. Relua adds what is new and skips what you have, so a repeat import changes nothing. Comments, replies, and Trash changes from both sides end up on both.

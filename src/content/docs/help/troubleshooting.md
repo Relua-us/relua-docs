@@ -79,9 +79,13 @@ The folder lists a video whose file is not on this computer. Select it and pick 
 
 Relua's copy is damaged. Add the original again with **Add video**.
 
-## A synced project link will not open
+## A project shared with you is not listed
 
-Open the link with **Open from sync**, under the project's name in the title bar. You need both the link and an invitation to your account's email address. Check that you are signed in under **Settings › Account** with the address you were invited at. If you were invited at another address, ask the owner to invite this one. See [Sync with Relua](/share/relua-sync/#open-a-project-shared-with-you).
+Invitations are under **Manage projects › Shared with you**. Check that you are signed in under **Settings › Account** with the address the invitation was sent to. If you were invited at another address, ask the owner to invite this one. See [Sync with Relua](/share/relua-sync/#join-a-project-shared-with-you).
+
+## "Waiting for a device that has this project"
+
+The project's key comes from a device that already has the project. Open Relua on a computer that has it, usually the owner's, signed in, and leave it open for a minute. The project then opens by itself. Everyone needs Relua 0.2.2 or later: an older Relua cannot hand over or receive the key.
 
 ## "You already sync as many projects as your plan allows"
 
@@ -89,7 +93,7 @@ Relua+ syncs up to 2 projects, Relua+ Pro up to 5. Stop syncing one you own, or 
 
 ## A project cannot be switched to synced
 
-A project syncs only if you tick **Sync with Relua** when you make it. Make a new synced project and import the folders into it. See [Make a synced project](/share/relua-sync/#make-a-synced-project).
+A project syncs only if you choose **Synced with Relua** when you make it. Make a new synced project and import the folders into it. See [Make a synced project](/share/relua-sync/#make-a-synced-project).
 
 ## A synced project stopped changing
 

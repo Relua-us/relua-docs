@@ -19,8 +19,9 @@ Earlier versions of Relua called a project a Relua folder. It works the same way
 On the first computer:
 
 1. On the **Projects** screen, choose **New project**. Relua shows that screen the first time it opens. Later, choose the project's name in the title bar, then **Manage projects**, then **New project**.
-2. Type a **Name**, choose **Change** beside **Location**, and pick a place in your cloud drive.
-3. Choose **Create**.
+2. Type a **Name** and **Your name**, choose **Change** beside **Location**, and pick a place in your cloud drive.
+3. With a plan, Relua asks where the project is kept. Choose **On this device**.
+4. Choose **Create**.
 
 On the other computer:
 
