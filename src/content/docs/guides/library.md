@@ -12,7 +12,8 @@ A project holds folders. Folders hold videos, and other folders. On disk a proje
 The title bar shows where you are: the Relua mark, the project's name ▾, then the folders and the video you have open.
 
 - The Relua mark goes back to the list of the project's folders.
-- The project's name opens a menu with the projects on this device. The open one is ticked, and a synced one is marked with a cloud. Below them are **New project**, **Open from sync**, and **Manage projects**.
+- The project's name opens a menu with the projects on this device. The open one is ticked, and a synced one is marked with a cloud. Below them, **Manage projects** opens the **Projects** screen, where you make a project or open one from sync.
+- A folder's name opens a menu with the project's folders. Choose one to open it. Choosing the folder you are in takes you from a video back to that folder.
 
 ## Projects
 

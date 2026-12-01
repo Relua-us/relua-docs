@@ -60,7 +60,7 @@ On Windows a finger draws only after you pick a drawing tool, unless **Draw with
 Choose **Retry**.
 
 :::caution
-If it keeps happening, do not delete anything in the [data folder](/reference/data/). Write to support@relua.us instead.
+If it keeps happening, do not delete anything in the [data folder](/reference/data/). [Send feedback](/help/feedback/) or write to support@relua.us instead.
 :::
 
 ## "This project’s folder cannot be found"
