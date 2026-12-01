@@ -9,7 +9,7 @@ Relua is in beta. Tell us what broke or what is missing, straight from the app.
 
 ## Send a report
 
-1. Select **Beta · Feedback** in the bottom left corner of the window. Beside a wide playback bar it is a round button with a speech bubble.
+1. Select **Send feedback**, marked BETA, in the bottom left corner of the window. Beside a wide playback bar it is a round button with a speech bubble.
 2. Choose **Bug**, **Idea**, or **Other**.
 3. Write what happened, or what you would like.
 4. To get a reply, add your email address. Leave it empty to stay anonymous.
