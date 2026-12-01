@@ -21,7 +21,7 @@ On an iPad or iPhone, write to [support@relua.us](mailto:support@relua.us) inste
 
 ## What is sent
 
-Only what the form shows, and only when you select **Send**:
+Only this, and only when you select **Send**:
 
 - the kind of report and your message
 - your Relua version and system, for example "Relua 0.2.1 · macOS 15.1 · arm64"

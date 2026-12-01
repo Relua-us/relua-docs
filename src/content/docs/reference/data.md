@@ -50,7 +50,7 @@ Relua contacts relua.us only if you sign in to an account, use a [share link](/s
 
 - **Share links:** creating a link uploads the videos and comments you chose. Importing a link downloads them.
 - **Relua sync:** a synced project's folders, videos, comments, drawings, Live recordings, and voice notes go up to Relua's servers and down to the other devices and people on it.
-- **Feedback:** pressing **Send** in the feedback form sends what the form shows, and nothing else. Nothing is sent before that.
+- **Feedback:** pressing **Send** in the feedback form sends your report with your Relua version and system, and nothing else. Nothing is sent before that.
 
 Both are encrypted on your computer with AES-256, with a key that we do not keep. We only handle the key if you have Relua email a link or an invitation, and only to send that email.
 
