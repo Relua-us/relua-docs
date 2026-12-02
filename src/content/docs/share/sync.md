@@ -12,15 +12,16 @@ Earlier versions of Relua called a project a Relua folder. It works the same way
 ## Cloud drive or Relua sync?
 
 - **A cloud drive** is free and carries a whole project between your own computers. Your cloud drive's company stores your files.
-- **[Relua sync](/share/relua-sync/)** carries a whole project to your own devices and the people you invite. The project's owner needs a paid plan. It needs no cloud drive, Relua cannot read what it stores, and it is made for working with other people.
+- **[Relua sync](/share/relua-sync/)** carries a whole project to your own devices and the people you invite. The project's owner needs a paid plan. It needs no cloud drive, it is made for working with other people, and a Private project is locked with a passphrase so that Relua cannot read it.
 
 ## Set it up
 
 On the first computer:
 
 1. On the **Projects** screen, choose **New project**. Relua shows that screen the first time it opens. Later, choose the project's name in the title bar, then **Manage projects**, then **New project**.
-2. Type a **Name**, choose **Change** beside **Location**, and pick a place in your cloud drive.
-3. Choose **Create**.
+2. Type a **Name** and **Your name**, choose **Change** beside **Location**, and pick a place in your cloud drive.
+3. With a plan, Relua asks where the project is kept. Choose **On this device**.
+4. Choose **Create**.
 
 On the other computer:
 

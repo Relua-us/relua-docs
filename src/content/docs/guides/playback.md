@@ -26,9 +26,9 @@ The **−30**, **−10**, **+10**, and **+30** buttons around Play skip back or 
 
 ## Speed and shuttle
 
-The speed button (**1×** by default): 0.25×, 0.5×, 0.75×, 1×, 1.25×, 1.5×, 1.75×, 2×, 4×.
+The gear at the right of the playback bar opens the speeds: 0.25×, 0.5×, 0.75×, 1×, 1.25×, 1.5×, 1.75×, 2×. It is lit while the video plays at another speed than 1×.
 
-<kbd>L</kbd> plays forward, <kbd>J</kbd> backward. Each extra press doubles the speed, up to 4×. <kbd>K</kbd> stops.
+<kbd>L</kbd> plays forward, <kbd>J</kbd> backward. Each extra press doubles the speed, up to 2×. <kbd>K</kbd> stops.
 
 ## Step through frames
 
@@ -47,7 +47,7 @@ The zoom button (**Fit** by default): **Fit**, 150%, 200%, 300%, 400%. <kbd>=</k
 
 ## Volume
 
-The **Volume** speaker button opens a slider. While it's open, <kbd>↑</kbd> and <kbd>↓</kbd> change the volume, and <kbd>Home</kbd> and <kbd>End</kbd> jump to 0 and 100. Unmuting returns to your last volume.
+The speaker beside **Play** mutes and unmutes. Rest the pointer on it and a slider slides out: drag it, or select it and use <kbd>↑</kbd> and <kbd>↓</kbd>, with <kbd>Home</kbd> and <kbd>End</kbd> for 0 and 100. Unmuting returns to your last volume. On an iPad or iPhone the speaker opens the slider above the bar.
 
 ## Full screen
 

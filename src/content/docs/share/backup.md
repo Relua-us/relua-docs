@@ -21,7 +21,7 @@ Repeat for each folder. To restore, choose **Import folder** where the project's
 ## Move to a new computer
 
 - **Your project is in a cloud drive:** [install Relua](/start/install/), choose **Open existing**, and pick the project's folder. See [Sync with a cloud drive](/share/sync/).
-- **Your project is synced with Relua:** sign in on the new computer, choose **Open from sync**, and paste the project's link. See [Sync with Relua](/share/relua-sync/#use-it-on-another-device).
+- **Your project is synced with Relua:** sign in on the new computer with the same account, choose **Shared with you**, and choose **Open** beside **Your synced project**. See [Sync with Relua](/share/relua-sync/#use-it-on-another-device).
 - **Otherwise:** export each folder, then import the files on the new computer.
 
 ## Back up the data folder

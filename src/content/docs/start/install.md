@@ -46,11 +46,13 @@ No administrator password is needed.
 
 ## First launch
 
-1. **Username:** type your name. It shows on your comments. Change it later in **Settings** › **Profile**.
-2. **Projects:** a project is the folder on your computer that holds your folders, videos, and comments. Choose one:
-   - **New project:** type a **Name**. The **Location** starts as the folder `Relua` in your home folder. Choose **Change** to pick another place. Choose **Create**.
-   - **Open from sync:** if someone shared a synced project with you, sign in and paste its link. See [Sync with Relua](/share/relua-sync/#open-a-project-shared-with-you).
-   - **Open existing:** if you already have a project, or a Relua folder from an earlier version, pick it.
+Relua opens on **Projects**. A project is the folder on your computer that holds your folders, videos, and comments. Choose one:
+
+- **New project:** type a **Name** and **Your name**, which shows on your comments in this project. The **Location** starts as the folder `Relua` in your home folder. Choose **Change** to pick another place. Choose **Create**.
+- **Shared with you:** if someone invited you to a synced project, sign in and accept it. See [Sync with Relua](/share/relua-sync/#join-a-project-shared-with-you).
+- **Open existing:** if you already have a project, or a Relua folder from an earlier version, pick it.
+
+A project you open or accept for the first time asks **Your name in** that project. Change it later in **Settings** › **Profile**.
 
 To use Relua on more than one computer, put the project in a cloud drive. See [Sync with a cloud drive](/share/sync/).
 
