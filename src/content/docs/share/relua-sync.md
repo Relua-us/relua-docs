@@ -23,7 +23,7 @@ Syncing a project needs a paid plan. Opening one that is shared with you needs a
 
 Both plans include [share links](/share/links/). Storage is one allowance for your share links and the projects you sync. What other people add to your project counts against your storage. For bigger teams, write to [support@relua.us](mailto:support@relua.us).
 
-Buy, change, or cancel a plan at [relua.us/account](https://relua.us/account). The app shows your plan but does not sell one. **Manage on relua.us** in **Settings › Account** opens that page. For a full refund, email [support@relua.us](mailto:support@relua.us) within 14 days of a payment.
+Buy, change, or cancel a plan at [relua.us/account](https://relua.us/account). The app shows your plan but does not sell one. **Manage on relua.us** in **Settings › Account** opens that page. A cancelled plan runs to the end of the period you paid for; payments are not refunded.
 
 **Delete account** on that page deletes your account for good, with your share links and the synced projects you own, and ends your plan at once.
 

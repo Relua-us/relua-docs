@@ -56,6 +56,6 @@ We can see your account email and plan, how big each share is, when it was made 
 
 ## Cancel
 
-Choose **Manage plan** on [relua.us/account](https://relua.us/account). **Manage on relua.us** in **Settings › Account** takes you there. Your plan runs to the end of the period you paid for. For a full refund, email [support@relua.us](mailto:support@relua.us) within 14 days of a payment. If you sync projects, see [When a plan ends](/share/relua-sync/#when-a-plan-ends).
+Choose **Manage plan** on [relua.us/account](https://relua.us/account). **Manage on relua.us** in **Settings › Account** takes you there. Your plan runs to the end of the period you paid for, and payments are not refunded. If you sync projects, see [When a plan ends](/share/relua-sync/#when-a-plan-ends).
 
 To close your account for good, choose **Delete account** on the same page and type DELETE. It deletes the account, its share links, and the synced projects it owns, and ends the plan at once.
