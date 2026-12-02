@@ -33,4 +33,4 @@ No account is needed. Nothing about your library, videos, or comments is include
 
 Check that you are online and select **Send** again. What you wrote stays in the form until it is sent, as long as Relua stays open.
 
-Relua takes one report every five minutes from a network, and ten a day. If it says you sent one a moment ago, wait a few minutes and select **Send** again.
+Relua takes one report every five minutes from a network. If it says you sent one a moment ago, wait a few minutes and select **Send** again.
