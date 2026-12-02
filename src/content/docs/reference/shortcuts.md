@@ -64,7 +64,7 @@ Review only. Press <kbd>R</kbd> to switch from Watch.
 
 - <kbd>Esc</kbd>: closes dialogs and menus, exits full screen, leaves a replay, or puts the drawing tool down.
 - <kbd>Page Up</kbd> / <kbd>Page Down</kbd>: move between comments in full-screen Review.
-- Volume slider open: <kbd>↑</kbd> and <kbd>↓</kbd> change the volume, <kbd>Home</kbd> and <kbd>End</kbd> jump to 0 and 100.
+- Volume slider selected: <kbd>↑</kbd> and <kbd>↓</kbd> change the volume, <kbd>Home</kbd> and <kbd>End</kbd> jump to 0 and 100.
 
 ## Change a shortcut
 

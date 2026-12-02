@@ -6,7 +6,7 @@ sidebar:
 ---
 
 - **Skip ahead:** **−10** and **+10**, or **−30** and **+30**, beside Play. <kbd>Shift</kbd><kbd>←</kbd> <kbd>Shift</kbd><kbd>→</kbd> skip five seconds.
-- **Scrub fast:** <kbd>L</kbd> forward, <kbd>J</kbd> backward, each press doubles speed up to 4×. <kbd>K</kbd> stops.
+- **Scrub fast:** <kbd>L</kbd> forward, <kbd>J</kbd> backward, each press doubles speed up to 2×. <kbd>K</kbd> stops.
 - **Exact frame:** step with <kbd>←</kbd> <kbd>→</kbd>, then draw. The first stroke pauses and pins the comment there.
 - **Put a tool down:** choose it again, or press <kbd>V</kbd> or <kbd>Esc</kbd>.
 - **Point without ink:** **Laser pointer** (<kbd>B</kbd>) leaves a red trail that stays a little over a second. A Live recording captures it.
