@@ -44,6 +44,10 @@ Once you are signed in:
 - **Light**
 - **Dark**
 
+On a Mac, iPad, or iPhone:
+
+- **Captions** (off by default): shows the captions or subtitles a video file carries. The same switch is in the gear on the playback bar. See [Captions](/guides/playback/#captions).
+
 ## Pen & touch (Windows)
 
 - **Pen always draws** (on by default): a pen draws as soon as it touches the video.

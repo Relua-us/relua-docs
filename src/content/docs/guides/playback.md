@@ -32,6 +32,12 @@ The gear at the right of the playback bar opens the speeds: 0.25×, 0.5×, 0.75�
 
 <kbd>L</kbd> plays forward, <kbd>J</kbd> backward. Each extra press doubles the speed, up to 2×. <kbd>K</kbd> stops.
 
+## Captions
+
+Some video files carry their own captions or subtitles. Relua leaves them off. To see them, open the gear at the right of the playback bar and select **Captions** under the speeds, or turn on **Captions** in **Settings › Appearance**. It is one setting for every video, and Relua remembers it.
+
+Captions are shown on a Mac, iPad, and iPhone. A video without captions looks the same either way.
+
 ## Step through frames
 
 | To | Press |
