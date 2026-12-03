@@ -14,7 +14,7 @@ The title bar shows where you are: the Relua mark, the project's name ▾, then 
 - The Relua mark goes back to the list of the project's folders.
 - The project's name opens a menu with the projects on this device. The open one is ticked, and a synced one is marked with a cloud. Below them, **Manage projects** opens the **Projects** screen, where you make a project or accept one shared with you. In a synced project, the sync state beside the name opens the project's people, and a right-click on the name offers **People and sync** and, for its owner, **Stop syncing…**.
 - Beside a synced project's name, its sync state shows, such as **Synced**, **Syncing…**, or **Offline**. Choose it to open the project's people dialog. See [Sync with Relua](/share/relua-sync/).
-- A folder's name opens a menu with the project's folders, ending in **New folder** and **All folders**. Choose a folder to open it. Choosing the folder you are in takes you from a video back to that folder.
+- A folder's name opens a menu with the project's folders, ending in **All folders**. Choose a folder to open it. Choosing the folder you are in takes you from a video back to that folder.
 
 Right-click a row of these menus, or a name in the title bar, for its options (Control-click on a Mac, press and hold on iPad and iPhone).
 

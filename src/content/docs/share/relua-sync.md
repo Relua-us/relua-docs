@@ -61,6 +61,10 @@ A synced project shows its state beside the project's name in the title bar: Syn
 
 In a synced project, every video's file is copied into the project so it is carried, and Relua does not ask whether to copy a video in. That takes disk space.
 
+A video someone else added shows **Downloading…** until its file has arrived. It opens once the download is done.
+
+On a Mac or PC, closing Relua with a synced project open first sends what you changed. If that takes more than a moment, Relua shows **Finishing sync…**. **Cancel** keeps Relua open, and **Close now** closes it and sends the rest the next time it opens.
+
 Everyone who uses the project needs Relua 0.2.2 or later. An older Relua cannot join a synced project. [Update Relua](/reference/updates/).
 
 ## Invite people

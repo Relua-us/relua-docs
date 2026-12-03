@@ -17,7 +17,7 @@ Click the gear, or press <kbd>⌘</kbd><kbd>,</kbd> on Mac, <kbd>Ctrl</kbd><kbd>
 
 Sign in to use [share links](/share/links/) and [Relua sync](/share/relua-sync/). Relua works without an account.
 
-1. Choose **Sign in on relua.us**. Your browser opens, and Relua shows a code of eight characters.
+1. Choose **Sign in on relua.us**. Your browser opens, and Relua shows a code of eight characters. **Copy code** copies it, so you can paste it into the page.
 2. In the browser, sign in with your email and the code we send you.
 3. Type the code Relua is showing into the page, and choose **Sign in**. A link can never sign anyone in by itself: only type a code that Relua on your own device is showing.
 

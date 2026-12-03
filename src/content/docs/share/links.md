@@ -21,7 +21,7 @@ Share links need a paid plan: **Relua+** ($5 a month or $48 a year) or **Relua+ 
 2. Tick the videos, then choose **Share link**. It only appears when you are signed in with a Relua+ or Relua+ Pro plan.
 3. Pick how long the link works: 12, 24, 48, or 72 hours.
 4. To see who opens it, type their emails or names under **People**. Each person gets their own link.
-5. Choose **Create link**. Relua encrypts the videos and comments and uploads them.
+5. Choose **Create link**. Relua encrypts the videos and comments and uploads them. A link has its own key, so a video is uploaded again for it, even one already synced with Relua.
 6. Copy the link and send it yourself. Relua emails the people you entered as email addresses their links, unless you clear **Email them the link**.
 
 The email comes from Relua with your name on it, and replies go to your account's email address. Choose **Email** beside a person afterwards to send theirs if you left the box clear.

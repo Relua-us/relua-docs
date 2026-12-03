@@ -75,6 +75,8 @@ You see "A newer Relua saved part of this project. Update Relua to see it." Anot
 
 The folder lists a video whose file is not on this computer. Select it and pick your copy of the same file. See [Sync with a cloud drive](/share/sync/).
 
+In a project [synced with Relua](/share/relua-sync/), a video that is still on its way shows **Downloading…** instead, and needs nothing from you.
+
 ## "This managed video failed its integrity check"
 
 Relua's copy is damaged. Add the original again with **Add video**.
