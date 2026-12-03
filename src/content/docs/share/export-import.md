@@ -20,15 +20,15 @@ With a Relua+ or Relua+ Pro plan, the dialog also has **Share link**. See [Share
 
 ## Import a file
 
-**Import folder** and **Import video** open the same dialog. Paste a [share link](/share/links/) there, or choose **Choose a file** and pick an exported file.
+**Import folder**, where the project's folders are listed, and **Import**, inside a folder, open the same dialog. Paste a [share link](/share/links/) there, or choose **Choose a file** and pick an exported file.
 
 - **A folder:** where the project's folders are listed, choose **Import folder** and pick the `Name (Relua folder).zip`. It creates the folder, or merges into it if you have it.
-- **One video:** open the folder it goes in, choose **Import video**, and pick the `Name (Relua video).zip`. It joins that folder, or the folder inside it that you have open.
-- **Your own folder coming back:** inside that folder, **Import video** also takes its folder file. Relua adds the new comments.
+- **One video:** open the folder it goes in, choose **Import**, and pick the `Name (Relua video).zip`. It joins that folder, or the folder inside it that you have open.
+- **Your own folder coming back:** inside that folder, **Import** also takes its folder file. Relua adds the new comments.
 
 Files exported by earlier versions, named `Name (Relua project).zip`, import as folders.
 
-A file of the other kind is refused, with a message saying where it goes: a folder file goes in with **Import folder**, a single video with **Import video** inside a folder.
+A file of the other kind is refused, with a message saying where it goes: a folder file goes in with **Import folder**, a single video with **Import** inside a folder.
 
 ## Going back and forth
 

@@ -16,7 +16,7 @@ export default defineConfig({
       credits: false,
       editLink: { baseUrl: 'https://github.com/Relua-us/relua-docs/edit/main/' },
       social: [
-        { icon: 'download', label: 'Download Relua', href: 'https://relua.us/download.html' },
+        { icon: 'download', label: 'Download Relua', href: 'https://relua.us/download' },
         { icon: 'github', label: 'Docs on GitHub', href: 'https://github.com/Relua-us/relua-docs' },
       ],
       head: [

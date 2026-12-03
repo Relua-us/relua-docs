@@ -48,7 +48,7 @@ The project holds comments, drawings, and Live recordings. Videos stay where the
 - **Later,** open the video's **…** menu and choose **Copy into project**.
 - **A video already in the folder's own directory** in the project is used where it is.
 
-On the other computer, a copied video arrives by itself. Any other video shows **Locate the video file**. Select it and pick your copy of the same file. Each computer remembers its own location.
+On the other computer, a copied video arrives by itself. Any other video shows **Locate the video file**. Select it and pick your copy of the same file. Each computer remembers its own location. To take such a video out of the project instead, choose **Delete** from its **…** menu.
 
 ## Your cloud drive
 

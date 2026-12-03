@@ -47,7 +47,7 @@ You choose when you make the project, and it stays that way.
 | | Private | Standard |
 | --- | --- | --- |
 | To open it on a device | Type the project's passphrase, once | Nothing |
-| Can Relua read it | No: it is end-to-end encrypted | Yes. Relua uses the key only to open the project for you and the people you invite |
+| Can Relua read it | Only its name. Everything in it is end-to-end encrypted | Yes. Relua uses the key only to open the project for you and the people you invite |
 | If the passphrase is forgotten | Nobody new can open the project | No passphrase |
 
 - **Private:** tell the passphrase to the people you invite, in person or in a message. Relua never has it, so Relua cannot send it, look it up, or reset it. A long phrase is safer than a short word.
@@ -62,6 +62,8 @@ A synced project shows its state beside the project's name in the title bar: Syn
 In a synced project, every video's file is copied into the project so it is carried, and Relua does not ask whether to copy a video in. That takes disk space.
 
 A video someone else added shows **Downloading…** until its file has arrived. It opens once the download is done. **Not uploaded yet** means the person who added it has not finished sending it: it uploads while their Relua is open and online.
+
+To remove such a video without waiting for it, choose **Delete** from its **…** menu, or right-click it. It is deleted from Relua's servers for everyone on the project, with whatever of it had already downloaded here. You need to be the owner or have **Edit** access.
 
 On a Mac or PC, closing Relua with a synced project open first sends what you changed. If that takes more than a moment, Relua shows **Finishing sync…**. **Cancel** keeps Relua open, and **Close now** closes it and sends the rest the next time it opens.
 
@@ -98,7 +100,7 @@ Deleting a folder in a synced project removes it for everyone the project is syn
 1. Install Relua, or [update it](/reference/updates/) to 0.2.2 or later.
 2. Under **Settings › Account**, sign in with the email address the invitation was sent to. A free account is enough.
 3. Open the **Projects** screen: choose the project's name in the title bar, then **Manage projects**. When an invitation is waiting, the screen shows it, such as "1 invitation", with **View**.
-4. Choose **Shared with you**. The project is listed as "From name@example.com", with **Private** or **Standard**. Its name shows once it has opened.
+4. Choose **Shared with you**. The project is listed by its name, with "From name@example.com" and **Private** or **Standard** under it. A project made before Relua 0.2.4 shows only who it is from until its owner has opened Relua 0.2.4.
 5. Pick where it is kept under **Location**, and choose **Accept**. **Decline** turns the invitation down.
 6. For a Private project, type the passphrase the owner told you, and choose **Open**.
 
@@ -107,17 +109,17 @@ The project opens at once. Relua then asks **Your name in** *project name* once,
 ## Use it on another device
 
 1. On the other device, sign in under **Settings › Account** with the same account.
-2. Choose the project's name in the title bar, then **Manage projects**, then **Shared with you**.
-3. The project is listed as **Your synced project**. Pick a **Location** and choose **Open**. For a Private project, type its passphrase.
+2. Choose the project's name in the title bar, then **Manage projects**, then **Open existing**.
+3. Your synced projects that are not on this device are listed by name. Pick a **Location** and choose **Open** beside the one you want. For a Private project, type its passphrase.
+
+A project made before Relua 0.2.4 is listed as **Your synced project** until you have opened Relua 0.2.4 on a device that has it.
 
 Your own devices do not count toward the people on the project.
 
-## Leave or delete from Shared with you
+## Leave or delete a project that is not on this device
 
-In **Shared with you**:
-
-- **Leave** takes you out of someone else's project.
-- **Delete** deletes your own project from Relua's servers, for you and everyone you invited, so it no longer counts toward your plan.
+- **Leave**, in **Shared with you** or **Open existing**, takes you out of someone else's project.
+- **Delete**, in **Open existing**, deletes your own project from Relua's servers, for you and everyone you invited, so it no longer counts toward your plan.
 
 Both ask once.
 
@@ -144,9 +146,9 @@ When the plan does end, the owner's synced projects become read-only. Changes no
 
 ## How it stays private
 
-Relua encrypts each project on your device with AES-256 before it uploads: videos, comments, voice notes, the names of the project and its folders, and file names.
+Relua encrypts each project on your device with AES-256 before it uploads: videos, comments, voice notes, the names of its folders, and file names. The project's own name is kept readable on Relua's servers, so it can be listed on your other devices and for the people you invite before they have opened it.
 
-- **Private:** your app locks the project's key with your passphrase, and Relua's servers store only the locked key. They never get the passphrase, so they cannot read the project. A short or easily guessed passphrase protects less.
+- **Private:** your app locks the project's key with your passphrase, and Relua's servers store only the locked key. They never get the passphrase, so they cannot read what is in the project. A short or easily guessed passphrase protects less.
 - **Standard:** your app gives Relua's servers the key, sealed so only they can open it, and they pass it to each device of yours and of the people you invite. Relua is able to read a Standard project, and uses the key only to pass it to those devices.
 
 To email an invitation, Relua's servers and email provider handle the person's address, your name, and the project's title. We keep only the time it was sent.

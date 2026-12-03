@@ -29,7 +29,7 @@ The email comes from Relua with your name on it, and replies go to your account'
 ## Open a link
 
 - **In a browser:** open the link. The video plays with its comments, drawings, voice notes, and Live recordings. Browsers cannot play every format. If the video does not play, import the link into Relua.
-- **In Relua:** choose **Import folder** where the project's folders are listed, or **Import video** inside a folder, and paste the link. A link to one video goes into the open folder. From the project's folders, Relua asks **Import into** and lists your folders and **New folder**. It imports like an [exported file](/share/export-import/), so you can reply and send your comments back as a file, or as a link of your own with a plan.
+- **In Relua:** choose **Import folder** where the project's folders are listed, or **Import** inside a folder, and paste the link. A link to one video goes into the open folder. From the project's folders, Relua asks **Import into** and lists your folders and **New folder**. It imports like an [exported file](/share/export-import/), so you can reply and send your comments back as a file, or as a link of your own with a plan.
 
 ## See who opened it
 

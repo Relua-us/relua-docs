@@ -20,6 +20,8 @@ Switch with the toggle in the controls or <kbd>R</kbd>.
 
 Play/Pause button or <kbd>Space</kbd>. The clock shows the current time and the length.
 
+A playing video keeps playing while you open a menu in the title bar or a dialog, such as **Export** or **People and sync**. It pauses when you start a comment or a drawing.
+
 ## Skip back and forward
 
 The **−30**, **−10**, **+10**, and **+30** buttons around Play skip back or forward 10 or 30 seconds. A playing video keeps playing. A narrow bar shows fewer of them. <kbd>Shift</kbd><kbd>←</kbd> and <kbd>Shift</kbd><kbd>→</kbd> skip five seconds.

@@ -27,7 +27,7 @@ The first time you record, your computer asks to let Relua use the microphone. I
 
 ## Relua refuses a file when importing
 
-A folder file goes in with **Import folder** where the project's folders are listed, and a single-video file with **Import video** inside a folder. Relua's message says which.
+A folder file goes in with **Import folder** where the project's folders are listed, and a single-video file with **Import** inside a folder. Relua's message says which.
 
 The exported file's name says which it is: `Name (Relua folder).zip` or `Name (Relua video).zip`. Files from earlier versions named `Name (Relua project).zip` are folder files.
 
@@ -75,7 +75,7 @@ You see "A newer Relua saved part of this project. Update Relua to see it." Anot
 
 The folder lists a video whose file is not on this computer. Select it and pick your copy of the same file. See [Sync with a cloud drive](/share/sync/).
 
-In a project [synced with Relua](/share/relua-sync/), a video that is still on its way shows **Downloading…** instead, and needs nothing from you. **Not uploaded yet** means the person who added it has not finished sending it. Ask them to open Relua and leave it open until the project says **Synced**.
+In a project [synced with Relua](/share/relua-sync/), a video that is still on its way shows **Downloading…** instead, and needs nothing from you. **Not uploaded yet** means the person who added it has not finished sending it. Ask them to open Relua and leave it open until the project says **Synced**. If the video is not coming, someone who can edit the project can remove it: **Delete** in its **…** menu.
 
 ## "This managed video failed its integrity check"
 

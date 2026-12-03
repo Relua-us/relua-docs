@@ -23,8 +23,8 @@ Right-click a row of these menus, or a name in the title bar, for its options (C
 **Manage projects** opens the **Projects** screen, which is also what you see the first time you open Relua. It has three buttons:
 
 - **New project:** type a **Name**, pick a **Location**, and type **Your name**, your name in that project. On a Mac or a Windows PC the location starts as the folder `Relua` in your home folder. Choose **Change** to pick another place. On an iPad or iPhone, you choose the place. With a plan, Relua then asks where the project is kept: **On this device** uploads nothing, **Synced with Relua** keeps your devices and the people you invite in step. This can’t be changed after the project is made. Choose **Create**. See [Sync with Relua](/share/relua-sync/).
-- **Shared with you:** accept a synced project you were invited to, or open your own synced project on another device. See [Sync with Relua](/share/relua-sync/#join-a-project-shared-with-you).
-- **Open existing:** pick a project folder that is already on disk, such as one in a [cloud drive](/share/sync/) or one made by an earlier version of Relua, which called it a Relua folder.
+- **Shared with you:** accept a synced project you were invited to. See [Sync with Relua](/share/relua-sync/#join-a-project-shared-with-you).
+- **Open existing:** when your account has synced projects that are not on this device, they are listed by name: choose **Open** beside one. See [Sync with Relua](/share/relua-sync/#use-it-on-another-device). **Choose folder** picks a project folder that is already on disk, such as one in a [cloud drive](/share/sync/) or one made by an earlier version of Relua, which called it a Relua folder. With no synced project to list, **Open existing** goes straight to picking a folder.
 
 When an invitation is waiting, the screen shows it, such as "1 invitation", with **View**.
 
@@ -49,7 +49,7 @@ Relua does not make folders inside a folder, but ones made by an earlier version
 
 Its **…** menu has **Rename** and **Remove folder**. Removing it keeps its videos. They go back to the folder it was in.
 
-Inside a folder, **Import video** brings in an exported video or a share link. See [Share a review](/share/export-import/).
+Inside a folder, **Import** brings in an exported video or a share link. See [Share a review](/share/export-import/).
 
 ## Add a video
 

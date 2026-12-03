@@ -14,7 +14,7 @@ Relua is free and needs no account. Only [share links](/share/links/) and [Relua
 
 ## Download
 
-Go to the [download page](https://relua.us/download.html). It picks your version when it can. Otherwise choose one:
+Go to the [download page](https://relua.us/download). It picks your version when it can. Otherwise choose one:
 
 | Computer | Download | File |
 | --- | --- | --- |
