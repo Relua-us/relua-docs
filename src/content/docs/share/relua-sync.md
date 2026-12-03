@@ -101,7 +101,7 @@ Deleting a folder in a synced project removes it for everyone the project is syn
 2. Under **Settings › Account**, sign in with the email address the invitation was sent to. A free account is enough.
 3. Open the **Projects** screen: choose the project's name in the title bar, then **Manage projects**. When an invitation is waiting, the screen shows it, such as "1 invitation", with **View**.
 4. Choose **Shared with you**. The project is listed by its name, with "From name@example.com" and **Private** or **Standard** under it. A project made before Relua 0.2.4 shows only who it is from until its owner has opened Relua 0.2.4.
-5. Pick where it is kept under **Location**, and choose **Accept**. **Decline** turns the invitation down.
+5. **Location** says where it will be kept; **Change** picks another place. Choose **Accept**. **Decline** turns the invitation down.
 6. For a Private project, type the passphrase the owner told you, and choose **Open**.
 
 The project opens at once. Relua then asks **Your name in** *project name* once, offering the name you used last. The project fills in as its files download.
@@ -110,7 +110,7 @@ The project opens at once. Relua then asks **Your name in** *project name* once,
 
 1. On the other device, sign in under **Settings › Account** with the same account.
 2. Choose the project's name in the title bar, then **Manage projects**, then **Open existing**.
-3. Your synced projects that are not on this device are listed by name. Pick a **Location** and choose **Open** beside the one you want. For a Private project, type its passphrase.
+3. Your synced projects that are not on this device are listed by name. Choose **Open** beside the one you want. **Location** says where it will be kept, and **Change** picks another place. For a Private project, type its passphrase.
 
 A project made before Relua 0.2.4 is listed as **Your synced project** until you have opened Relua 0.2.4 on a device that has it.
 
