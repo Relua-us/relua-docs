@@ -61,7 +61,7 @@ A synced project shows its state beside the project's name in the title bar: Syn
 
 In a synced project, every video's file is copied into the project so it is carried, and Relua does not ask whether to copy a video in. That takes disk space.
 
-A video someone else added shows **Downloading…** until its file has arrived. It opens once the download is done.
+A video someone else added shows **Downloading…** until its file has arrived. It opens once the download is done. **Not uploaded yet** means the person who added it has not finished sending it: it uploads while their Relua is open and online.
 
 On a Mac or PC, closing Relua with a synced project open first sends what you changed. If that takes more than a moment, Relua shows **Finishing sync…**. **Cancel** keeps Relua open, and **Close now** closes it and sends the rest the next time it opens.
 
