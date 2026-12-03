@@ -21,6 +21,8 @@ You leave and read comments in **Review** mode.
 
 The box also has **Hide comment** and **Discard comment**. Comments hold up to 16,000 characters. Drafts save automatically.
 
+To carry on watching instead, press <kbd>Space</kbd> while the box is still empty: the video plays and the comment is discarded with its drawing, as **Play** does. Once the comment has text or a voice note, <kbd>Space</kbd> types a space.
+
 ## What a comment needs before you can post it
 
 - Moment: a drawing. Otherwise you see "Add a drawing before saving."
