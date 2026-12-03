@@ -61,7 +61,9 @@ A synced project shows its state beside the project's name in the title bar: Syn
 
 In a synced project, every video's file is copied into the project so it is carried, and Relua does not ask whether to copy a video in. That takes disk space.
 
-A video someone else added shows **Downloading…** until its file has arrived. It opens once the download is done. **Not uploaded yet** means the person who added it has not finished sending it: it uploads while their Relua is open and online.
+While videos are coming to this device, one bar at the top of the project shows how much has arrived, such as **Downloading 1.2 GB of 3.6 GB**. You can keep working while it runs. Without a connection it says **Download paused**, and it carries on from the same place later.
+
+A video someone else added shows **Not downloaded yet** until its file has arrived. Then you can open it; it does not open by itself. **Not uploaded yet** means the person who added it has not finished sending it: it uploads while their Relua is open and online.
 
 To remove such a video without waiting for it, choose **Delete** from its **…** menu, or right-click it. It is deleted from Relua's servers for everyone on the project, with whatever of it had already downloaded here. You need to be the owner or have **Edit** access.
 
