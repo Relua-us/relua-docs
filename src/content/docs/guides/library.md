@@ -12,8 +12,8 @@ A project holds folders. Folders hold videos, and other folders. On disk a proje
 The title bar shows where you are: the Relua mark, the project's name ▾, then the folders and the video you have open.
 
 - The Relua mark goes back to the list of the project's folders.
-- The project's name opens a menu with the projects on this device. The open one is ticked, and a synced one is marked with a cloud. Below them, **Manage projects** opens the **Projects** screen, where you make a project or accept one shared with you. In a synced project, the sync state beside the name opens the project's people, and a right-click on the name offers **People and sync** and, for its owner, **Stop syncing…**.
-- Beside a synced project's name, its sync state shows, such as **Synced**, **Syncing…**, or **Offline**. Choose it to open the project's people dialog. See [Sync with Relua](/share/relua-sync/).
+- The project's name opens a menu with the projects on this device. The open one is ticked, and a synced one is marked with a cloud. Below them, **Manage projects** opens the **Projects** screen, where you make a project or accept one shared with you. In a synced project, a right-click on the name offers **Sync settings** and, for its owner, **Stop syncing…**.
+- Beside a synced project's name, a cloud shows its sync state. Press it and it says the state, such as **Synced**, **Syncing…**, or **Offline**, for a few seconds. See [Sync with Relua](/share/relua-sync/).
 - A folder's name opens a menu with the project's folders, ending in **All folders**. Choose a folder to open it. Choosing the folder you are in takes you from a video back to that folder.
 
 Right-click a row of these menus, or a name in the title bar, for its options (Control-click on a Mac, press and hold on iPad and iPhone).
@@ -41,7 +41,7 @@ The Relua mark shows the project's folders.
 - Right-click a folder or a video (Control-click on a Mac, press and hold on iPad and iPhone) for the same options as its **…** menu.
 - **Import folder** brings in an exported folder or a share link. See [Share a review](/share/export-import/).
 - Open one of the first nine folders with <kbd>⌘</kbd><kbd>1</kbd> to <kbd>⌘</kbd><kbd>9</kbd> on Mac, <kbd>Ctrl</kbd><kbd>1</kbd> to <kbd>Ctrl</kbd><kbd>9</kbd> on Windows.
-- In a synced project, the sync state shows here as a button with a cloud. See [Sync with Relua](/share/relua-sync/).
+- In a synced project, **Sync settings** opens the project's people and sync choices. See [Sync with Relua](/share/relua-sync/).
 
 ### Folders inside a folder
 

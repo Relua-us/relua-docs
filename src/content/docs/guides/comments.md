@@ -46,7 +46,9 @@ The first time you record, your computer asks to let Relua use the microphone. S
 
 ## Dictation
 
-Select **Dictate** (the microphone) in the box to speak the text instead of typing it. It uses your computer's own dictation, with the language and settings you chose there: Dictation on a Mac, voice typing on Windows. On a Mac, turn Dictation on first in **System Settings** › **Keyboard**.
+Select **Dictate** (the microphone) in the box to speak the text instead of typing it. On a Mac and on Windows it uses your computer's own dictation, with the language and settings you chose there: Dictation on a Mac, voice typing on Windows. On a Mac, turn Dictation on first in **System Settings** › **Keyboard**.
+
+On iPad and iPhone, Relua listens itself and types what you say into the comment. Your voice is turned into words on the device and is not sent anywhere. The first time, the device asks to let Relua use Speech Recognition and the microphone. If **Dictate** says dictation is not ready, turn on **Enable Dictation** in **Settings** › **General** › **Keyboard**.
 
 **Dictate** is blue while you dictate. Select it again to stop: what you said stays, and you can go on typing. Dictation also stops when the comment is posted, discarded, or closed, or when you click outside it. On Windows the voice typing panel closes.
 

@@ -91,7 +91,7 @@ A Private project opens with the passphrase its owner chose. Check it with them:
 
 ## A project synced with Relua 0.2.1 or earlier
 
-It is Private with no passphrase yet. Its owner opens it in Relua 0.2.2 or later, chooses the sync state beside its name, then **Set passphrase**, once, and tells the passphrase to the people on the project. Until then nobody new can be invited, and someone invited earlier does not see it under **Shared with you**.
+It is Private with no passphrase yet. Its owner opens it in Relua 0.2.2 or later, chooses **Sync settings** on the page that lists its folders, then **Set passphrase**, once, and tells the passphrase to the people on the project. Until then nobody new can be invited, and someone invited earlier does not see it under **Shared with you**.
 
 ## "You already sync as many projects as your plan allows"
 

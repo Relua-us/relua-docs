@@ -57,7 +57,7 @@ A passphrase is chosen once. It cannot be changed, and Relua never shows it agai
 
 A project synced with Relua 0.2.1 or earlier is Private with no passphrase yet. Its owner chooses **Set passphrase** in the project's people, once, before inviting anyone new or opening it on another device.
 
-A synced project shows its state beside the project's name in the title bar: Synced, Syncing…, Offline, Plan ended, Storage full, Signed out, or Could not sync. Choose it to open the project's people dialog. A right-click on the project's name offers the same dialog as **People and sync**. For the owner, the dialog also shows the storage used, such as "3.2 GB of 25 GB".
+A synced project shows its state as a cloud beside the project's name in the title bar. Press the cloud and it says the state for a few seconds: Synced, Syncing…, Offline, Plan ended, Storage full, Signed out, or Could not sync. The project's people and sync choices are in a dialog that opens from **Sync settings**, on the page that lists the project's folders. A right-click on the project's name offers **Sync settings** too. For the owner, the dialog also shows the storage used, such as "3.2 GB of 25 GB".
 
 In a synced project, every video's file is copied into the project so it is carried, and Relua does not ask whether to copy a video in. That takes disk space.
 
@@ -73,7 +73,7 @@ Everyone who uses the project needs Relua 0.2.2 or later. An older Relua cannot 
 
 ## Invite people
 
-1. Choose the sync state beside the project's name in the title bar.
+1. Choose **Sync settings** on the page that lists the project's folders.
 2. Type the person's email address.
 3. Choose **View and reply** or **Edit**.
 4. Choose **Invite**. Relua emails them.
@@ -137,14 +137,14 @@ Your name, appearance, shortcuts, and unposted comments stay on each device.
 ## Remove a person, leave, or stop syncing
 
 - **Remove:** under **People**, the owner chooses **Remove** beside a person, then confirms. Someone you remove keeps what they already downloaded but gets nothing new.
-- **Leave project:** someone invited chooses **Leave project** in **People and sync**, then confirms. They stop getting changes. The project stays on their device.
+- **Leave project:** someone invited chooses **Leave project** in **Sync settings**, then confirms. They stop getting changes. The project stays on their device.
 - **Stop syncing:** the owner right-clicks the project's name in the title bar, chooses **Stop syncing…**, then confirms. Relua deletes its copy and the people you invited stop getting changes. The project stays on your device as an ordinary project, and everyone keeps their own copy.
 
 ## When a plan ends
 
 If you cancel, your plan runs to the end of the period you paid for. If a renewal payment fails, your plan keeps working while the payment is retried, and **Settings › Account** says the payment did not go through.
 
-When the plan does end, the owner's synced projects become read-only. Changes no longer reach anyone, and **People and sync** says on which day the project is deleted from Relua's servers, 30 days later. The copies on people's devices stay, so nothing you have is lost. Subscribe again within the 30 days and the projects sync as before.
+When the plan does end, the owner's synced projects become read-only. Changes no longer reach anyone, and **Sync settings** says on which day the project is deleted from Relua's servers, 30 days later. The copies on people's devices stay, so nothing you have is lost. Subscribe again within the 30 days and the projects sync as before.
 
 ## How it stays private
 
