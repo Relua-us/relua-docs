@@ -57,7 +57,7 @@ A passphrase is chosen once. It cannot be changed, and Relua never shows it agai
 
 A project synced with Relua 0.2.1 or earlier is Private with no passphrase yet. Its owner chooses **Set passphrase** in the project's people, once, before inviting anyone new or opening it on another device.
 
-A synced project shows its state as a cloud beside the project's name in the title bar. Press the cloud and it says the state for a few seconds: Synced, Syncing…, Offline, Plan ended, Storage full, Signed out, or Could not sync. The project's people and sync choices are in a dialog that opens from **Sync settings**, on the page that lists the project's folders. A right-click on the project's name offers **Sync settings** too. For the owner, the dialog also shows the storage used, such as "3.2 GB of 25 GB".
+A synced project shows its state as a cloud beside the project's name in the title bar: a tick when everything is synced, two turning arrows while it syncs, and a red crossed-out cloud when it is offline or needs a look. The project's people, its sync choices and its state in words (Synced, Syncing…, Offline, Plan ended, Storage full, Signed out, or Could not sync) are in a dialog that opens from **Sync settings**, on the page that lists the project's folders. A right-click on the project's name offers **Sync settings** too. For the owner, the dialog also shows the storage used, such as "3.2 GB of 25 GB".
 
 In a synced project, every video's file is copied into the project so it is carried, and Relua does not ask whether to copy a video in. That takes disk space.
 
