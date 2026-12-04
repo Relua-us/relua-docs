@@ -18,6 +18,18 @@ Pages live in `src/content/docs/`:
 
 Keep pages short. Say what to do, in steps or short bullets, with the exact names the app shows on screen. Leave out anything a reader does not act on.
 
+## For AI assistants
+
+The site also publishes the docs as plain text, built from the same pages, so there is nothing extra to keep up to date:
+
+| Address | What it is |
+| --- | --- |
+| `/llms.txt` | A list of every page with its description ([llmstxt.org](https://llmstxt.org/)) |
+| `/llms-full.txt` | Every page in one file |
+| `/<page>.md` | One page as Markdown, such as `/guides/comments.md` |
+
+Each page also carries a link to its Markdown and a schema.org description in its `<head>` (`src/routeData.ts`), and a **View as Markdown** link at the bottom. A page's `title` and `description` are what an assistant sees first, so write the description as what the page answers. A new folder in `src/content/docs/` needs adding to `sections` in `src/lib/pages.ts` as well as to the sidebar.
+
 ## Preview locally
 
 ```sh

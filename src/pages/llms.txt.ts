@@ -1,33 +1,23 @@
-// A plain-text index of the docs for AI assistants and answer engines (llmstxt.org), built from the
-// pages themselves so it never falls behind them.
+// A plain-text index of the docs for AI assistants and answer engines (llmstxt.org). Each link goes
+// to the page as Markdown.
 import type { APIRoute } from 'astro';
-import { getCollection } from 'astro:content';
-
-const site = 'https://docs.relua.us';
-const sections: [folder: string, heading: string][] = [
-  ['start', 'Start here'],
-  ['guides', 'Using Relua'],
-  ['share', 'Sharing and syncing'],
-  ['reference', 'Reference'],
-  ['help', 'Help'],
-];
+import { markdownUrl, name, pagesBySection, site, summary, text } from '../lib/pages';
 
 export const GET: APIRoute = async () => {
-  const pages = (await getCollection('docs')).sort((a, b) => a.data.title.localeCompare(b.data.title));
   const lines = [
-    '# Relua Docs',
+    `# ${name}`,
     '',
-    '> How to install and use Relua, the free video review app for Mac and Windows. You draw on a frame, comment, and record a walkthrough that replays inside the video. Footage stays on your computer.',
+    `> ${summary}`,
+    '',
+    `Every page below is Markdown. The same page for a person to read is at the same address without \`.md\`, ending in \`/\` (\`${site}/start/install.md\` is \`${site}/start/install/\`): give people that one. All the pages in one file: ${site}/llms-full.txt`,
     '',
     'The app and its pricing are described at https://relua.us/ (summary for assistants: https://relua.us/llms.txt).',
   ];
-  for (const [folder, heading] of sections) {
-    const group = pages.filter((page) => page.id.startsWith(`${folder}/`));
-    if (!group.length) continue;
+  for (const { heading, pages } of await pagesBySection()) {
     lines.push('', `## ${heading}`, '');
-    for (const page of group) {
-      lines.push(`- [${page.data.title}](${site}/${page.id}/)${page.data.description ? `: ${page.data.description}` : ''}`);
+    for (const page of pages) {
+      lines.push(`- [${page.data.title}](${markdownUrl(page)})${page.data.description ? `: ${page.data.description}` : ''}`);
     }
   }
-  return new Response(lines.join('\n') + '\n', { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+  return text(lines.join('\n') + '\n', 'plain');
 };
