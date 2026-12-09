@@ -39,7 +39,7 @@ Keep Relua in Applications. It can only update itself from there.
 ## Install on Windows
 
 1. Run the setup file.
-2. If you see **Windows protected your PC**, choose **More info**, then **Run anyway**. The installer is not code-signed yet.
+2. If you see **Windows protected your PC**, choose **More info**, then **Run anyway**. The installer is signed, but Windows can show this for an app that is new to it.
 3. Finish the installer. Relua is then in the Start menu.
 
 No administrator password is needed.

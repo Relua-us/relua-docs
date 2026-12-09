@@ -7,7 +7,7 @@ sidebar:
 
 ## Windows says "Windows protected your PC" when installing
 
-The installer is not code-signed yet. Choose **More info**, then **Run anyway**.
+The installer is signed, but Windows can show this for an app that is new to it. Choose **More info**, then **Run anyway**.
 
 ## A video will not add or will not play
 
