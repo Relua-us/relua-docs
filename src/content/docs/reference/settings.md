@@ -30,8 +30,8 @@ On an iPad or iPhone, Relua shows the code first. **Copy code and continue** cop
 Once you are signed in:
 
 - Relua shows the email address you signed in with.
-- **Manage** opens [relua.us/account](https://relua.us/account) in your browser, where you buy, change, or cancel a plan, or delete your account. On an iPad or iPhone the button says **Manage on relua.us**. **Delete account** there asks you to type DELETE, then deletes the account and its share links for good, and ends its plan at once.
-- Your links that still work are listed, with who opened them. **Copy link** copies one and **Revoke** stops it now.
+- **Manage** opens [relua.us/account](https://relua.us/account) in your browser, where you buy, change, or cancel Relua Pro, see your open links, or delete your account. On an iPad or iPhone the button says **Manage on relua.us**. **Delete account** there asks you to type DELETE, then deletes the account and its share links for good, and ends its plan at once.
+- Your links that still work are listed, with when each ends and who opened it. **Copy link** copies one and **Revoke** stops it now.
 - **Sign out** signs this computer out.
 - On an iPad or iPhone, the tab also has a **Privacy** link.
 

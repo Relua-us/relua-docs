@@ -5,21 +5,23 @@ sidebar:
   order: 2
 ---
 
-A share link sends a folder or a video. It carries the videos with their drawings, comments, voice notes, and Live recordings. Anyone with the link can watch in a browser, or import it into Relua to reply. A link stops working after 72 hours, or sooner if you choose.
+A share link sends a folder or a video. It carries the videos with their drawings, comments, voice notes, and Live recordings. Anyone with the link can watch in a browser, or import it into Relua to reply. A link works for 7 days. With Relua Pro it can work for 30 days, or until you revoke it.
 
-Share links need a paid plan: **Relua+** ($5 a month or $48 a year) or **Relua+ Pro** ($10 a month or $96 a year). Opening a link is free and needs no account. Everything else in Relua stays free.
+Share links need an account, and an account is free. A free account has one open link at a time, of up to 500 MB. **Relua Pro** ($15 a month or $120 a year) has 100 GB for as many links as you like, each up to 10 GB. Opening a link is free and needs no account. Everything else in Relua stays free.
 
 ## Set up
 
-1. Go to [relua.us/account](https://relua.us/account), type your email, and enter the code we send you.
-2. Choose a plan, monthly or yearly, and pay through Stripe.
-3. In Relua, open **Settings › Account** and choose **Sign in on relua.us**. See [Account](/reference/settings/#account).
+1. In Relua, open **Settings › Account** and choose **Sign in on relua.us**.
+2. In the browser, sign in with your email and the code we send you. That makes your account if you have none.
+3. Type the code Relua is showing into the page. See [Account](/reference/settings/#account).
+
+For Relua Pro, go to [relua.us/account](https://relua.us/account), choose **Yearly** or **Monthly**, then **Get Relua Pro**, and pay through Stripe.
 
 ## Create a link
 
 1. Choose **Export** in the folder, or from a video's **…** menu.
-2. Tick the videos, then choose **Share link**. It only appears when you are signed in with a Relua+ or Relua+ Pro plan.
-3. Pick how long the link works: 12, 24, 48, or 72 hours.
+2. Tick the videos, then choose **Share link**. If you are signed out, Relua says so and **Open Settings** takes you to sign in.
+3. Pick how long the link works: **7 days**, **30 days**, or **Until revoked**. On a free account the last two are off and marked **Pro**.
 4. To see who opens it, type their emails or names under **People**. Each person gets their own link.
 5. Choose **Create link**. Relua encrypts the videos and comments and uploads them.
 6. Copy the link and send it yourself. Relua emails the people you entered as email addresses their links, unless you clear **Email them the link**.
@@ -29,11 +31,13 @@ The email comes from Relua with your name on it, and replies go to your account'
 ## Open a link
 
 - **In a browser:** open the link. The video plays with its comments, drawings, voice notes, and Live recordings. Browsers cannot play every format. If the video does not play, import the link into Relua.
-- **In Relua:** choose **Import folder** where the project's folders are listed, or **Import video** inside a folder, and paste the link. A link to one video goes into the open folder. From the project's folders, Relua asks **Import into** and lists your folders and **New folder**. It imports like an [exported file](/share/export-import/), so you can reply and send your comments back as a file, or as a link of your own with a plan.
+- **In Relua:** choose **Import folder** where the project's folders are listed, or **Import video** inside a folder, and paste the link. A link to one video goes into the open folder. From the project's folders, Relua asks **Import into** and lists your folders and **New folder**. It imports like an [exported file](/share/export-import/), so you can reply and send your comments back as a file, or as a link of your own.
 
 ## See who opened it
 
-**Settings › Account** lists the links that still work, how many times each was opened, and when each person you named opened theirs. Choose **Revoke** to stop a link now.
+**Settings › Account** lists the links that still work, when each one ends, how many times each was opened, and when each person you named opened theirs. A link with no end reads **Until revoked**. Choose **Revoke** to stop a link now.
+
+[relua.us/account](https://relua.us/account) lists your open links too, with their sizes and a **Revoke** button.
 
 Relua can only tell people apart by the link they use. A forwarded link counts as the person you gave it to.
 
@@ -49,13 +53,19 @@ We can see your account email and plan, how big each share is, when it was made 
 
 ## Limits
 
-- A link works for at most 72 hours. Then its files are deleted.
-- One share can be up to 10 GB.
-- Your active links count toward your plan's storage: 25 GB with Relua+, 100 GB with Relua+ Pro.
+| | Free account | Relua Pro |
+|---|---|---|
+| Open links at once | 1 | As many as fit in 100 GB |
+| One link | Up to 500 MB | Up to 10 GB |
+| A link works for | 7 days | 7 days, 30 days, or until revoked |
+
+- When a link ends or you revoke it, its files are deleted from our servers.
 - Up to 50 people on one share.
+- To make another link on a free account, wait for the open one to end or revoke it.
+- When Relua Pro ends, your account is a free one again. The links you have open keep working for 7 more days, or until their own end if that is sooner.
 
 ## Cancel
 
 Choose **Manage plan** on [relua.us/account](https://relua.us/account). **Manage** in **Settings › Account** takes you there. Your plan runs to the end of the period you paid for, and payments are not refunded.
 
-To close your account for good, choose **Delete account** on the same page and type DELETE. It deletes the account and its share links, and ends the plan at once.
+To close your account for good, choose **Delete account** on the same page and type DELETE. It deletes the account, ends its share links, and ends the plan at once.
