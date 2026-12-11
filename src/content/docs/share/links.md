@@ -21,7 +21,7 @@ For Relua Pro, go to [relua.us/account](https://relua.us/account), choose **Year
 
 1. Choose **Export** in the folder, or from a video's **…** menu.
 2. Tick the videos, then choose **Share link**. If you are signed out, Relua says so and **Open Settings** takes you to sign in.
-3. Pick how long the link works: **7 days**, **30 days**, or **Until revoked**. On a free account the last two are off and marked **Pro**.
+3. Pick how long the link works: **7 days**, **30 days**, or **Until revoked**. On a free account the last two are off and marked **Pro**. On a Mac or a Windows PC, **Upgrade to Pro** opens your account on relua.us.
 4. To see who opens it, type their emails or names under **People**. Each person gets their own link.
 5. Choose **Create link**. Relua encrypts the videos and comments and uploads them.
 6. Copy the link and send it yourself. Relua emails the people you entered as email addresses their links, unless you clear **Email them the link**.
@@ -61,7 +61,7 @@ We can see your account email and plan, how big each share is, when it was made 
 
 - When a link ends or you revoke it, its files are deleted from our servers.
 - Up to 50 people on one share.
-- To make another link on a free account, wait for the open one to end or revoke it.
+- To make another link on a free account, wait for the open one to end or revoke it. Until then Relua says why the link was not made.
 - When Relua Pro ends, your account is a free one again. The links you have open keep working for 7 more days, or until their own end if that is sooner.
 
 ## Cancel

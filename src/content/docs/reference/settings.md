@@ -36,7 +36,8 @@ On an iPad or iPhone you sign in inside Relua, with one code:
 
 Once you are signed in:
 
-- Relua shows the email address you signed in with.
+- Relua shows the email address you signed in with, your plan, and how much of your share-link storage is in use, such as **Free · 120 MB of 500 MB**. On an iPad or iPhone it shows the storage only.
+- On a free account, **Upgrade to Pro** opens your account on relua.us with the yearly plan chosen. It is on a Mac and on Windows only.
 - **Manage** opens [relua.us/account](https://relua.us/account) in your browser, where you buy, change, or cancel Relua Pro, see your open links, or delete your account. On an iPad or iPhone the button says **Manage on relua.us**. **Delete account** there asks you to type DELETE, then deletes the account and its share links for good, and ends its plan at once.
 - Your links that still work are listed, with when each ends and who opened it. **Copy link** copies one and **Revoke** stops it now.
 - **Sign out** signs this computer out.

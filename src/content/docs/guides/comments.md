@@ -1,6 +1,6 @@
 ---
 title: Comments and replies
-description: Leave, reply to, and restore comments.
+description: Leave, reply to, resolve, and restore comments.
 sidebar:
   order: 4
 ---
@@ -9,14 +9,14 @@ You leave and read comments in **Review** mode.
 
 ## Two kinds of comment
 
-- **Moment**: a drawing on one paused frame, with optional text.
+- **Moment**: text, a drawing, or a voice note on one paused frame.
 - **Live recording**: what you do with the video over time, replayed for the reader. See [Live recordings](/guides/live/).
 
 ## Leave a Moment
 
-1. In **Review** mode, pause on the frame.
-2. Draw with **Pen**, **Arrow**, or **Ellipse**. The first stroke starts the comment on that frame and opens the comment box.
-3. Optionally type in **Add a comment…**.
+1. In **Review** mode, go to the frame.
+2. Select **Comment**, below **Ellipse** in the drawing tools, or press <kbd>C</kbd>. The video pauses and the comment box opens on that frame. Or draw with **Pen**, **Arrow**, or **Ellipse**: the first stroke starts the comment the same way.
+3. Type in **Add a comment…**, draw, record a voice note, or any of them together.
 4. Select **Post**, or press <kbd>⌘</kbd><kbd>Enter</kbd> on Mac, <kbd>Ctrl</kbd><kbd>Enter</kbd> on Windows.
 
 The box also has **Hide comment** and **Discard comment**. Comments hold up to 16,000 characters. Drafts save automatically.
@@ -25,9 +25,8 @@ To carry on watching instead, press <kbd>Space</kbd> while the box is still empt
 
 ## What a comment needs before you can post it
 
-- Moment: a drawing. Otherwise you see "Add a drawing before saving."
+- Moment or reply: text, a drawing, or a voice note.
 - Live recording: text, or your voice recorded with it.
-- Reply: text, a drawing, or a voice note.
 
 ## Replies
 
@@ -63,6 +62,18 @@ A card shows the comment's number, author, and time in the video.
 - Drag it to move it, or drag its edge to resize it. Relua remembers where you put it.
 - **N replies** expands or collapses replies. <kbd>⌘</kbd><kbd>Shift</kbd><kbd>R</kbd> on Mac, <kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>R</kbd> on Windows does all of them.
 - Recorded comments add **Play comment** or **Replay comment**.
+
+## The comment list
+
+**Comments**, in the header while a video is open, lists the video's comments in a column beside it. Each row shows the comment's time, who wrote it, its first line, and how many replies it has. Select a row to go to that comment. Select **Comments** again to close the list.
+
+## Resolving a comment
+
+When a comment is dealt with, tick its box in the comment list, or select **Resolve** on its card. Its row and its marker above the timeline dim. The comment stays where it is, and Review still stops at it.
+
+Untick the box, or select **Reopen** on the card, to undo that. Replies cannot be resolved by themselves.
+
+Everyone with the project sees which comments are resolved, and so does anyone who opens an export or a share link of the video.
 
 ## Changing a comment
 

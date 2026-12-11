@@ -24,7 +24,10 @@ Right-click a row of these menus, or a name in the title bar, for its options (C
 - **New project:** type a **Name**, pick a **Location**, and type **Your name**, your name in that project. On a Mac or a Windows PC the location starts as the folder `Relua` in your home folder. On an iPad or iPhone it starts as Relua's own folder, which the Files app lists as **On My iPad › Relua** or **On My iPhone › Relua**. Choose **Change** to pick another place. Choose **Create**.
 - **Open existing:** pick a project folder that is already on disk, such as one in a [cloud drive](/share/sync/). A project made by an earlier version of Relua does not open in this one.
 
-Below the buttons is the list of projects on this device and where each is on disk. Choose a project to open it. The × takes a project off the list. Its files stay where they are, and **Open existing** brings it back.
+Below the buttons is the list of projects on this device and where each is on disk. Choose a project to open it. The **…** beside a project, or a right-click on it, has two options:
+
+- **Remove from list** takes the project off the list. Its files stay where they are, and **Open existing** brings it back.
+- **Delete from this device…** asks first, then deletes Relua's folders, videos, comments, and voice notes in the project from this computer. Other files in its folder are left. This cannot be undone.
 
 Your name is kept per project. The first time you open a project, Relua asks **Your name in** *project name*, offering the name you used last. To change it later, open the project and go to **Settings › Profile**.
 
@@ -48,7 +51,7 @@ The Relua mark shows the project's folders.
 
 While a file is copied, the bottom right says "Adding video…". One video opens for review. Several show together in the folder, and the status line counts them as they go in, such as "Adding videos… 2 of 5". If a file cannot be added, the others still are, and a message names it.
 
-- Drag and drop isn't supported.
+- On a Mac or a Windows PC you can also drag video files from Finder or File Explorer onto Relua's window while the folder is open. Relua adds them as **Add video** does, and refuses a file **Add video** would not let you pick.
 - Adding the same file to a folder twice reuses the video already there.
 - Relua never changes your original file.
 

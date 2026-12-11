@@ -36,6 +36,7 @@ Review only. Press <kbd>R</kbd> to switch from Watch.
 | Pen | <kbd>P</kbd> | <kbd>P</kbd> |
 | Arrow | <kbd>A</kbd> | <kbd>A</kbd> |
 | Ellipse | <kbd>E</kbd> | <kbd>E</kbd> |
+| New comment | <kbd>C</kbd> | <kbd>C</kbd> |
 | Laser pointer | <kbd>B</kbd> | <kbd>B</kbd> |
 | Start / stop Live | <kbd>M</kbd> | <kbd>M</kbd> |
 | Pointer | <kbd>V</kbd> | <kbd>V</kbd> |
