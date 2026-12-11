@@ -24,7 +24,7 @@ On an iPad or iPhone, write to [support@relua.us](mailto:support@relua.us) inste
 Only this, and only when you select **Send**:
 
 - the kind of report and your message
-- your Relua version and system, for example "Relua 0.2.1 · macOS 15.1 · arm64"
+- your Relua version and system, for example "Relua 0.3.0 · macOS 15.1 · arm64"
 - your email address, if you typed one
 
 No account is needed. Nothing about your library, videos, or comments is included. Relua receives the report as an email and keeps no other copy. See [What goes over the network](/reference/data/#what-goes-over-the-network).

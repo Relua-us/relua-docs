@@ -1,11 +1,11 @@
 ---
 title: Projects, folders, and videos
-description: Add, organize, find, move, and delete videos.
+description: Add, organize, find, and delete videos.
 sidebar:
   order: 1
 ---
 
-A project holds folders. Folders hold videos, and other folders. On disk a project is a folder on your computer, and each of its top-level folders is a directory inside it.
+A project holds folders, and a folder holds videos. On disk a project is a folder on your computer, and each of its top-level folders is a directory inside it.
 
 ## The title bar
 
@@ -22,7 +22,7 @@ Right-click a row of these menus, or a name in the title bar, for its options (C
 **Manage projects** opens the **Projects** screen, which is also what you see the first time you open Relua. It has two buttons:
 
 - **New project:** type a **Name**, pick a **Location**, and type **Your name**, your name in that project. On a Mac or a Windows PC the location starts as the folder `Relua` in your home folder. Choose **Change** to pick another place. On an iPad or iPhone, you choose the place. Choose **Create**.
-- **Open existing:** pick a project folder that is already on disk, such as one in a [cloud drive](/share/sync/) or one made by an earlier version of Relua, which called it a Relua folder.
+- **Open existing:** pick a project folder that is already on disk, such as one in a [cloud drive](/share/sync/). A project made by an earlier version of Relua does not open in this one.
 
 Below the buttons is the list of projects on this device and where each is on disk. Choose a project to open it. The × takes a project off the list. Its files stay where they are, and **Open existing** brings it back.
 
@@ -37,14 +37,7 @@ The Relua mark shows the project's folders.
 - Right-click a folder or a video (Control-click on a Mac, press and hold on iPad and iPhone) for the same options as its **…** menu.
 - **Import folder** brings in an exported folder or a share link. See [Share a review](/share/export-import/).
 - Open one of the first nine folders with <kbd>⌘</kbd><kbd>1</kbd> to <kbd>⌘</kbd><kbd>9</kbd> on Mac, <kbd>Ctrl</kbd><kbd>1</kbd> to <kbd>Ctrl</kbd><kbd>9</kbd> on Windows.
-
-### Folders inside a folder
-
-Relua does not make folders inside a folder, but ones made by an earlier version still work. A folder inside a folder holds videos only.
-
-Its **…** menu has **Rename** and **Remove folder**. Removing it keeps its videos. They go back to the folder it was in.
-
-Inside a folder, **Import video** brings in an exported video or a share link. See [Share a review](/share/export-import/).
+- Inside a folder, **Import video** brings in an exported video or a share link. See [Share a review](/share/export-import/).
 
 ## Add a video
 
@@ -66,23 +59,19 @@ File types:
 
 ## Search
 
-Use **Search folders** above the project's folders, or **Search videos and folders** inside a folder.
+Use **Search folders** above the project's folders, or **Search videos** inside a folder.
 
 ## Sort videos
 
-Inside a folder, the **Name** / **Last opened** control beside the search field sorts the videos by name or by when you last opened them on this computer. Relua remembers the choice. Folders stay where they are.
+Inside a folder, the **Name** / **Last opened** control beside the search field sorts the videos by name or by when you last opened them on this computer. Relua remembers the choice.
 
 ## Rename a video
 
-Open the video's **…** menu and choose **Rename**, type the new name, and choose **Save**. On the review screen, right-click a video in the video menu (press and hold on iPad and iPhone) for its options: **Rename**, **Move**, **Export**, **Copy into project**, and **Delete**. The new name reaches every computer that uses the project. Only the name in Relua changes. The video's file keeps its own name.
-
-## Move a video
-
-Open the video's **…** menu and choose **Move**. Pick a folder inside it, or the folder's own name for its top level. **Move** shows only when the video's folder has folders inside it.
+Open the video's **…** menu and choose **Rename**, type the new name, and choose **Save**. On the review screen, right-click a video in the video menu (press and hold on iPad and iPhone) for its options: **Rename**, **Export**, **Copy into project**, and **Delete**. The new name reaches every computer that uses the project. Only the name in Relua changes. The video's file keeps its own name.
 
 ## Switch between videos
 
-Click the video's name in the title bar to switch to another video in the folder, or to add one. The menu also lists videos in the folders inside it. Click the Relua mark to go back to the project's folders.
+Click the video's name in the title bar to switch to another video in the folder, or to add one. Click the Relua mark to go back to the project's folders.
 
 - Previous or next video: <kbd>⌥</kbd><kbd>↑</kbd> or <kbd>⌥</kbd><kbd>↓</kbd> on Mac, <kbd>Alt</kbd><kbd>↑</kbd> or <kbd>Alt</kbd><kbd>↓</kbd> on Windows.
 - Previous or next folder: <kbd>⌘</kbd><kbd>⌥</kbd><kbd>↑</kbd> or <kbd>⌘</kbd><kbd>⌥</kbd><kbd>↓</kbd> on Mac, <kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>↑</kbd> or <kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>↓</kbd> on Windows.

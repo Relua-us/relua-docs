@@ -23,10 +23,8 @@ With a Relua+ or Relua+ Pro plan, the dialog also has **Share link**. See [Share
 **Import folder** and **Import video** open the same dialog. Paste a [share link](/share/links/) there, or choose **Choose a file** and pick an exported file.
 
 - **A folder:** where the project's folders are listed, choose **Import folder** and pick the `Name (Relua folder).zip`. It creates the folder, or merges into it if you have it.
-- **One video:** open the folder it goes in, choose **Import video**, and pick the `Name (Relua video).zip`. It joins that folder, or the folder inside it that you have open.
+- **One video:** open the folder it goes in, choose **Import video**, and pick the `Name (Relua video).zip`. It joins that folder.
 - **Your own folder coming back:** inside that folder, **Import video** also takes its folder file. Relua adds the new comments.
-
-Files exported by earlier versions, named `Name (Relua project).zip`, import as folders.
 
 A file of the other kind is refused, with a message saying where it goes: a folder file goes in with **Import folder**, a single video with **Import video** inside a folder.
 
@@ -46,7 +44,7 @@ Send **With videos** once, then **Comments only**.
 
 | In the `.zip` | What it is |
 | --- | --- |
-| `relua.json` | The folder, the folders inside it, and the list of videos |
+| `relua.json` | The folder and the list of videos |
 | One `.json` per video | That video's comments, replies, drawings, Live recordings, and Trash history |
 | Voice recordings | Always, with their comments |
 | The video files | Only with **With videos** |
@@ -56,3 +54,5 @@ Settings, shortcuts, and unposted comments are not exported.
 ## Different versions of Relua
 
 A newer Relua's file does not open in an older one. [Update Relua](/reference/updates/) and import again.
+
+A file or share link exported by an earlier version of Relua does not open in this one. Relua says "This pack was exported by an earlier version of Relua. Export it again with this version." Ask the sender to export it again.

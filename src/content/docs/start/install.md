@@ -49,7 +49,7 @@ No administrator password is needed.
 Relua opens on **Projects**. A project is the folder on your computer that holds your folders, videos, and comments. Choose one:
 
 - **New project:** type a **Name** and **Your name**, which shows on your comments in this project. The **Location** starts as the folder `Relua` in your home folder. Choose **Change** to pick another place. Choose **Create**.
-- **Open existing:** if you already have a project, or a Relua folder from an earlier version, pick it.
+- **Open existing:** if you already have a project, pick it. A project made by an earlier version of Relua does not open in this one.
 
 A project you open for the first time asks **Your name in** that project. Change it later in **Settings** › **Profile**.
 

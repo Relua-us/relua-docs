@@ -7,8 +7,6 @@ sidebar:
 
 A **project** is a folder on your computer that holds your folders, videos, and comments. Put it in iCloud Drive, Google Drive, or OneDrive, and the cloud drive carries it to your other computers, Mac or PC. This is free and needs no Relua account.
 
-Earlier versions of Relua called a project a Relua folder. It works the same way.
-
 ## Set it up
 
 On the first computer:
@@ -68,9 +66,6 @@ Relua fetches files the cloud drive has not downloaded yet. To have everything t
 - Deleting a video or a folder
 
 Your name, appearance, shortcuts, where each video file is, and unposted comments stay on each computer.
-
-A computer with an older Relua does not show comments that carry voice until it is [updated](/reference/updates/).
-
 ## Deleting
 
 - A deleted comment goes to the Trash on every computer. Anyone can restore it.

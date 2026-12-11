@@ -29,7 +29,7 @@ The first time you record, your computer asks to let Relua use the microphone. I
 
 A folder file goes in with **Import folder** where the project's folders are listed, and a single-video file with **Import video** inside a folder. Relua's message says which.
 
-The exported file's name says which it is: `Name (Relua folder).zip` or `Name (Relua video).zip`. Files from earlier versions named `Name (Relua project).zip` are folder files.
+The exported file's name says which it is: `Name (Relua folder).zip` or `Name (Relua video).zip`.
 
 ## "Missing video files" when importing
 
@@ -57,7 +57,9 @@ On Windows a finger draws only after you pick a drawing tool, unless **Draw with
 
 ## "Library could not open"
 
-Choose **Retry**.
+If the message says the library was made by an earlier version of Relua, this version cannot open it. To start a new one, move the folder the message names somewhere else, then open Relua again.
+
+Otherwise, choose **Retry**.
 
 :::caution
 If it keeps happening, do not delete anything in the [data folder](/reference/data/). [Send feedback](/help/feedback/) or write to support@relua.us instead.
