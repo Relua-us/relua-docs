@@ -7,7 +7,7 @@ sidebar:
 
 ## Windows says "Windows protected your PC" when installing
 
-The installer is not code-signed yet. Choose **More info**, then **Run anyway**.
+The installer is signed, but Windows can show this for an app that is new to it. Choose **More info**, then **Run anyway**.
 
 ## A video will not add or will not play
 
@@ -27,7 +27,7 @@ The first time you record, your computer asks to let Relua use the microphone. I
 
 ## Relua refuses a file when importing
 
-A folder file goes in with **Import folder** where the project's folders are listed, and a single-video file with **Import video** inside a folder. Relua's message says which.
+A folder file goes in with **Import folder** where the project's folders are listed, and a single-video file with **Import** inside a folder. Relua's message says which.
 
 The exported file's name says which it is: `Name (Relua folder).zip` or `Name (Relua video).zip`.
 

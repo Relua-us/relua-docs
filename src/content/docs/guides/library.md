@@ -13,7 +13,7 @@ The title bar shows where you are: the Relua mark, the project's name ▾, then 
 
 - The Relua mark goes back to the list of the project's folders.
 - The project's name opens a menu with the projects on this device. The open one is ticked. Below them, **Manage projects** opens the **Projects** screen, where you make a project or open one.
-- A folder's name opens a menu with the project's folders, ending in **New folder** and **All folders**. Choose a folder to open it. Choosing the folder you are in takes you from a video back to that folder.
+- A folder's name opens a menu with the project's folders, ending in **All folders**. Choose a folder to open it. Choosing the folder you are in takes you from a video back to that folder.
 
 Right-click a row of these menus, or a name in the title bar, for its options (Control-click on a Mac, press and hold on iPad and iPhone).
 
@@ -21,7 +21,7 @@ Right-click a row of these menus, or a name in the title bar, for its options (C
 
 **Manage projects** opens the **Projects** screen, which is also what you see the first time you open Relua. It has two buttons:
 
-- **New project:** type a **Name**, pick a **Location**, and type **Your name**, your name in that project. On a Mac or a Windows PC the location starts as the folder `Relua` in your home folder. Choose **Change** to pick another place. On an iPad or iPhone, you choose the place. Choose **Create**.
+- **New project:** type a **Name**, pick a **Location**, and type **Your name**, your name in that project. On a Mac or a Windows PC the location starts as the folder `Relua` in your home folder. On an iPad or iPhone it starts as Relua's own folder, which the Files app lists as **On My iPad › Relua** or **On My iPhone › Relua**. Choose **Change** to pick another place. Choose **Create**.
 - **Open existing:** pick a project folder that is already on disk, such as one in a [cloud drive](/share/sync/). A project made by an earlier version of Relua does not open in this one.
 
 Below the buttons is the list of projects on this device and where each is on disk. Choose a project to open it. The × takes a project off the list. Its files stay where they are, and **Open existing** brings it back.
@@ -37,7 +37,7 @@ The Relua mark shows the project's folders.
 - Right-click a folder or a video (Control-click on a Mac, press and hold on iPad and iPhone) for the same options as its **…** menu.
 - **Import folder** brings in an exported folder or a share link. See [Share a review](/share/export-import/).
 - Open one of the first nine folders with <kbd>⌘</kbd><kbd>1</kbd> to <kbd>⌘</kbd><kbd>9</kbd> on Mac, <kbd>Ctrl</kbd><kbd>1</kbd> to <kbd>Ctrl</kbd><kbd>9</kbd> on Windows.
-- Inside a folder, **Import video** brings in an exported video or a share link. See [Share a review](/share/export-import/).
+- Inside a folder, **Import** brings in an exported video or a share link. See [Share a review](/share/export-import/).
 
 ## Add a video
 

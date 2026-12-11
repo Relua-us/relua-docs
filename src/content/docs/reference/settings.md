@@ -17,15 +17,22 @@ Click the gear, or press <kbd>⌘</kbd><kbd>,</kbd> on Mac, <kbd>Ctrl</kbd><kbd>
 
 Sign in to use [share links](/share/links/). Relua works without an account.
 
-1. Choose **Sign in on relua.us**. Your browser opens, and Relua shows a code of eight characters.
+On a Mac or a Windows PC:
+
+1. Choose **Sign in on relua.us**. Your browser opens, and Relua shows a code of eight characters. **Copy code** copies it, so you can paste it into the page.
 2. In the browser, sign in with your email and the code we send you.
 3. Type the code Relua is showing into the page, and choose **Sign in**. A link can never sign anyone in by itself: only type a code that Relua on your own device is showing.
 
 If you leave or reload the page after asking for a code, it comes back to entering that code, and the code already emailed still works. **Send a new code** is available two minutes after the last one. Asking sooner sends nothing new.
 
-Relua signs in by itself a few seconds later. You never type a password or an email address into the app.
+Relua signs in by itself a few seconds later. You never type a password.
 
-On an iPad or iPhone, Relua shows the code first. **Copy code and continue** copies it and opens relua.us inside the app, where you paste or type it. The page closes once the code is confirmed.
+On an iPad or iPhone you sign in inside Relua, with one code:
+
+1. Type your email address and choose **Send code**.
+2. Type the 6-digit code from the email. The keyboard offers it when the email arrives, and Relua signs in as soon as the code is complete.
+
+**Send a new code** sends another one two minutes after the last. Asking sooner sends nothing new, and the code already emailed still works.
 
 Once you are signed in:
 
@@ -40,6 +47,10 @@ Once you are signed in:
 - **System** (default): follows your computer.
 - **Light**
 - **Dark**
+
+On a Mac, iPad, or iPhone:
+
+- **Captions** (off by default): shows the captions or subtitles a video file carries. The same switch is in the gear on the playback bar. See [Captions](/guides/playback/#captions).
 
 ## Pen & touch (Windows)
 

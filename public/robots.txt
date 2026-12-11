@@ -1,3 +1,6 @@
+# Everything is open to crawlers, including AI ones. For an AI assistant the docs are also plain text:
+# https://docs.relua.us/llms.txt lists every page, https://docs.relua.us/llms-full.txt is all of them in
+# one file, and each page is Markdown at its own address ending in .md instead of /.
 User-agent: *
 Allow: /
 

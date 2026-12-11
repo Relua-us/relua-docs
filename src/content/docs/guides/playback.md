@@ -20,15 +20,23 @@ Switch with the toggle in the controls or <kbd>R</kbd>.
 
 Play/Pause button or <kbd>Space</kbd>. The clock shows the current time and the length.
 
+A playing video keeps playing while you open a menu in the title bar or a dialog, such as **Export**. It pauses when you start a comment or a drawing.
+
 ## Skip back and forward
 
 The **−30**, **−10**, **+10**, and **+30** buttons around Play skip back or forward 10 or 30 seconds. A playing video keeps playing. A narrow bar shows fewer of them. <kbd>Shift</kbd><kbd>←</kbd> and <kbd>Shift</kbd><kbd>→</kbd> skip five seconds.
 
 ## Speed and shuttle
 
-The gear at the right of the playback bar opens the speeds: 0.25×, 0.5×, 0.75×, 1×, 1.25×, 1.5×, 1.75×, 2×. It is lit while the video plays at another speed than 1×.
+The gear at the right of the playback bar opens two rows, **Captions** and **Speed**. **Speed** opens the speeds: 0.25×, 0.5×, 0.75×, 1×, 1.25×, 1.5×, 1.75×, 2×. It is lit while the video plays at another speed than 1×.
 
 <kbd>L</kbd> plays forward, <kbd>J</kbd> backward. Each extra press doubles the speed, up to 2×. <kbd>K</kbd> stops.
+
+## Captions
+
+Some video files carry their own captions or subtitles. Relua leaves them off. To see them, open the gear at the right of the playback bar and select **Captions**, or turn on **Captions** in **Settings › Appearance**. It is one setting for every video, and Relua remembers it.
+
+Captions are shown on a Mac, on Windows, and on iPad and iPhone. A video without captions looks the same either way.
 
 ## Step through frames
 
