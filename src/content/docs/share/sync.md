@@ -9,19 +9,13 @@ A **project** is a folder on your computer that holds your folders, videos, and 
 
 Earlier versions of Relua called a project a Relua folder. It works the same way.
 
-## Cloud drive or Relua sync?
-
-- **A cloud drive** is free and carries a whole project between your own computers. Your cloud drive's company stores your files.
-- **[Relua sync](/share/relua-sync/)** carries a whole project to your own devices and the people you invite. The project's owner needs a paid plan. It needs no cloud drive, it is made for working with other people, and a Private project is locked with a passphrase so that Relua cannot read it.
-
 ## Set it up
 
 On the first computer:
 
 1. On the **Projects** screen, choose **New project**. Relua shows that screen the first time it opens. Later, choose the project's name in the title bar, then **Manage projects**, then **New project**.
 2. Type a **Name** and **Your name**, choose **Change** beside **Location**, and pick a place in your cloud drive.
-3. With a plan, Relua asks where the project is kept. Choose **On this device**.
-4. Choose **Create**.
+3. Choose **Create**.
 
 On the other computer:
 
@@ -93,7 +87,7 @@ You can work on two computers at once. Both sets of comments are kept.
 
 Share the project's folder using your cloud drive's sharing. Each person chooses **Open existing** and picks it. Comments keep the name of the person who wrote them.
 
-Anyone with the project can delete a video or a folder for everyone. To work on a project with other people without a cloud drive, use [Relua sync](/share/relua-sync/). To send a review once, [export a file](/share/export-import/) or send a [share link](/share/links/).
+Anyone with the project can delete a video or a folder for everyone. To send a review once, [export a file](/share/export-import/) or send a [share link](/share/links/).
 
 ## What is in the project
 

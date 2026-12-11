@@ -22,6 +22,6 @@ sidebar:
 - **Send videos once:** export **With videos** first, then **Comments only**. See [Share a review](/share/export-import/).
 - **Folder or video file:** the file's name ends in `(Relua folder).zip` or `(Relua video).zip`. Import a folder where the project's folders are listed, and a video inside a folder.
 - **Switch projects:** choose the project's name in the title bar.
-- **Your computers, or other people:** a project in a [cloud drive](/share/sync/) keeps your own computers in step for free. [Relua sync](/share/relua-sync/) is for working on a project with other people. Decide when you make the project: a project cannot start syncing later.
+- **Your other computers:** a project in a [cloud drive](/share/sync/) keeps your own computers in step for free.
 - **Export before you delete:** deleted videos and folders lose their comments for good, with no Trash.
 - **Change a shortcut:** **Settings** › **Shortcuts**. See [Keyboard shortcuts](/reference/shortcuts/).

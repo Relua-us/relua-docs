@@ -7,7 +7,7 @@ sidebar:
 
 A share link sends a folder or a video. It carries the videos with their drawings, comments, voice notes, and Live recordings. Anyone with the link can watch in a browser, or import it into Relua to reply. A link stops working after 72 hours, or sooner if you choose.
 
-Share links need a paid plan: **Relua+** ($5 a month or $48 a year) or **Relua+ Pro** ($10 a month or $96 a year). See [Plans](/share/relua-sync/#plans). Opening a link is free and needs no account. Everything else in Relua stays free.
+Share links need a paid plan: **Relua+** ($5 a month or $48 a year) or **Relua+ Pro** ($10 a month or $96 a year). Opening a link is free and needs no account. Everything else in Relua stays free.
 
 ## Set up
 
@@ -51,11 +51,11 @@ We can see your account email and plan, how big each share is, when it was made 
 
 - A link works for at most 72 hours. Then its files are deleted.
 - One share can be up to 10 GB.
-- Your active links count toward your plan's storage: 25 GB with Relua+, 100 GB with Relua+ Pro. [Synced projects](/share/relua-sync/) you own use the same storage.
+- Your active links count toward your plan's storage: 25 GB with Relua+, 100 GB with Relua+ Pro.
 - Up to 50 people on one share.
 
 ## Cancel
 
-Choose **Manage plan** on [relua.us/account](https://relua.us/account). **Manage on relua.us** in **Settings › Account** takes you there. Your plan runs to the end of the period you paid for, and payments are not refunded. If you sync projects, see [When a plan ends](/share/relua-sync/#when-a-plan-ends).
+Choose **Manage plan** on [relua.us/account](https://relua.us/account). **Manage** in **Settings › Account** takes you there. Your plan runs to the end of the period you paid for, and payments are not refunded.
 
-To close your account for good, choose **Delete account** on the same page and type DELETE. It deletes the account, its share links, and the synced projects it owns, and ends the plan at once.
+To close your account for good, choose **Delete account** on the same page and type DELETE. It deletes the account and its share links, and ends the plan at once.

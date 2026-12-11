@@ -15,7 +15,7 @@ Click the gear, or press <kbd>⌘</kbd><kbd>,</kbd> on Mac, <kbd>Ctrl</kbd><kbd>
 
 ## Account
 
-Sign in to use [share links](/share/links/) and [Relua sync](/share/relua-sync/). Relua works without an account.
+Sign in to use [share links](/share/links/). Relua works without an account.
 
 1. Choose **Sign in on relua.us**. Your browser opens, and Relua shows a code of eight characters.
 2. In the browser, sign in with your email and the code we send you.
@@ -27,13 +27,10 @@ Relua signs in by itself a few seconds later. You never type a password or an em
 
 On an iPad or iPhone, Relua shows the code first. **Copy code and continue** copies it and opens relua.us inside the app, where you paste or type it. The page closes once the code is confirmed.
 
-To join a synced project shared with you, sign in with the email address the invitation was sent to. A free account is enough. See [Sync with Relua](/share/relua-sync/#join-a-project-shared-with-you).
-
 Once you are signed in:
 
-- Without a plan, Relua says that sync and share links need one. See [Plans](/share/relua-sync/#plans).
-- With a plan, you see its name (Relua+ or Relua+ Pro) and the storage used.
-- **Manage on relua.us** opens [relua.us/account](https://relua.us/account), where you buy, change, or cancel a plan, or delete your account. On an iPad or iPhone it opens that page inside the app. **Delete account** there asks you to type DELETE, then deletes the account, its share links, and the synced projects it owns for good, and ends its plan at once.
+- Relua shows the email address you signed in with.
+- **Manage** opens [relua.us/account](https://relua.us/account) in your browser, where you buy, change, or cancel a plan, or delete your account. On an iPad or iPhone the button says **Manage on relua.us**. **Delete account** there asks you to type DELETE, then deletes the account and its share links for good, and ends its plan at once.
 - Your links that still work are listed, with who opened them. **Copy link** copies one and **Revoke** stops it now.
 - **Sign out** signs this computer out.
 - On an iPad or iPhone, the tab also has a **Privacy** link.
