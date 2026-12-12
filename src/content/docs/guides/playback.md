@@ -28,7 +28,7 @@ Click the clock to go from the time to the timecode, then to the frame number, a
 | --- | --- |
 | Time | `01:23 / 04:10` |
 | Timecode | `00:01:23:12 / 00:04:10:00` |
-| Frame number, counted from 0 | `2075 / 6250` |
+| Frame number, counted from 0 | `2087 / 6250` |
 
 At 29.97 and 59.94 frames a second the timecode is drop-frame, with `;` before the frames, such as `00:01:23;12`. The timecode counts from 00:00:00:00 at the video's first frame. Relua remembers your choice on this computer.
 

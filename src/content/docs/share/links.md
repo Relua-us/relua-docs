@@ -24,7 +24,7 @@ For Relua Pro, go to [relua.us/account](https://relua.us/account), choose **Year
 3. Pick how long the link works: **7 days**, **30 days**, or **Until revoked**. On a free account the last two are off and marked **Pro**. On a Mac or a Windows PC, **Upgrade to Pro** opens your account on relua.us.
 4. Pick the quality: **1080p** or **Original**. **1080p** sends a smaller copy of each video that plays in any browser. **Original** sends each file as it is, and needs Relua Pro. On iPad and iPhone there is no choice: each file goes as it is.
 5. Leave **Allow comments** ticked to let people comment from their browser, or clear it to make a link only to watch. It is ticked each time.
-6. To see who opens it, type their emails or names under **People**. Each person gets their own link.
+6. To see who opens it, type their emails or names under **People (optional)**. Each person gets their own link.
 7. Choose **Create link**. With **1080p**, Relua first converts the videos and says **Converting…**. A video that already plays in a browser at 1080p or less is not converted. Then Relua encrypts the videos and comments and uploads them.
 8. Copy the link and send it yourself. Relua emails the people you entered as email addresses their links, unless you clear **Email them the link**.
 
@@ -64,7 +64,7 @@ Relua can only tell people apart by the link they use. A forwarded link counts a
 
 ## How it stays private
 
-Relua encrypts everything on your computer with AES-256 before it uploads. The key is the part of the link after `#`. Browsers never send that part to a server, so we store data we cannot read. That covers the videos, comments, voice notes, titles, and the names you type under **People**.
+Relua encrypts everything on your computer with AES-256 before it uploads. The key is the part of the link after `#`. Browsers never send that part to a server, so we store data we cannot read. That covers the videos, comments, voice notes, titles, and the names you type under **People (optional)**.
 
 An emailed link is the exception. To email someone their link, Relua's servers and email provider handle their address, your name, the title, and the link with its key while the email is sent. We keep only the time it was sent. Clear **Email them the link** to keep a link from passing through us.
 
