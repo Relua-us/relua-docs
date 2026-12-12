@@ -13,7 +13,7 @@ Markers put your comments in an editing program's timeline, each on its frame. T
 2. Tick the videos.
 3. In **Export as**, choose **Markers**.
 4. Choose **EDL**, **CSV**, or **FCPXML**.
-5. Choose **Export**. For one video, pick the file to save. For several, pick a folder: each video with comments gets its own file there.
+5. Choose **Export**. For one video, pick the file to save. For several, pick a folder: each video with comments gets its own file there. If one video cannot be exported, the export stops there and names it.
 
 Without Relua Pro, **Markers** is off, with **Pro** on it.
 
@@ -46,3 +46,5 @@ The clip points at Relua's own copy of the video on the computer that exported i
 ## CSV for Premiere Pro's marker table
 
 The CSV is the table Premiere Pro's own **File › Export › Markers** writes, separated by tabs: Marker Name, Description, In, Out, Duration, and Marker Type. Premiere Pro has no way to import markers of its own, so open the CSV in a spreadsheet, or in an extension that reads that table.
+
+A name or comment that begins with `=`, `+`, `-` or `@` has an apostrophe before it, so a spreadsheet never runs it as a formula.
