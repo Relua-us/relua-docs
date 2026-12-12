@@ -48,7 +48,7 @@ A project inside a cloud drive is carried by that cloud drive, not by Relua.
 
 Relua contacts relua.us only if you sign in to an account, use a [share link](/share/links/), or send [feedback](/help/feedback/).
 
-- **Share links:** creating a link uploads the videos and comments you chose. Importing a link downloads them.
+- **Share links:** creating a link uploads the videos and comments you chose. Importing a link downloads them. Opening a video that has a link made on this computer that takes comments, or choosing **Check for comments**, downloads the comments people posted on it from a browser.
 - **Feedback:** pressing **Send** in the feedback form sends your report with your Relua version and system, and nothing else. Nothing is sent before that.
 
 A share link is encrypted on your computer with AES-256. We do not keep its key: we only handle it if you have Relua email the link, and only to send that email.

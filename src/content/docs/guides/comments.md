@@ -67,6 +67,8 @@ A card shows the comment's number, author, and time in the video.
 
 **Comments**, in the header while a video is open, lists the video's comments in a column beside it. Each row shows the comment's time, who wrote it, its first line, and how many replies it has. Select a row to go to that comment. Select **Comments** again to close the list.
 
+While the video has a [share link](/share/links/) made on this computer that takes comments, **Check for comments** at the top of the list brings in what people posted on it from a browser. See [Read the comments in Relua](/share/links/#read-the-comments-in-relua).
+
 ## Resolving a comment
 
 When a comment is dealt with, tick its box in the comment list, or select **Resolve** on its card. Its row and its marker above the timeline dim. The comment stays where it is, and Review still stops at it.

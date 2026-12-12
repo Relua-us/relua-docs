@@ -16,7 +16,7 @@ An export is one `.zip`, named `Name (Relua folder).zip` for a folder or `Name (
 
 To export one video, choose **Export** from its **…** menu.
 
-The dialog also has **Share link**, which sends the same videos as a link. See [Share with a link](/share/links/).
+The dialog also has **Share link**, which sends the same videos as a link. People can comment on a link in their browser, without Relua, and their comments come into your Relua when you open the video. See [Share with a link](/share/links/).
 
 ## Import a file
 
