@@ -12,6 +12,6 @@ sidebar:
 5. **Post.** Type in **Add a comment…** and choose **Post**.
 6. **Reply.** Choose **Reply** on the comment card, type in **Add a reply…**, and post.
 7. **Play it back.** Press <kbd>Home</kbd>, then <kbd>Space</kbd>. Playback stops at your comment. Press <kbd>Space</kbd> to carry on.
-8. **Share it.** In the folder, choose **Export**, keep **With videos**, and choose **Export**. Send the file, named `Name (Relua folder).zip`, to anyone with Relua. Or choose **Share link** to send a [link](/share/links/) that anyone can watch and comment on in a browser.
+8. **Share it.** In the folder, choose **Export**, keep **With videos**, and choose **Export**. Send the file, named `Name (Relua folder).zip`, to anyone with Relua. Or choose **Share link** to send a [link](/share/links/) that anyone can watch and comment on in a browser, or **MP4** to save a [video](/share/export-video/) that plays anywhere.
 
 More on each step: [projects, folders, and videos](/guides/library/), [playback](/guides/playback/), [drawing](/guides/drawing/), [comments](/guides/comments/), [Review mode](/guides/review/), [sharing](/share/export-import/).

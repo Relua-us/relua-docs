@@ -41,6 +41,10 @@ Play and Pause pause and resume the replay. At the end, Play continues the video
 
 Drag the card's progress bar, or click inside the recorded span (purple) on the timeline.
 
+## Export one
+
+Choose **Export** on the recording's card to make an MP4 of it, with your voice. See [Export a video](/share/export-video/).
+
 ## Leave a replay
 
 Select **Leave replay** (×), press <kbd>Esc</kbd>, or click the timeline outside the recorded span.
