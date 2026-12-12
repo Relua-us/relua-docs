@@ -9,7 +9,8 @@ Open Settings with the gear, or <kbd>⌘</kbd><kbd>,</kbd> on Mac, <kbd>Ctrl</kb
 
 ## Profile
 
-**Your name in this project** is the name on your comments in the open project. Each project keeps its own.
+- **Your name** is the name on your comments.
+- **Relua folder** shows where Relua saves your projects on this computer. Choose **Change** to pick another folder: Relua copies your existing projects into the new folder and switches to it, leaving the old folder on disk.
 
 ## Account
 

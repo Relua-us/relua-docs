@@ -13,4 +13,4 @@ sidebar:
 - **Jump between comments:** <kbd>↑</kbd> <kbd>↓</kbd>.
 - **Talk someone through it:** <kbd>M</kbd> starts a [Live recording](/guides/live/). Turn on its microphone to record your voice.
 - **Send videos once:** export **With videos** first, then **Comments only**. See [Share a review](/share/export-import/).
-- **Export before you delete:** a deleted video or folder loses its comments for good.
+- **Export before you delete:** a deleted video or project loses its comments for good.

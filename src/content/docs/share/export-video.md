@@ -9,13 +9,13 @@ An MP4 shows your review to anyone, in any video player. It is made on your Mac 
 
 ## Export a review
 
-1. Choose **Export** in the folder, or from a video's **…** menu.
+1. Choose **Export** in the project, or from a project's or a video's **…** menu.
 2. Tick the videos.
 3. Choose **MP4**.
 4. Keep **Review**, or choose **Reel**.
-5. Choose **Export** and pick where to save. The file is named after the video, such as `Match 3.mp4`.
+5. Choose **Export** and pick where to save. The file is named after the video and mode, such as `Match 3 (Relua review).mp4` or `Match 3 (Relua reel).mp4`.
 
-A bar shows the progress. **Cancel** stops it and leaves no file.
+A bar shows the progress and estimated time left. **Cancel** stops it and leaves no file.
 
 - **Review** plays the whole video. On each frame with comments it stops and shows the drawing and a card with the author, the time, the words, and up to 3 replies, long enough to read it or hear its voice notes. Comments on the same frame take turns. A Live recording plays where it began.
 - **Reel** keeps only the parts with comments: 2 seconds before each, the stop, and 1.5 seconds after.
@@ -24,7 +24,7 @@ Resolved comments are included. Comments in the Trash are not.
 
 ## Export a Live recording
 
-Choose **Export** on a Live recording's card and pick where to save. The MP4 is that recording alone, with your voice, if you recorded it, over the video's own sound turned down. A zoom shows what a 16:9 window showed.
+Choose **Export** on a Live recording's card and pick where to save. The file defaults to `Name (Relua live).mp4`. The MP4 is that recording alone, with your voice, if you recorded it, over the video's own sound turned down. A zoom shows what a 16:9 window showed.
 
 ## Free and Relua Pro
 
@@ -38,8 +38,8 @@ Choose **Export** on a Live recording's card and pick where to save. The MP4 is 
 
 - An MP4 is never larger than its video, and a video with more frames a second than the plan allows is exported with fewer.
 - Without an account, you export as on Free. On a free account, **Upgrade to Pro** in the dialog opens your account on relua.us.
-- On Free, **Export** is off with more than one video ticked, and the dialog says **Free exports one video at a time**.
-- With Relua Pro, several ticked videos go to a folder you pick, each as its own MP4. A name already taken gets a number, such as `Match 3 2.mp4`. If one video cannot be exported, Relua stops there, names it, and keeps the MP4s already made.
+- On Free, **Export** is off with more than one video ticked.
+- With Relua Pro, several ticked videos go to a folder you pick, each as its own MP4. A name already taken gets a number, such as `Match 3 (Relua review) 2.mp4`. If one video cannot be exported, Relua stops there, names it, and keeps the MP4s already made.
 
 ## If Relua says
 

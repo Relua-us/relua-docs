@@ -1,6 +1,6 @@
 ---
 title: Share with a link
-description: Send a folder or a video as a private link that opens in a browser or in Relua, and read the comments people post on it.
+description: Send a project or a video as a private link that opens in a browser or in Relua, and read the comments people post on it.
 sidebar:
   order: 2
 ---
@@ -29,13 +29,13 @@ For Relua Pro, go to [relua.us/account](https://relua.us/account), choose **Year
 
 ## Create a link
 
-1. Choose **Export** in the folder, or from a video's **…** menu.
+1. Choose **Export** in the project, or from a project's or a video's **…** menu.
 2. Tick the videos, then choose **Share link**.
 3. Pick how long it works: **7 days**, **30 days**, or **Until revoked**. On a free account the last two are off and marked **Pro**.
 4. Pick **1080p**, a smaller copy of each video that plays in any browser, or **Original**, each file as it is (Relua Pro).
 5. Leave **Allow comments** ticked to let people comment from their browser, or clear it for a link that is only to watch.
 6. To see who opens it, type their emails or names under **People (optional)**. Each person gets their own link.
-7. Choose **Create link**. With **1080p**, Relua first says **Converting…**. Then it encrypts and uploads the videos and comments.
+7. Choose **Create link**. With **1080p**, Relua first says **Converting…**, then encrypts and uploads the videos and comments, showing the progress and estimated time left.
 8. Copy the link and send it. Relua emails their links to the people you entered by email address, unless you clear **Email them the link**. **Email** beside a person sends it later.
 
 The email comes from Relua with your name on it, and replies go to your account's email address.
@@ -44,16 +44,13 @@ The email comes from Relua with your name on it, and replies go to your account'
 
 - **In a browser:** open the link. A **1080p** link plays in any current browser. An **Original** link plays only if the browser can play that format; otherwise import it into Relua.
 - **Comment in a browser:** if the link allows comments, pause on a frame, choose **Comment** or press <kbd>C</kbd>, type, and choose **Post**. Choose **Reply** on a card to answer. The first time you post, the page asks **Your name**. A browser takes words only: drawing, **Live**, and voice notes need Relua, and comments cannot be deleted or resolved there. Reload the page to see newer comments.
-- **In Relua:** choose **Import folder** where the project's folders are listed, or **Import** inside a folder, and paste the link. You can then reply and send your comments back as a file or a link of your own.
+- **In Relua:** choose **Import project** where your projects are listed, or **Import** inside a project, and paste the link. A bar shows the download progress and estimated time left. You can then reply and send your comments back as a file or a link of your own.
 
-A **1080p** link brings the 1080p copies into Relua. Comments you add still belong to the sender's video. If you later add the original file to the same folder with **Add video**, it takes the copy's place and keeps the comments.
+A **1080p** link brings the 1080p copies into Relua. Comments you add still belong to the sender's video. If you later add the original file to the same project with **Add video**, it takes the copy's place and keeps the comments.
 
 ## Read the comments in Relua
 
-Comments posted on your link come into Relua on the original video, on their frame, under the name the person typed:
-
-- when you open the video, signed in, on the computer that made the link, or
-- when you choose **Check for comments** at the top of the [comment list](/guides/comments/#the-comment-list).
+Comments posted on your link come into Relua on the original video, on their frame, under the name the person typed, when you are signed in on the computer that made the link. Relua checks for new comments when you open the video, when you return to the Relua window, and after you move a comment to the Trash.
 
 They are then ordinary comments. Moving one to the Trash also takes it off the link. Comments you add after making a link are not in it: make a new link to send them.
 
