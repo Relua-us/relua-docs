@@ -18,6 +18,8 @@ To export one video, choose **Export** from its **…** menu.
 
 To send a video anyone can play without Relua, choose **MP4** in the same dialog. See [Export a video](/share/export-video/).
 
+To put the comments in an editing program's timeline, choose **Markers**. See [Export markers](/share/export-markers/).
+
 The dialog also has **Share link**, which sends the same videos as a link. People can comment on a link in their browser, without Relua, and their comments come into your Relua when you open the video. See [Share with a link](/share/links/).
 
 ## Import a file

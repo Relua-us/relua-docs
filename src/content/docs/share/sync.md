@@ -2,7 +2,7 @@
 title: Sync with a cloud drive
 description: Keep a project in iCloud Drive, Google Drive, or OneDrive and open it on every computer.
 sidebar:
-  order: 4
+  order: 5
 ---
 
 A **project** is a folder on your computer that holds your folders, videos, and comments. Put it in iCloud Drive, Google Drive, or OneDrive, and the cloud drive carries it to your other computers, Mac or PC. This is free and needs no Relua account.

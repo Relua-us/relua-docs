@@ -7,7 +7,7 @@ sidebar:
 
 A share link sends a folder or a video. It carries the videos with their drawings, comments, voice notes, and Live recordings. Anyone with the link can watch in a browser and, if you allow it, comment there in words. They can also import it into Relua to draw, record, and send their comments back. A link works for 7 days. With Relua Pro it can work for 30 days, or until you revoke it.
 
-Share links need an account, and an account is free. A free account has one open link at a time, of up to 500 MB. **Relua Pro** ($15 a month or $120 a year) has 100 GB for as many links as you like, each up to 10 GB. Opening a link is free and needs no account. Relua Pro also exports [MP4s](/share/export-video/) at a larger size, with no mark, as a **Reel**, and several at once. Everything else in Relua stays free.
+Share links need an account, and an account is free. A free account has one open link at a time, of up to 500 MB. **Relua Pro** ($15 a month or $120 a year) has 100 GB for as many links as you like, each up to 10 GB. Opening a link is free and needs no account. Relua Pro also exports [MP4s](/share/export-video/) at a larger size, with no mark, as a **Reel**, and several at once, exports [markers](/share/export-markers/) for an editing program, and has [Onion skin](/guides/review/#onion-skin). Everything else in Relua stays free.
 
 ## Set up
 

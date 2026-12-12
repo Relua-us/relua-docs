@@ -2,7 +2,7 @@
 title: Back up and move your library
 description: Keep a safe copy of your reviews, and bring them to a new computer.
 sidebar:
-  order: 5
+  order: 6
 ---
 
 Relua does not keep a copy of your library, so backups are up to you. [Share links](/share/links/) expire, so they are not a backup.

@@ -20,6 +20,18 @@ Switch with the toggle in the controls or <kbd>R</kbd>.
 
 Play/Pause button or <kbd>Space</kbd>. The clock shows the current time and the length.
 
+## Timecode and frame number
+
+Click the clock to go from the time to the timecode, then to the frame number, and round again:
+
+| Shows | Such as |
+| --- | --- |
+| Time | `01:23 / 04:10` |
+| Timecode | `00:01:23:12 / 00:04:10:00` |
+| Frame number, counted from 0 | `2075 / 6250` |
+
+At 29.97 and 59.94 frames a second the timecode is drop-frame, with `;` before the frames, such as `00:01:23;12`. The timecode counts from 00:00:00:00 at the video's first frame. Relua remembers your choice on this computer.
+
 A playing video keeps playing while you open a menu in the title bar or a dialog, such as **Export**. It pauses when you start a comment or a drawing.
 
 ## Skip back and forward
@@ -28,7 +40,7 @@ The **−30**, **−10**, **+10**, and **+30** buttons around Play skip back or 
 
 ## Speed and shuttle
 
-The gear at the right of the playback bar opens two rows, **Captions** and **Speed**. **Speed** opens the speeds: 0.25×, 0.5×, 0.75×, 1×, 1.25×, 1.5×, 1.75×, 2×. It is lit while the video plays at another speed than 1×.
+The gear at the right of the playback bar opens **Captions**, **Onion skin** (see [Onion skin](/guides/review/#onion-skin)) and **Speed**. **Speed** opens the speeds: 0.25×, 0.5×, 0.75×, 1×, 1.25×, 1.5×, 1.75×, 2×. It is lit while the video plays at another speed than 1×.
 
 <kbd>L</kbd> plays forward, <kbd>J</kbd> backward. Each extra press doubles the speed, up to 2×. <kbd>K</kbd> stops.
 

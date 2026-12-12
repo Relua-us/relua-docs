@@ -54,3 +54,5 @@ On Free, **Export** stays off with more than one video ticked, and the dialog sa
 
 - **Open this video once before exporting it:** open the video in Relua, then export again.
 - **This video has no comments for a reel:** add a comment, or choose **Review**.
+
+To put the comments in an editing program's timeline instead, see [Export markers](/share/export-markers/).
