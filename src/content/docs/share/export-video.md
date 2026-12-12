@@ -45,7 +45,7 @@ On Free, **Export** stays off with more than one video ticked, and the dialog sa
 | **Reel** | No | Yes |
 | Videos at once | 1 | Several |
 
-- An MP4 is never larger than its video.
+- An MP4's picture is never larger than its video's.
 - A video with more frames a second than the plan allows is exported with fewer, such as 30 for a 60 frames-a-second video.
 - Without an account, you export as on Free.
 - On a free account, **Upgrade to Pro** in the dialog opens your account on relua.us.
