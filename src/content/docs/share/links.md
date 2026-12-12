@@ -22,16 +22,19 @@ For Relua Pro, go to [relua.us/account](https://relua.us/account), choose **Year
 1. Choose **Export** in the folder, or from a video's **…** menu.
 2. Tick the videos, then choose **Share link**. If you are signed out, Relua says so and **Open Settings** takes you to sign in.
 3. Pick how long the link works: **7 days**, **30 days**, or **Until revoked**. On a free account the last two are off and marked **Pro**. On a Mac or a Windows PC, **Upgrade to Pro** opens your account on relua.us.
-4. To see who opens it, type their emails or names under **People**. Each person gets their own link.
-5. Choose **Create link**. Relua encrypts the videos and comments and uploads them.
-6. Copy the link and send it yourself. Relua emails the people you entered as email addresses their links, unless you clear **Email them the link**.
+4. Pick the quality: **1080p** or **Original**. **1080p** sends a smaller copy of each video that plays in any browser. **Original** sends each file as it is, and needs Relua Pro. On iPad and iPhone there is no choice: each file goes as it is.
+5. To see who opens it, type their emails or names under **People**. Each person gets their own link.
+6. Choose **Create link**. With **1080p**, Relua first converts the videos and says **Converting…**. A video that already plays in a browser at 1080p or less is not converted. Then Relua encrypts the videos and comments and uploads them.
+7. Copy the link and send it yourself. Relua emails the people you entered as email addresses their links, unless you clear **Email them the link**.
 
 The email comes from Relua with your name on it, and replies go to your account's email address. Choose **Email** beside a person afterwards to send theirs if you left the box clear.
 
 ## Open a link
 
-- **In a browser:** open the link. The video plays with its comments, drawings, voice notes, and Live recordings. Browsers cannot play every format. If the video does not play, import the link into Relua.
+- **In a browser:** open the link. The video plays with its comments, drawings, voice notes, and Live recordings. A link made with **1080p** plays in any current browser. A link made with **Original** plays only if the browser can play that format. If the video does not play, import the link into Relua.
 - **In Relua:** choose **Import folder** where the project's folders are listed, or **Import** inside a folder, and paste the link. A link to one video goes into the open folder. From the project's folders, Relua asks **Import into** and lists your folders and **New folder**. It imports like an [exported file](/share/export-import/), so you can reply and send your comments back as a file, or as a link of your own.
+
+A link made with **1080p** brings the 1080p copies into Relua. A comment you add still belongs to the sender's video, so it shows there when you send it back. If you add the original file to the same folder later with **Add video**, it replaces the copy and keeps the comments.
 
 ## See who opened it
 
@@ -58,6 +61,7 @@ We can see your account email and plan, how big each share is, when it was made 
 | Open links at once | 1 | As many as fit in 100 GB |
 | One link | Up to 500 MB | Up to 10 GB |
 | A link works for | 7 days | 7 days, 30 days, or until revoked |
+| Videos go as | 1080p copies | 1080p copies or originals |
 
 - When a link ends or you revoke it, its files are deleted from our servers.
 - Up to 50 people on one share.
