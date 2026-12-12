@@ -28,7 +28,7 @@ export default defineConfig({
       sidebar: [
         { label: 'Start here', items: [{ autogenerate: { directory: 'start' } }] },
         { label: 'Using Relua', items: [{ autogenerate: { directory: 'guides' } }] },
-        { label: 'Sharing and syncing', items: [{ autogenerate: { directory: 'share' } }] },
+        { label: 'Sharing', items: [{ autogenerate: { directory: 'share' } }] },
         { label: 'Reference', items: [{ autogenerate: { directory: 'reference' } }] },
         { label: 'Help', items: [{ autogenerate: { directory: 'help' } }] },
         { label: 'Relua website', link: 'https://relua.us/' },

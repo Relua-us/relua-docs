@@ -5,24 +5,31 @@ sidebar:
   order: 2
 ---
 
-## The playback bar
-
-The bar has two rows: the controls, and the timeline under them.
-
 ## Watch and Review
 
-Switch with the toggle in the controls or <kbd>R</kbd>.
+Switch with **Watch** and **Review** on the playback bar, or press <kbd>R</kbd>.
 
-- **Review** (default): tools, comment cards, and markers. Stops at each comment. See [Review mode](/guides/review/).
-- **Watch**: plays straight through with no comments or tools.
+- **Review** (default): drawing tools, comment cards, and markers. Playback stops at each comment. See [Review mode](/guides/review/).
+- **Watch**: plays straight through, with no comments or tools.
 
-## Play and pause
+## Play, skip, and step
 
-Play/Pause button or <kbd>Space</kbd>. The clock shows the current time and the length.
+| To | Press |
+| --- | --- |
+| Play or pause | <kbd>Space</kbd> |
+| Skip back or forward 5 seconds | <kbd>←</kbd> or <kbd>→</kbd> |
+| Go back or forward one frame | <kbd>Shift</kbd><kbd>←</kbd> or <kbd>Shift</kbd><kbd>→</kbd> |
+| Go to the beginning or the end | <kbd>Home</kbd> or <kbd>End</kbd> |
+| Play backward or forward, faster with each press up to 2× | <kbd>J</kbd> or <kbd>L</kbd> |
+| Stop | <kbd>K</kbd> |
 
-## Timecode and frame number
+To make <kbd>←</kbd> and <kbd>→</kbd> move one frame, 1, 10, or 30 seconds, choose under **Left and right arrows move** in **Settings › Shortcuts**.
 
-Click the clock to go from the time to the timecode, then to the frame number, and round again:
+A playing video keeps playing while you open a menu or a dialog. It pauses when you start a comment or a drawing.
+
+## The clock
+
+Click the clock to go from the time to the timecode to the frame number:
 
 | Shows | Such as |
 | --- | --- |
@@ -30,55 +37,27 @@ Click the clock to go from the time to the timecode, then to the frame number, a
 | Timecode | `00:01:23:12 / 00:04:10:00` |
 | Frame number, counted from 0 | `2087 / 6250` |
 
-At 29.97 and 59.94 frames a second the timecode is drop-frame, with `;` before the frames, such as `00:01:23;12`. The timecode counts from 00:00:00:00 at the video's first frame. Relua remembers your choice on this computer.
+At 29.97 and 59.94 frames a second the timecode is drop-frame, with `;` before the frames, such as `00:01:23;12`. The timecode counts from 00:00:00:00 at the video's first frame.
 
-A playing video keeps playing while you open a menu in the title bar or a dialog, such as **Export**. It pauses when you start a comment or a drawing.
+## Speed, captions, and onion skin
 
-## Skip back and forward
+The gear at the right of the playback bar has:
 
-The **−30**, **−10**, **+10**, and **+30** buttons around Play skip back or forward 10 or 30 seconds. A playing video keeps playing. A narrow bar shows fewer of them. <kbd>Shift</kbd><kbd>←</kbd> and <kbd>Shift</kbd><kbd>→</kbd> skip five seconds.
+- **Captions:** shows the captions or subtitles a video file carries. Off by default. Also in **Settings › Appearance**.
+- **Onion skin:** see [Onion skin](/guides/review/#onion-skin).
+- **Speed:** 0.25× to 2×. The gear is lit while the speed is not 1×.
 
-## Speed and shuttle
+## Zoom
 
-The gear at the right of the playback bar opens **Captions**, **Onion skin** (see [Onion skin](/guides/review/#onion-skin)) and **Speed**. **Speed** opens the speeds: 0.25×, 0.5×, 0.75×, 1×, 1.25×, 1.5×, 1.75×, 2×. It is lit while the video plays at another speed than 1×.
+Pinch on a trackpad or touch screen, or scroll over the video, to zoom in on that spot. <kbd>=</kbd> and <kbd>-</kbd> zoom in 25% steps up to 400%, and <kbd>0</kbd> fits the video. On a Windows touch screen, drag a zoomed video with a finger to move it.
 
-<kbd>L</kbd> plays forward, <kbd>J</kbd> backward. Each extra press doubles the speed, up to 2×. <kbd>K</kbd> stops.
+## Volume and full screen
 
-## Captions
-
-Some video files carry their own captions or subtitles. Relua leaves them off. To see them, open the gear at the right of the playback bar and select **Captions**, or turn on **Captions** in **Settings › Appearance**. It is one setting for every video, and Relua remembers it.
-
-Captions are shown on a Mac, on Windows, and on iPad and iPhone. A video without captions looks the same either way.
-
-## Step through frames
-
-| To | Press |
-| --- | --- |
-| Go back one frame | <kbd>←</kbd> |
-| Go forward one frame | <kbd>→</kbd> |
-| Go back five seconds | <kbd>Shift</kbd><kbd>←</kbd> |
-| Go forward five seconds | <kbd>Shift</kbd><kbd>→</kbd> |
-| Go to the beginning | <kbd>Home</kbd> |
-| Go to the end | <kbd>End</kbd> |
-
-## Zoom and pan
-
-The zoom button (**Fit** by default): **Fit**, 150%, 200%, 300%, 400%. <kbd>=</kbd> and <kbd>-</kbd> zoom in 25% steps, <kbd>0</kbd> fits. Drag a zoomed video to pan.
-
-## Volume
-
-The speaker beside **Play** mutes and unmutes. Rest the pointer on it and a slider slides out: drag it, or select it and use <kbd>↑</kbd> and <kbd>↓</kbd>, with <kbd>Home</kbd> and <kbd>End</kbd> for 0 and 100. Unmuting returns to your last volume. On an iPad or iPhone the speaker opens the slider above the bar.
-
-## Full screen
-
-<kbd>F</kbd> or the full-screen button. <kbd>Esc</kbd> leaves.
+- The speaker mutes and unmutes. Rest the pointer on it for a slider.
+- <kbd>F</kbd> or the full-screen button enters full screen. <kbd>Esc</kbd> leaves.
 
 ## The timeline
 
-A filmstrip of thumbnails. Click or drag to jump. Drag its edge to resize, double-click the edge to reset. Review adds a marker for each comment. See [Review mode](/guides/review/#the-timeline).
-
-## Switch videos
-
-Click the video's name in the title bar, or press <kbd>⌥</kbd><kbd>↑</kbd> or <kbd>⌥</kbd><kbd>↓</kbd> on Mac, <kbd>Alt</kbd><kbd>↑</kbd> or <kbd>Alt</kbd><kbd>↓</kbd> on Windows. See [Projects, folders, and videos](/guides/library/).
+The bar under the controls. Point along it to see a picture of that moment, and click or drag to jump. Drag the playback bar's left or right edge to make it wider or narrower, and double-click the edge to reset it. In Review the timeline has a marker for each comment. See [Review mode](/guides/review/#the-timeline).
 
 For every shortcut, see [Keyboard shortcuts](/reference/shortcuts/).

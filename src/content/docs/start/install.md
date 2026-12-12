@@ -23,43 +23,35 @@ Go to the [download page](https://relua.us/download). It picks your version when
 | Windows PC with an Intel or AMD processor | **Intel / AMD x64** | `Relua-windows-x64-setup.exe` |
 | Windows PC with an ARM processor | **ARM64** | `Relua-windows-arm64-setup.exe` |
 
-- **Mac:** open the Apple menu › **About This Mac**. **Chip** means Apple silicon. **Processor** means Intel.
-- **Windows:** open **Settings** › **System** › **About** and read **System type**: x64-based or ARM-based.
+- **Mac:** open the Apple menu › **About This Mac**. **Chip** means Apple silicon, **Processor** means Intel.
+- **Windows:** open **Settings** › **System** › **About** and read **System type**.
 
 ## Install on a Mac
 
 1. Open the `.dmg`.
 2. Drag Relua to Applications.
-3. Open Relua from Applications.
-
-:::note
-Keep Relua in Applications. It can only update itself from there.
-:::
+3. Open Relua from Applications. Keep it there: Relua can only update itself from Applications.
 
 ## Install on Windows
 
-1. Run the setup file.
-2. If you see **Windows protected your PC**, choose **More info**, then **Run anyway**. The installer is signed, but Windows can show this for an app that is new to it.
+1. Run the setup file. No administrator password is needed.
+2. If you see **Windows protected your PC**, choose **More info**, then **Run anyway**.
 3. Finish the installer. Relua is then in the Start menu.
-
-No administrator password is needed.
 
 ## First launch
 
-Relua opens on **Projects**. A project is the folder on your computer that holds your folders, videos, and comments. Choose one:
+Relua opens on **Projects**. A project is the folder that holds your folders, videos, and comments.
 
-- **New project:** type a **Name** and **Your name**, which shows on your comments in this project. The **Location** starts as the folder `Relua` in your home folder. Choose **Change** to pick another place. Choose **Create**.
-- **Open existing:** if you already have a project, pick it. A project made by an earlier version of Relua does not open in this one.
+- **New project:** type a **Name** and **Your name**, which shows on your comments. The **Location** is the folder `Relua` in your home folder; choose **Change** to pick another. Choose **Create**.
+- **Open existing:** choose **Choose folder** and pick a project folder you already have.
 
-A project you open for the first time asks **Your name in** that project. Change it later in **Settings** › **Profile**.
-
-To use Relua on more than one computer, put the project in a cloud drive. See [Sync with a cloud drive](/share/sync/).
+To use a project on more than one computer, see [Use a project on two computers](/share/sync/).
 
 Next: [Your first review](/start/first-review/).
 
 ## Uninstall
 
 - **Mac:** drag Relua from Applications to the Trash. The [data folder](/reference/data/) stays.
-- **Windows:** open **Settings** › **Apps** › **Installed apps** and remove **Relua**. It asks **Also delete Relua's settings, drafts, and library copies of your videos from this computer?** **No**, the default, keeps them. **Yes** empties the [data folder](/reference/data/).
+- **Windows:** open **Settings** › **Apps** › **Installed apps** and remove **Relua**. It asks **Also delete Relua's settings, drafts, and library copies of your videos from this computer?** **No** keeps the [data folder](/reference/data/); **Yes** empties it.
 
-Your projects always stay. To remove them too, delete each project's folder, and the data folder if it is still there.
+Your projects stay either way. To remove one, delete its folder.

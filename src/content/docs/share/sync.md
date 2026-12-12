@@ -1,50 +1,40 @@
 ---
-title: Sync with a cloud drive
-description: Keep a project in iCloud Drive, Google Drive, or OneDrive and open it on every computer.
+title: Use a project on two computers
+description: Keep a project's folder in iCloud Drive, Google Drive, or OneDrive and open it on each computer.
 sidebar:
   order: 5
+  label: Use a project on two computers
 ---
 
-A **project** is a folder on your computer that holds your folders, videos, and comments. Put it in iCloud Drive, Google Drive, or OneDrive, and the cloud drive carries it to your other computers, Mac or PC. This is free and needs no Relua account.
+A project is a folder on your computer. Relua does not copy it anywhere. To use it on another computer, Mac or PC, keep the folder in iCloud Drive, Google Drive, or OneDrive, and the cloud drive carries it there. No Relua account is needed.
 
 ## Set it up
 
 On the first computer:
 
-1. On the **Projects** screen, choose **New project**. Relua shows that screen the first time it opens. Later, choose the project's name in the title bar, then **Manage projects**, then **New project**.
+1. Choose the project's name in the title bar, then **Manage projects**, then **New project**. The first time Relua opens, it shows this screen by itself.
 2. Type a **Name** and **Your name**, choose **Change** beside **Location**, and pick a place in your cloud drive.
 3. Choose **Create**.
 
 On the other computer:
 
-1. Wait for the cloud drive to bring the project over.
-2. Open Relua, choose **Open existing**, and pick the project's folder.
+1. Wait for the cloud drive to bring the project's folder over.
+2. In Relua, choose **Open existing**, then **Choose folder**, and pick the project's folder.
 
-From then on, a change on one computer appears on the other by itself.
-
-:::note
 If macOS asks whether Relua can access files in your cloud drive, choose **Allow**.
-:::
-
-## More than one project
-
-Choose the project's name in the title bar. The menu lists the projects on this device. Select one to switch to it. Each project shows only its own folders.
-
-**Manage projects** opens the **Projects** screen. The × beside a project takes it off the list and leaves its files where they are. **Open existing** brings it back.
 
 ## Where the videos are
 
-The project holds comments, drawings, and Live recordings. Videos stay where they are unless you copy them in.
+The project holds comments, drawings, voice notes, and Live recordings. A video goes with it only if you copy it in:
 
-- **When you add a video,** Relua asks whether to copy the video into the project. Choose **Copy** to have it travel with the project. Choose **Leave it where it is** for videos on a shared drive, an external drive, or already on both computers.
-- **Later,** open the video's **…** menu and choose **Copy into project**.
-- **A video already in the folder's own directory** in the project is used where it is.
+- **When you add a video,** choose **Copy** to keep it in the project. Choose **Leave it where it is** for a video on a shared or external drive, or one already on both computers.
+- **Later,** choose **Copy into project** from the video's **…** menu.
 
-On the other computer, a copied video arrives by itself. Any other video shows **Locate the video file**. Select it and pick your copy of the same file. Each computer remembers its own location. To take such a video out of the project instead, choose **Delete** from its **…** menu.
+On the other computer, a video that was not copied shows **Locate the video file**. Select it and pick your copy of the same file. Each computer keeps its own location.
 
 ## Your cloud drive
 
-Any cloud drive that shows up as a folder in Finder or File Explorer works. Use one for the project, not two.
+Use one cloud drive for the project, one that shows up as a folder in Finder or File Explorer.
 
 | Service | On a Mac | On Windows |
 | --- | --- | --- |
@@ -52,42 +42,37 @@ Any cloud drive that shows up as a folder in Finder or File Explorer works. Use 
 | Google Drive | Install Google Drive for desktop | Install Google Drive for desktop |
 | OneDrive | Install OneDrive from the Mac App Store | Built in |
 
-Relua fetches files the cloud drive has not downloaded yet. To have everything there ahead of time, right-click the project's folder and choose:
+To keep every file on the computer ahead of time, right-click the project's folder and choose:
 
 - **iCloud Drive on a Mac:** **Keep Downloaded**
 - **OneDrive, and iCloud Drive on Windows:** **Always keep on this device**
 - **Google Drive:** **Offline access › Available offline**
 
-## What stays in step
+## What the project carries
 
-- Folders, and renames of folders and videos
-- Comments, replies, drawings, and Live recordings, with their voice. A comment can arrive before its voice does. Its player works once the file has synced.
-- The Trash
-- Deleting a video or a folder
+- Folders, and the names of folders and videos
+- Comments, replies, drawings, Live recordings, and voice notes. A comment can arrive before its voice note does.
+- The Trash, and which comments are resolved
+- Deleted videos and folders
 
-Your name, appearance, shortcuts, where each video file is, and unposted comments stay on each computer.
+Your name, settings, shortcuts, where each video file is, and unposted comments stay on each computer.
+
 ## Deleting
 
-- A deleted comment goes to the Trash on every computer. Anyone can restore it.
+- A deleted comment goes to the Trash on every computer, and anyone can restore it.
 - A deleted video or folder is removed with its comments on every computer. This cannot be undone.
-- Relua never deletes a video file you put in the project yourself.
+- Relua never deletes a video file you put in the project's folder yourself.
 
-## When the project is not there
+## When the folder is not there
 
-If the cloud drive is signed out, still starting, or offline, Relua says "This project’s folder cannot be found. Changes stay on this device until it is back." Keep working. Your changes are written to the project when it is back.
-
-You can work on two computers at once. Both sets of comments are kept.
+If the cloud drive is signed out, starting, or offline, Relua says "This project’s folder cannot be found. Changes stay on this device until it is back." Keep working. Your changes are written to the folder when it is back.
 
 ## Share with other people
 
-Share the project's folder using your cloud drive's sharing. Each person chooses **Open existing** and picks it. Comments keep the name of the person who wrote them.
+Share the project's folder with your cloud drive's sharing. Each person chooses **Open existing**, then **Choose folder**, and picks it. Anyone with the project can delete a video or a folder for everyone. To send a review once, [export a file](/share/export-import/) or send a [share link](/share/links/).
 
-Anyone with the project can delete a video or a folder for everyone. To send a review once, [export a file](/share/export-import/) or send a [share link](/share/links/).
+## What is in the folder
 
-## What is in the project
+One directory per folder, holding small `.json` files, a hidden `.voice` folder with voice notes, and any videos you copied in. A hidden `.relua` folder marks it as a project. Do not rename or edit these files. Renaming a folder or a video in Relua does not rename its directory or file.
 
-One directory per top-level folder, holding small `.json` files, a hidden `.voice` folder with voice recordings, and any videos you copied in. A hidden `.relua` folder marks it as a project.
-
-Do not rename or edit the `.json` files. Renaming a folder in Relua does not rename its directory, and renaming a video does not rename its file.
-
-The [data folder](/reference/data/) is something else. Never put that one in a cloud drive.
+Relua's [data folder](/reference/data/) is something else. Never put it in a cloud drive.

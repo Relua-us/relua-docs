@@ -8,13 +8,13 @@ export type Page = CollectionEntry<'docs'>;
 export const site = 'https://docs.relua.us';
 export const name = 'Relua Docs';
 export const summary =
-  'How to install and use Relua, the free video review app for Mac and Windows. You draw on a frame, comment, and record a walkthrough that replays inside the video. Footage stays on your computer.';
+  'How to install and use Relua, the free video review app for Mac and Windows. You draw on a frame, comment, and record a walkthrough that replays inside the video. Footage stays on your computer unless you send a share link.';
 
 // The sidebar's groups, in the sidebar's order (astro.config.mjs).
 export const sections: [folder: string, heading: string][] = [
   ['start', 'Start here'],
   ['guides', 'Using Relua'],
-  ['share', 'Sharing and syncing'],
+  ['share', 'Sharing'],
   ['reference', 'Reference'],
   ['help', 'Help'],
 ];

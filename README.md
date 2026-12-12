@@ -12,7 +12,7 @@ Pages live in `src/content/docs/`:
 | --- | --- |
 | `start/` | Installing Relua and a first review |
 | `guides/` | One page per part of the app |
-| `share/` | Exporting, importing, syncing, and backups |
+| `share/` | Share links, exports, imports, using a project on two computers, and backups |
 | `reference/` | Shortcuts, settings, and where data is kept |
 | `help/` | Tips and troubleshooting |
 

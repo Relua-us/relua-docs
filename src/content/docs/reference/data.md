@@ -7,8 +7,8 @@ sidebar:
 
 Relua keeps your work in two places:
 
-- Your **projects**, which you choose. Each is a folder on your computer that holds your folders and comments as plain files. See [Sync with a cloud drive](/share/sync/).
-- The **data folder**, covered here. It holds the working library on this computer.
+- Your **projects**, folders you choose, which hold your folders and comments as plain files. See [Use a project on two computers](/share/sync/).
+- The **data folder**, Relua's working library on this computer.
 
 ## Find the data folder
 
@@ -20,39 +20,29 @@ Relua keeps your work in two places:
 - **Mac:** in Finder, choose **Go › Go to Folder…**, paste the path, and press <kbd>Return</kbd>.
 - **Windows:** paste the path into the File Explorer address bar and press <kbd>Enter</kbd>.
 
-The data folder cannot be moved. Uninstalling Relua leaves it on a Mac. On Windows the uninstaller asks whether to empty it. See [Uninstall](/start/install/#uninstall).
+The data folder cannot be moved. See [Uninstall](/start/install/#uninstall) for what happens to it when you remove Relua.
 
 ## What is inside
 
 | Item | What it holds |
 | --- | --- |
 | `relua.sqlite3` and the files beside it | Folders, comments, drawings, Live recordings, the Trash, your name, settings, and shortcuts |
-| `media` | Relua's own copy of each video you added, and voice recordings |
-| `thumbnails` | The pictures on the timeline |
+| `media` | Relua's own copy of each video you added, and voice notes |
+| `thumbnails` | The pictures shown along the timeline |
 | `updates` | Downloaded updates, until they are installed |
 | `cache`, `tmp`, `config` | Working files |
 
-Do not rename, edit, or delete anything here while Relua is open, and do not edit the database by hand.
+Do not rename, edit, or delete anything here while Relua is open.
 
-## Disk space
-
-Adding a video copies it into `media` at original quality, so the data folder takes about as much room as your videos.
-
-In this version, deleting a video or a folder leaves its copy in `media`. Adding the same video again reuses it.
+Relua's copy of a video takes about as much room as the video. Deleting a video or a folder deletes its copy and thumbnails, unless another folder holds the same video.
 
 ## What goes over the network
 
-Relua works offline. It contacts GitHub to check for an update when it opens and every 12 hours, and to download one when you ask. Nothing about your library is sent. There is no telemetry, analytics, or ads.
+Relua works offline. It checks GitHub for an update when it opens and every 12 hours, and downloads one when you ask. There is no telemetry, analytics, or ads. A project in a cloud drive is carried by that cloud drive, not by Relua.
 
-A project inside a cloud drive is carried by that cloud drive, not by Relua.
+Relua contacts relua.us only when you sign in, use a [share link](/share/links/), or send [feedback](/help/feedback/):
 
-Relua contacts relua.us only if you sign in to an account, use a [share link](/share/links/), or send [feedback](/help/feedback/).
+- **Share links:** creating a link uploads the videos and comments you chose, encrypted on your computer. Importing a link downloads them. Opening a video that has a link made on this computer, or choosing **Check for comments**, downloads the comments posted on it from a browser.
+- **Feedback:** **Send** sends your report with your Relua version and system, and nothing else.
 
-- **Share links:** creating a link uploads the videos and comments you chose. Importing a link downloads them. Opening a video that has a link made on this computer that takes comments, or choosing **Check for comments**, downloads the comments people posted on it from a browser.
-- **Feedback:** pressing **Send** in the feedback form sends your report with your Relua version and system, and nothing else. Nothing is sent before that.
-
-A share link is encrypted on your computer with AES-256. We do not keep its key: we only handle it if you have Relua email the link, and only to send that email.
-
-## Keep it safe
-
-See [Back up and move your library](/share/backup/). Do not put the data folder in a cloud drive.
+Keep the data folder out of cloud drives. To back it up, see [Back up and move your library](/share/backup/).

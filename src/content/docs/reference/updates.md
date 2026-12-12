@@ -5,24 +5,19 @@ sidebar:
   order: 4
 ---
 
-## When Relua checks
-
-At startup and every 12 hours while open, from GitHub. Apart from signing in to an [account](/reference/settings/#account), [share links](/share/links/), and [feedback](/help/feedback/) you send, it is the only time Relua uses the network. A dot on the Settings gear means an update is available.
+Relua checks GitHub for a new version when it opens and every 12 hours while open. A dot on the Settings gear means one is available.
 
 ## Install an update
 
-At the bottom of any Settings tab (<kbd>⌘</kbd><kbd>,</kbd> on Mac, <kbd>Ctrl</kbd><kbd>,</kbd> on Windows):
+At the bottom of any Settings tab:
 
-1. Choose **Check for updates**. If you are up to date, you see **No updates available.**
-2. Choose **Update**. It shows **Downloading NN%**, then **Verifying…**.
-3. Choose **Restart to update** when it suits you. Relua saves drafts, unfinished drawings, and settings first.
+1. Choose **Check for updates**. If you are up to date, it says **No updates available.**
+2. Choose **Update**. It shows **Downloading** with a percentage, then **Verifying…**.
+3. Choose **Restart to update** when it suits you. Relua saves your drafts and settings first.
 
-**View release** means no automatic download fits your computer. It opens the release page.
+**View release** means no download fits your computer. It opens the release page.
 
-## On a Mac
+## If it does not update
 
-Relua must be in Applications. If you see **Move Relua to Applications and open the installed app before updating.**, move it, open it from there, and try again.
-
-## If Relua can't reach GitHub
-
-You see **Could not reach GitHub. Check your connection and try again.** Check that you're online, then choose **Retry**.
+- **Could not reach GitHub. Check your connection and try again.** Check that you are online, then choose **Retry**.
+- **Move Relua to Applications and open the installed app before updating.** On a Mac, quit Relua, drag it into Applications, open it from there, and update again.

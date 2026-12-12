@@ -15,19 +15,21 @@ sidebar:
 | Shuttle backward | <kbd>J</kbd> | <kbd>J</kbd> |
 | Stop playback | <kbd>K</kbd> | <kbd>K</kbd> |
 | Shuttle forward | <kbd>L</kbd> | <kbd>L</kbd> |
-| Previous frame | <kbd>←</kbd> | <kbd>←</kbd> |
-| Next frame | <kbd>→</kbd> | <kbd>→</kbd> |
-| Back five seconds | <kbd>Shift</kbd><kbd>←</kbd> | <kbd>Shift</kbd><kbd>←</kbd> |
-| Forward five seconds | <kbd>Shift</kbd><kbd>→</kbd> | <kbd>Shift</kbd><kbd>→</kbd> |
+| Skip back | <kbd>←</kbd> | <kbd>←</kbd> |
+| Skip forward | <kbd>→</kbd> | <kbd>→</kbd> |
+| Previous frame | <kbd>Shift</kbd><kbd>←</kbd> | <kbd>Shift</kbd><kbd>←</kbd> |
+| Next frame | <kbd>Shift</kbd><kbd>→</kbd> | <kbd>Shift</kbd><kbd>→</kbd> |
 | Go to beginning | <kbd>Home</kbd> | <kbd>Home</kbd> |
 | Go to end | <kbd>End</kbd> | <kbd>End</kbd> |
 | Zoom in | <kbd>=</kbd> | <kbd>=</kbd> |
 | Zoom out | <kbd>-</kbd> | <kbd>-</kbd> |
 | Fit video | <kbd>0</kbd> | <kbd>0</kbd> |
 
+**Skip back** and **Skip forward** move 5 seconds. Change that under **Left and right arrows move** in **Settings › Shortcuts**.
+
 ## Comments & drawing
 
-Review only. Press <kbd>R</kbd> to switch from Watch.
+Review only.
 
 | Action | Mac | Windows |
 | --- | --- | --- |
@@ -36,8 +38,8 @@ Review only. Press <kbd>R</kbd> to switch from Watch.
 | Pen | <kbd>P</kbd> | <kbd>P</kbd> |
 | Arrow | <kbd>A</kbd> | <kbd>A</kbd> |
 | Ellipse | <kbd>E</kbd> | <kbd>E</kbd> |
-| New comment | <kbd>C</kbd> | <kbd>C</kbd> |
 | Laser pointer | <kbd>B</kbd> | <kbd>B</kbd> |
+| New comment | <kbd>C</kbd> | <kbd>C</kbd> |
 | Start / stop Live | <kbd>M</kbd> | <kbd>M</kbd> |
 | Pointer | <kbd>V</kbd> | <kbd>V</kbd> |
 | Undo drawing | <kbd>⌘</kbd><kbd>Z</kbd> | <kbd>Ctrl</kbd><kbd>Z</kbd> |
@@ -63,20 +65,14 @@ Review only. Press <kbd>R</kbd> to switch from Watch.
 
 ## Other keys
 
-- <kbd>Esc</kbd>: closes dialogs and menus, exits full screen, leaves a replay, or puts the drawing tool down.
-- <kbd>Page Up</kbd> / <kbd>Page Down</kbd>: move between comments in full-screen Review.
-- Volume slider selected: <kbd>↑</kbd> and <kbd>↓</kbd> change the volume, <kbd>Home</kbd> and <kbd>End</kbd> jump to 0 and 100.
+- <kbd>Esc</kbd>: closes dialogs and menus, leaves full screen or a replay, or puts the drawing tool down.
+- <kbd>Page Up</kbd> / <kbd>Page Down</kbd>: previous or next comment in full-screen Review.
+- With the volume slider selected, <kbd>↑</kbd> and <kbd>↓</kbd> change the volume.
 
 ## Change a shortcut
 
-1. Open **Settings** › **Shortcuts** (<kbd>⌘</kbd><kbd>,</kbd> on Mac, <kbd>Ctrl</kbd><kbd>,</kbd> on Windows).
+1. Open **Settings › Shortcuts**.
 2. Find the action, or type in **Search shortcuts**.
 3. Click its key and press the new keys, or <kbd>Esc</kbd> to cancel.
 
-**Clear** leaves it **Unassigned**. **Reset all** restores every default.
-
-If Relua refuses the keys:
-
-- **Already used by** an action name: another action has them.
-- **That shortcut is reserved for the system or text editing.**
-- **Choose a letter, number, arrow, or navigation key.**
+**Clear** leaves it **Unassigned**. **Reset all** restores every default. If the keys are taken or reserved, Relua says so, such as **Already used by** and the action's name.
