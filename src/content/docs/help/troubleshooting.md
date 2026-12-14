@@ -22,33 +22,33 @@ If you refused the microphone the first time, allow it here:
 
 ## Relua refuses something made by an earlier version
 
-Relua 0.3.0 does not open a library, a project, an exported file, or a share link made by an earlier version, and leaves it untouched:
+Relua 0.3.1 does not open a library, a Relua folder, an exported file, or a share link made by an earlier version, and leaves it untouched:
 
 - **Library could not open**, saying the library was made by an earlier version: move the folder the message names somewhere else, then open Relua again to start a new library.
-- **This project was made by an earlier version of Relua, which this version cannot open.**: make a new project.
+- **This Relua folder was made by an earlier version of Relua, which this version cannot open.**: choose a new Relua folder.
 - **This pack was exported by an earlier version of Relua. Export it again with this version.**: ask the sender to export it again.
 
 For any other **Library could not open**, choose **Retry**. If it keeps happening, do not delete anything in the [data folder](/reference/data/): [send feedback](/help/feedback/) or write to support@relua.us.
 
 ## Relua says a newer Relua made something
 
-For "This pack was exported by a newer Relua version" or "A newer Relua saved part of this project. Update Relua to see it.", [update Relua](/reference/updates/).
+For "This pack was exported by a newer Relua version" or "A newer Relua saved part of your Relua folder. Update Relua to see it.", [update Relua](/reference/updates/).
 
 ## Relua refuses a file when importing
 
-A folder file, `Name (Relua folder).zip`, goes in with **Import folder** where the project's folders are listed. A video file, `Name (Relua video).zip`, goes in with **Import** inside a folder.
+A project file, `Name (Relua project).zip`, goes in with **Import project** where your projects are listed. A video file, `Name (Relua video).zip`, goes in with **Import** inside a project.
 
 ## "Missing video files" when importing
 
 The file is **Comments only** and its video is not in your library. Add the video with **Add video** and import again, or ask for an export **With videos**.
 
-## "This project’s folder cannot be found"
+## "Your Relua folder cannot be found"
 
-The cloud drive that holds the project is signed out, starting, or offline. Keep working: your changes are written to the folder when it is back.
+The cloud drive that holds your Relua folder is signed out, starting, or offline. Keep working: your changes are written to the folder when it is back.
 
 ## A video says "Locate the video file"
 
-The video's file is not on this computer. Select it and pick your copy of the same file. See [Use a project on two computers](/share/sync/#where-the-videos-are).
+The video's file is not on this computer. Select it and pick your copy of the same file. See [Use Relua on two computers](/share/sync/#where-the-videos-are).
 
 ## "This managed video failed its integrity check"
 
@@ -64,7 +64,7 @@ On Windows a finger draws only after you pick a drawing tool, unless **Draw with
 
 ## A comment was deleted by mistake
 
-With the video open, choose **Trash** in the title bar, then **Restore** on the comment. Deleted videos and folders cannot be restored.
+With the video open, choose **Trash** in the title bar, then **Restore** on the comment. Deleted videos and projects cannot be restored.
 
 ## Still stuck
 

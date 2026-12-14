@@ -46,18 +46,12 @@ A card shows the comment's number, author, and time in the video.
 - The number of replies, such as **2 replies**, shows or hides them. <kbd>⌘</kbd><kbd>Shift</kbd><kbd>R</kbd> on Mac, <kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>R</kbd> on Windows does it for all of them.
 - A Live recording's card has **Play comment** or **Replay comment**.
 
-## The comment list
-
-**Comments**, in the title bar while a video is open, lists the video's comments beside it with their time, author, first line, and number of replies. Choose a row to go to that comment. Choose **Comments** again to close the list.
-
-**Check for comments** at the top of the list brings in comments posted on your [share link](/share/links/#read-the-comments-in-relua) from a browser.
-
 ## Resolve a comment
 
-Tick its box in the comment list, or choose **Resolve** on its card. Its row and its marker on the timeline dim. The comment stays, and Review still stops at it. Untick it, or choose **Reopen**, to undo. Everyone with the project, an export, or a share link of the video sees it.
+Press the checkmark button on a comment's card to resolve it. The card, its timeline marker, and its timeline pin gray out. The comment stays, and Review still stops at it. Press the checkmark again to reopen it. Everyone with the Relua folder, an export, or a share link of the video sees it.
 
 ## Change or delete a comment
 
 A posted comment cannot be edited: delete it and post again.
 
-**Delete comment** moves a comment to the Trash. **Trash**, in the title bar, shows when the open video has deleted comments; choose **Restore** on one to bring it back. The Trash holds comments only, not videos or folders.
+**Delete comment** moves a comment to the Trash. **Trash**, in the title bar, shows when the open video has deleted comments; choose **Restore** on one to bring it back. The Trash holds comments only, not videos or projects.

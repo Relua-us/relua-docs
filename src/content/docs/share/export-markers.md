@@ -9,7 +9,7 @@ Markers put your comments in an editing program's timeline, each on its frame. T
 
 ## Export markers
 
-1. Choose **Export** in the folder.
+1. Choose **Export** in the project, or from a project's or a video's **…** menu.
 2. Tick the videos.
 3. Choose **Markers**, then **EDL**, **CSV**, or **FCPXML**.
 4. Choose **Export**. For one video, pick where to save the file. For several, pick a folder: each video with comments gets its own file. If one video cannot be exported, the export stops there and names it.

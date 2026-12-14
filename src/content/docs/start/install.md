@@ -40,12 +40,9 @@ Go to the [download page](https://relua.us/download). It picks your version when
 
 ## First launch
 
-Relua opens on **Projects**. A project is the folder that holds your folders, videos, and comments.
+The first time Relua opens, choose where to keep your **Relua folder** (the folder `Relua` in your home folder by default; choose **Change** to pick another, such as one in a cloud drive) and type **Your name**, which shows on your comments. Choose **Continue**.
 
-- **New project:** type a **Name** and **Your name**, which shows on your comments. The **Location** is the folder `Relua` in your home folder; choose **Change** to pick another. Choose **Create**.
-- **Open existing:** choose **Choose folder** and pick a project folder you already have.
-
-To use a project on more than one computer, see [Use a project on two computers](/share/sync/).
+To use your Relua folder on more than one computer, see [Use Relua on two computers](/share/sync/).
 
 Next: [Your first review](/start/first-review/).
 
@@ -54,4 +51,4 @@ Next: [Your first review](/start/first-review/).
 - **Mac:** drag Relua from Applications to the Trash. The [data folder](/reference/data/) stays.
 - **Windows:** open **Settings** › **Apps** › **Installed apps** and remove **Relua**. It asks **Also delete Relua's settings, drafts, and library copies of your videos from this computer?** **No** keeps the [data folder](/reference/data/); **Yes** empties it.
 
-Your projects stay either way. To remove one, delete its folder.
+Your Relua folder and its projects stay either way. To remove them, delete the Relua folder.
