@@ -1,6 +1,6 @@
 ---
 title: Projects and videos
-description: Add, organize, find, and delete videos.
+description: Add local or YouTube videos, and organize, find, and delete them.
 sidebar:
   order: 1
 ---
@@ -13,7 +13,7 @@ The title bar shows the project and the video you have open.
 
 - The Relua mark goes back to **All projects**.
 - The project's name lists your projects, ending in **All projects**.
-- The video's name lists the project's videos.
+- The video's name lists the project's videos, along with **Browse project**, **Add YouTube**, and **Add video**.
 
 Right-click a name or a row of these menus (Control-click on a Mac) for its options.
 
@@ -36,7 +36,7 @@ To move where Relua saves projects later, open **Settings › Profile** and choo
 2. Choose **Add video** (<kbd>⌘</kbd><kbd>O</kbd> on Mac, <kbd>Ctrl</kbd><kbd>O</kbd> on Windows) and pick one file or several. Or drag files from Finder or File Explorer onto the window.
 3. Choose **Copy** to keep the video in your Relua folder, or **Leave it where it is** (**Leave them where they are** for several). See [Where the videos are](/share/sync/#where-the-videos-are).
 
-While it works, the bottom right says "Adding video…". If a file cannot be added, the others still are, and a message names it. Relua never changes your original file.
+While it works, the middle of the window says "Adding video…" (or "Adding videos… 1 of 3" for several). If a file cannot be added, the others still are, and a message names it. Relua never changes your original file.
 
 File types:
 
@@ -44,6 +44,15 @@ File types:
 - **Windows:** `.mp4`, `.mov`, `.m4v`, `.avi`, `.wmv`, `.mkv`, `.webm`, if Windows can decode the file.
 
 Inside a project, **Import** brings in an exported video or a share link.
+
+## Add a YouTube video
+
+1. Open a project (or open the video menu in the review title bar) and choose **Add YouTube**.
+2. Paste a YouTube link or an 11-character video ID.
+3. Leave **Title (optional)** blank to fetch the title automatically from YouTube, or type your own.
+4. Choose **Add**.
+
+Relua streams the video through YouTube's embedded player without downloading a file. You can draw, comment, record **Live** sessions, resolve comments, and export reviews as a [Relua `.zip` file](/share/export-import/) or [EDL / CSV markers](/share/export-markers/). **MP4**, **Share link**, and **FCPXML** stay disabled for YouTube videos.
 
 ## Find and sort
 

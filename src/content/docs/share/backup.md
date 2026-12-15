@@ -31,4 +31,4 @@ Relua's [data folder](/reference/data/) holds your library on this computer, set
 Quit Relua before you copy the folder by hand. A copy made while Relua is open can be incomplete.
 :::
 
-To restore, quit Relua, put the folder back in the same place, and open Relua. It must be the same version of Relua that last used the folder, or newer.
+To restore, quit Relua, put the folder back in the same place, and open Relua. Use a version of Relua compatible with that library format (the same version that last used the folder is safest).

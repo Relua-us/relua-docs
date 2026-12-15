@@ -32,11 +32,14 @@ Go to the [download page](https://relua.us/download). It picks your version when
 2. Drag Relua to Applications.
 3. Open Relua from Applications. Keep it there: Relua can only update itself from Applications.
 
+Both the app and the `.dmg` are signed with Apple Developer ID and notarized by Apple.
+
 ## Install on Windows
 
 1. Run the setup file. No administrator password is needed.
-2. If you see **Windows protected your PC**, choose **More info**, then **Run anyway**.
-3. Finish the installer. Relua is then in the Start menu.
+2. Finish the installer. Relua is then in the Start menu.
+
+The Windows installer, app, updater scripts, and integrity manifest are completely signed via Azure Trusted Signing. If SmartScreen shows **Windows protected your PC** on a brand-new release, choose **More info**, then **Run anyway**.
 
 ## First launch
 

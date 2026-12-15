@@ -60,4 +60,12 @@ Pinch on a trackpad or touch screen, or scroll over the video, to zoom in on tha
 
 The bar under the controls. Point along it to see a picture of that moment, and click or drag to jump. Drag the playback bar's left or right edge to make it wider or narrower, and double-click the edge to reset it. In Review the timeline has a marker for each comment. See [Review mode](/guides/review/#the-timeline).
 
+## YouTube videos
+
+A YouTube video plays through YouTube's embedded player beneath Relua's drawing layer, so your drawings, comments, and **Live** recordings sit right on top of it:
+
+- **Reverse shuttle (<kbd>J</kbd>):** pauses playback instead of playing backward, because YouTube's embedded player does not play in reverse.
+- **Captions:** the **Captions** switch turns YouTube's captions on or off following the embedded player.
+- **Online playback:** an internet connection is required, and private, removed, or embed-disabled YouTube videos cannot play in Relua.
+
 For every shortcut, see [Keyboard shortcuts](/reference/shortcuts/).

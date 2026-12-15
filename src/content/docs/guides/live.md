@@ -31,4 +31,4 @@ Choose the purple replay symbol on the comment card, or the comment's purple mar
 
 ## Export one
 
-Choose **Export** on the recording's card to make an MP4 of it, with your voice. See [Export a video](/share/export-video/).
+Choose **Export** on the recording's card to make an MP4 of it, with your voice. See [Export a video](/share/export-video/). Live recordings made on a YouTube video cannot be exported as MP4.

@@ -15,6 +15,8 @@ At the bottom of any Settings tab:
 2. Choose **Update**. It shows **Downloading** with a percentage, then **Verifying…**.
 3. Choose **Restart to update** when it suits you. Relua saves your drafts and settings first.
 
+Before installing, Relua verifies the update's checksum and code signatures — Apple Developer ID notarization on a Mac, and Azure Trusted Signing signatures plus the signed integrity manifest on Windows.
+
 **View release** means no download fits your computer. It opens the release page.
 
 ## If it does not update
