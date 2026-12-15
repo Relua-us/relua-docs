@@ -29,7 +29,7 @@ Each project holds comments, drawings, voice notes, and Live recordings. A video
 - **When you add a video,** choose **Copy** to keep it in the project. Choose **Leave it where it is** for a video on a shared or external drive, or one already on both computers.
 - **Later,** choose **Copy into project** from the video's **…** menu.
 
-On the other computer, a video that was not copied shows **Locate the video file**. Select it and pick your copy of the same file. Each computer keeps its own location.
+On the other computer, a video that was not copied shows **Locate the video file**. Select it and pick your copy of the same file. Each computer keeps its own location. YouTube videos store only their YouTube link, so they open on every computer without copying a file.
 
 ## Your cloud drive
 

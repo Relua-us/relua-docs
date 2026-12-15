@@ -16,6 +16,8 @@ Markers put your comments in an editing program's timeline, each on its frame. T
 
 Each comment with its replies is one marker on the comment's frame, with the author's name and the words. Comments on the same frame share one marker. Comments in the Trash are left out.
 
+YouTube videos can export **EDL** and **CSV** markers using a 30 fps timebase. **FCPXML** stays disabled for YouTube videos because Final Cut Pro XML points at a local video file.
+
 ## EDL for DaVinci Resolve
 
 In the Media Pool, right-click the timeline and choose **Timelines › Import › Timeline Markers from EDL**, then pick the file. For the markers to land on their frames, the timeline must start at 01:00:00:00 (Resolve's default), have the video's frame rate, and have the video at its start.
@@ -26,10 +28,10 @@ Open comments are blue, resolved ones green.
 
 Choose **File › Import › XML** and pick the file. It brings in an event with the video as a clip and the comments as to-do markers on it. Resolved comments are ticked.
 
-The clip points at Relua's own copy of the video on the computer that exported it, so import the file on that computer.
+The clip points at Relua's own copy of the video on the computer that exported it, so import the file on that computer. **FCPXML** is disabled for YouTube videos.
 
 ## CSV for Premiere Pro's marker table
 
 The CSV is the table Premiere Pro's own **File › Export › Markers** writes, separated by tabs: Marker Name, Description, In, Out, Duration, and Marker Type. Premiere Pro does not import it: open it in a spreadsheet. Its timecode counts from 00:00:00:00.
 
-A name or comment that begins with `=`, `+`, `-` or `@` has an apostrophe before it, so a spreadsheet never runs it as a formula.
+A cell that begins with `=`, `+`, `-`, or `@` (even after spaces or quotes) gets a leading apostrophe, so a spreadsheet never runs it as a formula.

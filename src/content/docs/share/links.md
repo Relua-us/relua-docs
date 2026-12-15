@@ -34,11 +34,13 @@ For Relua Pro, go to [relua.us/account](https://relua.us/account), choose **Year
 3. Pick how long it works: **7 days**, **30 days**, or **Until revoked**. On a free account the last two are off and marked **Pro**.
 4. Pick **1080p**, a smaller copy of each video that plays in any browser, or **Original**, each file as it is (Relua Pro).
 5. Leave **Allow comments** ticked to let people comment from their browser, or clear it for a link that is only to watch.
-6. To see who opens it, type their emails or names under **People (optional)**. Each person gets their own link.
+6. To see who opens it, type their names under **People (optional)**. Each person gets their own copyable link.
 7. Choose **Create link**. With **1080p**, Relua first says **Converting…**, then encrypts and uploads the videos and comments, showing the progress and estimated time left.
-8. Copy the link and send it. Relua emails their links to the people you entered by email address, unless you clear **Email them the link**. **Email** beside a person sends it later.
+8. Copy the link — or each person's own link — and send it yourself.
 
-The email comes from Relua with your name on it, and replies go to your account's email address.
+If an upload drops, retrying or sharing the same selection resumes from where it left off for up to 24 hours.
+
+**Share link** stays disabled when a selection includes a YouTube video. Export YouTube videos as a [Relua `.zip` file](/share/export-import/) or [EDL / CSV markers](/share/export-markers/) instead.
 
 ## Open a link
 
@@ -60,9 +62,7 @@ Relua tells people apart only by the link they use: a forwarded link counts as t
 
 ## How it stays private
 
-Relua encrypts the videos, comments, voice notes, titles, and names under **People (optional)** on your computer with AES-256 before it uploads them. The key is the part of the link after `#`, which browsers never send to a server, so we store data we cannot read. A comment posted from a browser is encrypted in the browser the same way.
-
-To email a link, Relua's servers and email provider handle the address, your name, the title, and the link with its key while the email is sent. We keep only when it was sent. Clear **Email them the link** to keep a link from passing through us.
+Relua encrypts the videos, comments, voice notes, titles, and names under **People (optional)** on your computer with AES-256 before it uploads them. The encryption key stays in the part of the link after `#`, which browsers never send to a server, so the key **never** leaves your computer or touches Relua's servers. We store data we cannot read. A comment posted from a browser is encrypted in the browser the same way.
 
 Anyone with the whole link can open it, read its comments, and post to it if it allows comments, so send it as you would send the video.
 

@@ -20,7 +20,7 @@ A comment you were writing stays open behind the form.
 Only this, and only when you choose **Send**:
 
 - the kind of report and your message
-- your Relua version and system, such as "Relua 0.3.0 · macOS 15.1 · arm64"
+- your Relua version and system, such as "Relua 0.3.2 · macOS 15.1 · arm64"
 - your email address, if you typed one
 
 Nothing about your library, videos, or comments is included. Relua receives the report as an email and keeps no other copy.

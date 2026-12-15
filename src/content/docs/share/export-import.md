@@ -16,6 +16,8 @@ An export is one `.zip`, named `Name (Relua project).zip` for a project or `Name
 
 The same dialog has **Share link** ([Share with a link](/share/links/)), **MP4** ([Export a video](/share/export-video/)), and **Markers** ([Export markers](/share/export-markers/)).
 
+YouTube videos export as a Relua `.zip` file (carrying their YouTube link, comments, drawings, voice notes, and Live recordings) or as [EDL or CSV markers](/share/export-markers/) using a 30 fps timebase. **MP4**, **Share link**, and **FCPXML** stay disabled when a selection includes a YouTube video.
+
 ## Import
 
 - **A project:** where your projects are listed, choose **Import project**, then **Choose a file**, and pick the `Name (Relua project).zip`. It makes the project, or adds to it if you have it.
@@ -33,6 +35,6 @@ If you see **Missing video files**, the file is **Comments only** and you do not
 | `relua.json` | The project and the list of videos |
 | One `.json` per video | Its comments, replies, drawings, Live recordings, resolved comments, and Trash |
 | Voice notes | Always |
-| The video files | Only with **With videos** |
+| The video files | Only with **With videos** (YouTube videos carry their YouTube link instead of a video file) |
 
 Settings, shortcuts, and unposted comments are not exported.

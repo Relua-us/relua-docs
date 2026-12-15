@@ -22,6 +22,8 @@ A bar shows the progress and estimated time left. **Cancel** stops it and leaves
 
 Resolved comments are included. Comments in the Trash are not.
 
+YouTube videos cannot be exported as MP4: **MP4** stays disabled in the Export dialog, and Live recordings on YouTube videos do not offer **Export**. Export YouTube videos as a [Relua `.zip` file](/share/export-import/) or [EDL / CSV markers](/share/export-markers/) instead.
+
 ## Export a Live recording
 
 Choose **Export** on a Live recording's card and pick where to save. The file defaults to `Name (Relua live).mp4`. The MP4 is that recording alone, with your voice, if you recorded it, over the video's own sound turned down. A zoom shows what a 16:9 window showed.

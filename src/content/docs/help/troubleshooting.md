@@ -7,11 +7,13 @@ sidebar:
 
 ## Windows says "Windows protected your PC" when installing
 
-Choose **More info**, then **Run anyway**.
+Official Windows installers, app binaries, updater scripts, and integrity manifests are completely signed via Azure Trusted Signing. If SmartScreen still prompts right after a new release, confirm you downloaded from [relua.us/download](https://relua.us/download) or [GitHub releases](https://github.com/Relua-us/relua-releases/releases), then choose **More info** and **Run anyway**.
 
 ## A video will not add or will not play
 
 Relua takes `.mp4`, `.mov`, and `.m4v` on a Mac, and also `.avi`, `.wmv`, `.mkv`, and `.webm` on Windows, if Windows can decode the file. Converting to `.mp4` with H.264 is safest.
+
+YouTube videos require an internet connection; private, removed, or embed-disabled YouTube videos cannot play in Relua.
 
 ## Relua cannot use the microphone
 
@@ -22,7 +24,7 @@ If you refused the microphone the first time, allow it here:
 
 ## Relua refuses something made by an earlier version
 
-Relua 0.3.1 does not open a library, a Relua folder, an exported file, or a share link made by an earlier version, and leaves it untouched:
+Relua 0.3.1 and later do not convert a library, a Relua folder, an exported file, or a share link from an incompatible earlier schema or format, and leave it untouched:
 
 - **Library could not open**, saying the library was made by an earlier version: move the folder the message names somewhere else, then open Relua again to start a new library.
 - **This Relua folder was made by an earlier version of Relua, which this version cannot open.**: choose a new Relua folder.
